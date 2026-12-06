@@ -55,7 +55,7 @@ async function chat(req, env) {
     .filter(m => m && (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string')
     .map(m => ({ role: m.role, content: m.content.slice(0, 800) }));
   const messages = [{ role: 'system', content: sistema(lang, ctx) }, ...hist, { role: 'user', content: (b.deep ? '(aprofunde) ' : '') + q }];
-  if (!env.AI) return json({ erro: 'sem-ia', refs: top.map(r => r.e.id) }, 503);
+  if (!env.AI) return json({ erro: 'sem-ia', fallback: true, refs: top.map(r => r.e.id) });
   for (const model of MODELS) {
     try {
       const out = await env.AI.run(model, { messages, max_tokens: 420, temperature: 0.6 });
@@ -63,10 +63,10 @@ async function chat(req, env) {
       if (answer) return json({ answer, refs: top.slice(0, 4).map(r => r.e.id), model: model.split('/').pop() });
     } catch (e) {
       console.log('ai-fail', model, String(e).slice(0, 200));
-      if (/4006|daily free allocation/.test(String(e))) return json({ erro: 'cota', refs: top.map(r => r.e.id) }, 503);
+      if (/4006|daily free allocation/.test(String(e))) return json({ erro: 'cota', fallback: true, refs: top.map(r => r.e.id) });
     }
   }
-  return json({ erro: 'ia-indisponivel', refs: top.map(r => r.e.id) }, 502);
+  return json({ erro: 'ia-indisponivel', fallback: true, refs: top.map(r => r.e.id) });
 }
 
 export default {
