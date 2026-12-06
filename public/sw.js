@@ -1,6 +1,6 @@
 // Solara Despertar 2126 · service worker
-const V = 'sd2126-8879dac87a';
-const SHELL = ["/", "/index.html", "/css/app.css?v=8879dac87a", "/js/app.js?v=8879dac87a", "/js/i18n.js", "/js/rain.js", "/js/holo.js", "/js/voice.js", "/js/kb-core.js", "/js/games.js", "/fonts/orbitron.woff2", "/fonts/exo2.woff2", "/img/solara-face.webp", "/img/icon-192.png", "/manifest.webmanifest", "/data/kb-pt.json", "/data/kb-en.json", "/data/kb-es.json", "/data/levels.json", "/data/falas.json", "/data/jogos.json"];
+const V = 'sd2126-05badf0076';
+const SHELL = ["/", "/index.html", "/css/app.css?v=05badf0076", "/js/app.js?v=05badf0076", "/js/i18n.js", "/js/rain.js", "/js/holo.js", "/js/voice.js", "/js/kb-core.js", "/js/games.js", "/fonts/orbitron.woff2", "/fonts/exo2.woff2", "/img/solara-face.webp", "/img/icon-192.png", "/manifest.webmanifest", "/data/kb-pt.json", "/data/kb-en.json", "/data/kb-es.json", "/data/levels.json", "/data/falas.json", "/data/jogos.json"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('sd2126-') && k !== V && k !== 'sd2126-voz').map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

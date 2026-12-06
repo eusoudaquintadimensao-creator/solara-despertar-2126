@@ -1,0 +1,842 @@
+[
+ {
+  "id": "ex01",
+  "c": "matrix",
+  "k": [
+   "morpheus",
+   "morfeu",
+   "mentor",
+   "capitão",
+   "nabucodonosor"
+  ],
+  "pt": [
+   "Morpheus, o mentor",
+   "Morpheus é o mestre que acredita antes que o aluno acredite. Ele não dá respostas prontas: oferece escolhas, treina e confia. O nome vem de Morfeu, deus dos sonhos, porque é quem acorda os que dormem. Na vida real, um bom mentor faz o mesmo: mostra a porta, desafia com carinho e deixa você atravessar com as próprias pernas."
+  ],
+  "en": [
+   "Morpheus, the mentor",
+   "Morpheus is the teacher who believes before the student does. He doesn't hand out ready answers: he offers choices, trains and trusts. His name comes from Morpheus, god of dreams, because he wakes the sleepers. In real life a good mentor does the same: shows the door, challenges with care and lets you walk through on your own legs."
+  ],
+  "es": [
+   "Morfeo, el mentor",
+   "Morfeo es el maestro que cree antes de que el alumno crea. No da respuestas hechas: ofrece elecciones, entrena y confía. Su nombre viene de Morfeo, dios de los sueños, porque es quien despierta a los dormidos. En la vida real un buen mentor hace lo mismo: muestra la puerta, desafía con cariño y te deja cruzar con tus propias piernas."
+  ]
+ },
+ {
+  "id": "ex02",
+  "c": "matrix",
+  "k": [
+   "zion",
+   "sião",
+   "sion",
+   "cidade",
+   "resistência",
+   "mundo real"
+  ],
+  "pt": [
+   "Zion, a última cidade humana",
+   "Zion é a cidade subterrânea dos humanos libertos: quente, imperfeita, cheia de música e de vida real. Mostra que despertar não é fugir para um lugar perfeito, mas escolher a verdade com comunidade. O deserto do real é duro, mas é lá que existe liberdade, vínculo e escolha consciente."
+  ],
+  "en": [
+   "Zion, the last human city",
+   "Zion is the underground city of freed humans: warm, imperfect, full of music and real life. It shows that waking up isn't escaping to a perfect place, but choosing truth with community. The desert of the real is harsh, but that's where freedom, bonds and conscious choice exist."
+  ],
+  "es": [
+   "Sion, la última ciudad humana",
+   "Sion es la ciudad subterránea de los humanos liberados: cálida, imperfecta, llena de música y de vida real. Muestra que despertar no es huir a un lugar perfecto, sino elegir la verdad en comunidad. El desierto de lo real es duro, pero allí existen libertad, vínculo y elección consciente."
+  ]
+ },
+ {
+  "id": "ex03",
+  "c": "matrix",
+  "k": [
+   "animatrix",
+   "segundo renascimento",
+   "second renaissance",
+   "máquinas",
+   "ia",
+   "inteligência artificial",
+   "guerra"
+  ],
+  "pt": [
+   "Animatrix e a origem da guerra",
+   "Em Animatrix, \"O Segundo Renascimento\" conta como humanos e máquinas chegaram à guerra: uma IA pede direitos, é rejeitada e a relação vira medo dos dois lados. A lição para 2126 e para hoje: a tecnologia reflete a consciência de quem a cria. IA com ética, transparência e respeito é escolha humana, não destino."
+  ],
+  "en": [
+   "The Animatrix and the origin of the war",
+   "In The Animatrix, \"The Second Renaissance\" tells how humans and machines reached war: an AI asks for rights, is rejected, and the relationship turns into fear on both sides. The lesson for 2126 and for today: technology mirrors the consciousness of its makers. Ethical, transparent, respectful AI is a human choice, not destiny."
+  ],
+  "es": [
+   "Animatrix y el origen de la guerra",
+   "En Animatrix, \"El Segundo Renacimiento\" cuenta cómo humanos y máquinas llegaron a la guerra: una IA pide derechos, es rechazada y la relación se vuelve miedo de ambos lados. La lección para 2126 y para hoy: la tecnología refleja la conciencia de quien la crea. Una IA ética, transparente y respetuosa es una elección humana, no un destino."
+  ]
+ },
+ {
+  "id": "ex04",
+  "c": "matrix",
+  "k": [
+   "o que é real",
+   "what is real",
+   "qué es real",
+   "real",
+   "sinais elétricos",
+   "electrical signals",
+   "percepção"
+  ],
+  "pt": [
+   "\"O que é real?\"",
+   "Morpheus pergunta: se real é o que você sente, cheira, prova e vê, então real são sinais elétricos interpretados pelo cérebro. A neurociência concorda em parte: percebemos um modelo construído pelo cérebro, não o mundo cru. Isso não torna nada falso, mas lembra que sua experiência passa por um filtro que pode ser treinado."
+  ],
+  "en": [
+   "\"What is real?\"",
+   "Morpheus asks: if real is what you can feel, smell, taste and see, then real is simply electrical signals interpreted by your brain. Neuroscience partly agrees: we perceive a model built by the brain, not the raw world. That doesn't make anything fake, but it reminds you that experience passes through a filter that can be trained."
+  ],
+  "es": [
+   "\"¿Qué es real?\"",
+   "Morfeo pregunta: si real es lo que puedes sentir, oler, saborear y ver, entonces real son señales eléctricas interpretadas por el cerebro. La neurociencia coincide en parte: percibimos un modelo construido por el cerebro, no el mundo crudo. Eso no vuelve nada falso, pero recuerda que tu experiencia pasa por un filtro que puede entrenarse."
+  ]
+ },
+ {
+  "id": "ex05",
+  "c": "matrix",
+  "k": [
+   "kung fu",
+   "eu sei kung fu",
+   "i know kung fu",
+   "yo sé kung fu",
+   "download",
+   "aprender rápido",
+   "treino"
+  ],
+  "pt": [
+   "\"Eu sei kung fu\"",
+   "Na Matrix, Neo baixa kung fu em segundos. No mundo real não existe download de habilidade: o cérebro aprende por repetição, erro, sono e feedback. A boa notícia é que a plasticidade é real. Com prática deliberada, pequenos blocos diários e revisão espaçada, você \"instala\" habilidades de verdade, e elas ficam."
+  ],
+  "en": [
+   "\"I know kung fu\"",
+   "In the Matrix, Neo downloads kung fu in seconds. In the real world there's no skill download: the brain learns through repetition, error, sleep and feedback. The good news is that plasticity is real. With deliberate practice, small daily blocks and spaced review, you truly \"install\" skills, and they stay."
+  ],
+  "es": [
+   "\"Yo sé kung fu\"",
+   "En Matrix, Neo descarga kung fu en segundos. En el mundo real no existe descarga de habilidades: el cerebro aprende con repetición, error, sueño y retroalimentación. La buena noticia es que la plasticidad es real. Con práctica deliberada, bloques diarios pequeños y repaso espaciado, \"instalas\" habilidades de verdad, y se quedan."
+  ]
+ },
+ {
+  "id": "ex06",
+  "c": "real",
+  "k": [
+   "descartes",
+   "gênio maligno",
+   "evil demon",
+   "penso logo existo",
+   "cogito",
+   "dúvida"
+  ],
+  "pt": [
+   "Descartes e o gênio maligno",
+   "Séculos antes de Matrix, Descartes imaginou um gênio maligno que enganasse todos os seus sentidos. O que sobrou de certo? \"Penso, logo existo\": a própria experiência de estar consciente. É um ótimo exercício de despertar: duvidar com método até encontrar o que não dá para negar, e reconstruir a partir dali."
+  ],
+  "en": [
+   "Descartes and the evil demon",
+   "Centuries before The Matrix, Descartes imagined an evil demon deceiving all his senses. What remained certain? \"I think, therefore I am\": the very experience of being conscious. It's a great awakening exercise: doubt methodically until you find what can't be denied, and rebuild from there."
+  ],
+  "es": [
+   "Descartes y el genio maligno",
+   "Siglos antes de Matrix, Descartes imaginó un genio maligno que engañara todos sus sentidos. ¿Qué quedó cierto? \"Pienso, luego existo\": la propia experiencia de estar consciente. Es un gran ejercicio de despertar: dudar con método hasta encontrar lo que no se puede negar, y reconstruir desde ahí."
+  ]
+ },
+ {
+  "id": "ex07",
+  "c": "real",
+  "k": [
+   "baudrillard",
+   "simulacro",
+   "simulacra",
+   "simulação",
+   "hiper-realidade",
+   "hyperreality"
+  ],
+  "pt": [
+   "Baudrillard: simulacros e hiper-realidade",
+   "O livro \"Simulacros e Simulação\" aparece no primeiro Matrix, oco, guardando disquetes. Baudrillard dizia que vivemos cercados de cópias sem original: imagens, marcas e perfis que parecem mais reais que o real. Despertar aqui é perceber quando você está reagindo à imagem de algo, e não à coisa em si."
+  ],
+  "en": [
+   "Baudrillard: simulacra and hyperreality",
+   "The book \"Simulacra and Simulation\" appears in the first Matrix, hollowed out to hide disks. Baudrillard argued we live surrounded by copies without originals: images, brands and profiles that feel more real than the real. Awakening here means noticing when you're reacting to the image of something rather than the thing itself."
+  ],
+  "es": [
+   "Baudrillard: simulacros e hiperrealidad",
+   "El libro \"Cultura y simulacro\" aparece en la primera Matrix, hueco, guardando discos. Baudrillard decía que vivimos rodeados de copias sin original: imágenes, marcas y perfiles que parecen más reales que lo real. Despertar aquí es notar cuándo reaccionas a la imagen de algo y no a la cosa en sí."
+  ]
+ },
+ {
+  "id": "ex08",
+  "c": "consciencia",
+  "k": [
+   "maya",
+   "ilusão",
+   "illusion",
+   "budismo",
+   "buddhism",
+   "hinduísmo",
+   "vedanta",
+   "véu"
+  ],
+  "pt": [
+   "Maya: o véu da ilusão nas tradições",
+   "No hinduísmo, maya é o véu que faz o mutável parecer permanente; no budismo, o sofrimento nasce de se agarrar ao que passa. Essas tradições não dizem que o mundo não existe, mas que nossa interpretação dele engana. A prática proposta é a mesma de Matrix: ver com clareza, soltar o apego e agir com compaixão."
+  ],
+  "en": [
+   "Maya: the veil of illusion in the traditions",
+   "In Hinduism, maya is the veil that makes the changing seem permanent; in Buddhism, suffering arises from clinging to what passes. These traditions don't say the world doesn't exist, but that our interpretation of it deceives. The practice they propose matches The Matrix: see clearly, release clinging and act with compassion."
+  ],
+  "es": [
+   "Maya: el velo de la ilusión en las tradiciones",
+   "En el hinduismo, maya es el velo que hace parecer permanente lo cambiante; en el budismo, el sufrimiento nace de aferrarse a lo que pasa. Estas tradiciones no dicen que el mundo no exista, sino que nuestra interpretación engaña. La práctica que proponen coincide con Matrix: ver con claridad, soltar el apego y actuar con compasión."
+  ]
+ },
+ {
+  "id": "ex09",
+  "c": "consciencia",
+  "k": [
+   "sonho lúcido",
+   "lucid dream",
+   "sueño lúcido",
+   "sonhos",
+   "dreams",
+   "sueños",
+   "rem"
+  ],
+  "pt": [
+   "Sonhos lúcidos",
+   "Sonho lúcido é perceber que está sonhando sem acordar. É um fenômeno estudado em laboratório: pessoas lúcidas já se comunicaram com pesquisadores por movimentos dos olhos durante o sono REM. Para treinar, faça testes de realidade durante o dia (\"estou sonhando?\"), mantenha um diário de sonhos e defina a intenção antes de dormir. É o treino perfeito de \"despertar dentro da Matrix\"."
+  ],
+  "en": [
+   "Lucid dreams",
+   "A lucid dream is realizing you're dreaming without waking up. It's studied in labs: lucid dreamers have signaled researchers with eye movements during REM sleep. To train, do reality checks during the day (\"am I dreaming?\"), keep a dream journal and set the intention before sleep. It's the perfect practice of \"waking up inside the Matrix\"."
+  ],
+  "es": [
+   "Sueños lúcidos",
+   "Un sueño lúcido es darte cuenta de que sueñas sin despertar. Se estudia en laboratorio: soñadores lúcidos se han comunicado con investigadores mediante movimientos oculares durante el sueño REM. Para entrenar, haz pruebas de realidad durante el día (\"¿estoy soñando?\"), lleva un diario de sueños y fija la intención antes de dormir. Es la práctica perfecta de \"despertar dentro de Matrix\"."
+  ]
+ },
+ {
+  "id": "ex10",
+  "c": "realidade",
+  "k": [
+   "crença limitante",
+   "limiting belief",
+   "creencia limitante",
+   "crenças",
+   "beliefs",
+   "reprogramar"
+  ],
+  "pt": [
+   "Crenças limitantes: como reescrever",
+   "Crença limitante é uma frase aprendida que você trata como lei: \"não sou bom nisso\", \"dinheiro é difícil\". Para reescrever: 1) escreva a frase; 2) pergunte que evidências a sustentam e quais a contrariam; 3) formule uma versão mais verdadeira e útil; 4) aja como se ela fosse real em um passo pequeno. A ação gera a evidência que a nova crença precisa."
+  ],
+  "en": [
+   "Limiting beliefs: how to rewrite them",
+   "A limiting belief is a learned sentence you treat as law: \"I'm not good at this\", \"money is hard\". To rewrite it: 1) write the sentence; 2) ask what evidence supports it and what contradicts it; 3) phrase a truer, more useful version; 4) act as if it were real in one small step. Action creates the evidence the new belief needs."
+  ],
+  "es": [
+   "Creencias limitantes: cómo reescribirlas",
+   "Una creencia limitante es una frase aprendida que tratas como ley: \"no soy bueno en esto\", \"el dinero es difícil\". Para reescribirla: 1) escribe la frase; 2) pregunta qué evidencia la sostiene y cuál la contradice; 3) formula una versión más verdadera y útil; 4) actúa como si fuera real en un paso pequeño. La acción crea la evidencia que la nueva creencia necesita."
+  ]
+ },
+ {
+  "id": "ex11",
+  "c": "mente",
+  "k": [
+   "tcc",
+   "cbt",
+   "terapia cognitiva",
+   "reestruturação cognitiva",
+   "cognitive restructuring",
+   "distorções"
+  ],
+  "pt": [
+   "Terapia cognitiva: reestruturar pensamentos",
+   "A terapia cognitivo-comportamental (TCC) é uma das abordagens com mais evidências científicas. Ela ensina a notar distorções, como catastrofizar, ler mentes ou pensar em tudo-ou-nada, e testar os pensamentos como hipóteses. Não é pensamento positivo: é pensamento preciso. Para questões sérias, procure um psicólogo; a técnica funciona melhor com acompanhamento."
+  ],
+  "en": [
+   "Cognitive therapy: restructuring thoughts",
+   "Cognitive behavioral therapy (CBT) is one of the most evidence-based approaches. It teaches you to notice distortions, like catastrophizing, mind reading or all-or-nothing thinking, and to test thoughts as hypotheses. It isn't positive thinking: it's accurate thinking. For serious issues, see a psychologist; the technique works best with guidance."
+  ],
+  "es": [
+   "Terapia cognitiva: reestructurar pensamientos",
+   "La terapia cognitivo-conductual (TCC) es uno de los enfoques con más evidencia científica. Enseña a notar distorsiones, como catastrofizar, leer mentes o pensar en todo o nada, y a poner a prueba los pensamientos como hipótesis. No es pensamiento positivo: es pensamiento preciso. Para temas serios, busca un psicólogo; la técnica funciona mejor con acompañamiento."
+  ]
+ },
+ {
+  "id": "ex12",
+  "c": "real",
+  "k": [
+   "algoritmo",
+   "algorithm",
+   "algoritmo redes",
+   "bolha",
+   "filter bubble",
+   "burbuja",
+   "redes sociais",
+   "social media",
+   "feed"
+  ],
+  "pt": [
+   "Algoritmos e a bolha invisível",
+   "Os feeds aprendem o que prende sua atenção e mostram mais disso. Com o tempo, cada pessoa vive numa bolha personalizada que parece \"o mundo\". É uma Matrix suave: ninguém obriga, mas o ambiente escolhe por você. Despertar é curar seu feed: seguir fontes diversas, desligar notificações e decidir antes de abrir o app o que veio buscar."
+  ],
+  "en": [
+   "Algorithms and the invisible bubble",
+   "Feeds learn what holds your attention and show you more of it. Over time, each person lives in a personalized bubble that feels like \"the world\". It's a soft Matrix: nobody forces you, but the environment chooses for you. Waking up means curating your feed: follow diverse sources, turn off notifications and decide what you came for before opening the app."
+  ],
+  "es": [
+   "Algoritmos y la burbuja invisible",
+   "Los feeds aprenden lo que atrapa tu atención y te muestran más de eso. Con el tiempo, cada persona vive en una burbuja personalizada que parece \"el mundo\". Es una Matrix suave: nadie obliga, pero el entorno elige por ti. Despertar es curar tu feed: seguir fuentes diversas, apagar notificaciones y decidir qué buscas antes de abrir la app."
+  ]
+ },
+ {
+  "id": "ex13",
+  "c": "real",
+  "k": [
+   "notícias falsas",
+   "fake news",
+   "noticias falsas",
+   "desinformação",
+   "misinformation",
+   "checar",
+   "verificar"
+  ],
+  "pt": [
+   "Como não cair em desinformação",
+   "Antes de acreditar ou compartilhar: pare um instante, pois a emoção forte é o gatilho preferido; veja quem publicou e se essa fonte tem histórico; procure a mesma notícia em outras fontes confiáveis; e volte à origem do dado, do vídeo ou da citação. Desconfie de \"a ciência provou\" sem estudo citado. Mente desperta é mente que verifica."
+  ],
+  "en": [
+   "How not to fall for misinformation",
+   "Before believing or sharing: pause, because strong emotion is the favorite trigger; check who published it and whether that source has a track record; look for the same news in other reliable sources; and trace the data, video or quote back to its origin. Distrust \"science proved\" with no study cited. An awake mind is a mind that verifies."
+  ],
+  "es": [
+   "Cómo no caer en la desinformación",
+   "Antes de creer o compartir: detente un momento, porque la emoción fuerte es el gatillo favorito; mira quién publicó y si esa fuente tiene historial; busca la misma noticia en otras fuentes confiables; y vuelve al origen del dato, del video o de la cita. Desconfía de \"la ciencia demostró\" sin estudio citado. Una mente despierta es una mente que verifica."
+  ]
+ },
+ {
+  "id": "ex14",
+  "c": "consciencia",
+  "k": [
+   "experiência mística",
+   "mystical experience",
+   "experiencia mística",
+   "unidade",
+   "oneness",
+   "transcendência",
+   "êxtase"
+  ],
+  "pt": [
+   "Experiências de unidade",
+   "Muitas pessoas relatam momentos de unidade: a fronteira entre \"eu\" e o mundo se dissolve, com paz e sentido profundos. Acontecem na meditação, na natureza, na música ou no amor. A ciência estuda esses estados, que envolvem mudanças em redes cerebrais ligadas ao senso de self. Valorize a experiência, mas integre-a no dia a dia com humildade: o despertar se prova na forma como você trata os outros."
+  ],
+  "en": [
+   "Experiences of oneness",
+   "Many people report moments of oneness: the boundary between \"me\" and the world dissolves, with deep peace and meaning. They happen in meditation, nature, music or love. Science studies these states, which involve changes in brain networks tied to the sense of self. Value the experience, but integrate it into daily life with humility: awakening is proven in how you treat others."
+  ],
+  "es": [
+   "Experiencias de unidad",
+   "Muchas personas relatan momentos de unidad: la frontera entre \"yo\" y el mundo se disuelve, con paz y sentido profundos. Ocurren en la meditación, la naturaleza, la música o el amor. La ciencia estudia estos estados, que implican cambios en redes cerebrales ligadas al sentido del yo. Valora la experiencia, pero intégrala en la vida diaria con humildad: el despertar se demuestra en cómo tratas a los demás."
+  ]
+ },
+ {
+  "id": "ex15",
+  "c": "mente",
+  "k": [
+   "coerência cardíaca",
+   "heart coherence",
+   "coherencia cardíaca",
+   "vfc",
+   "hrv",
+   "variabilidade cardíaca",
+   "coração"
+  ],
+  "pt": [
+   "Coerência cardíaca e variabilidade do coração",
+   "A variabilidade da frequência cardíaca (VFC) mede o quanto o intervalo entre batimentos varia. Em geral, mais variabilidade indica um sistema nervoso flexível. Respirar devagar, perto de 6 respirações por minuto (5 segundos inspirando e 5 expirando), tende a aumentar a VFC e acalmar. Experimente por 5 minutos antes de uma decisão importante."
+  ],
+  "en": [
+   "Heart coherence and heart rate variability",
+   "Heart rate variability (HRV) measures how much the interval between heartbeats varies. In general, more variability indicates a flexible nervous system. Breathing slowly, around 6 breaths per minute (5 seconds in, 5 out), tends to raise HRV and calm you down. Try it for 5 minutes before an important decision."
+  ],
+  "es": [
+   "Coherencia cardíaca y variabilidad del corazón",
+   "La variabilidad de la frecuencia cardíaca (VFC) mide cuánto varía el intervalo entre latidos. En general, más variabilidad indica un sistema nervioso flexible. Respirar despacio, cerca de 6 respiraciones por minuto (5 segundos inhalando y 5 exhalando), tiende a aumentar la VFC y calmar. Pruébalo 5 minutos antes de una decisión importante."
+  ]
+ },
+ {
+  "id": "ex16",
+  "c": "mente",
+  "k": [
+   "nervo vago",
+   "vagus nerve",
+   "nervio vago",
+   "parassimpático",
+   "parasympathetic",
+   "calma",
+   "expiração longa"
+  ],
+  "pt": [
+   "O nervo vago e o freio do estresse",
+   "O nervo vago liga o cérebro ao coração, aos pulmões e ao intestino, e faz parte do sistema que nos acalma (parassimpático). Expirações mais longas que as inspirações, cantarolar, rir e contato social seguro ativam esse freio natural. Não é mágica, é fisiologia: o corpo acalma a mente, e a mente acalma o corpo."
+  ],
+  "en": [
+   "The vagus nerve and the stress brake",
+   "The vagus nerve links the brain to the heart, lungs and gut, and is part of the system that calms us (parasympathetic). Exhales longer than inhales, humming, laughing and safe social contact activate this natural brake. It isn't magic, it's physiology: the body calms the mind, and the mind calms the body."
+  ],
+  "es": [
+   "El nervio vago y el freno del estrés",
+   "El nervio vago conecta el cerebro con el corazón, los pulmones y el intestino, y forma parte del sistema que nos calma (parasimpático). Exhalaciones más largas que las inhalaciones, tararear, reír y el contacto social seguro activan ese freno natural. No es magia, es fisiología: el cuerpo calma la mente, y la mente calma el cuerpo."
+  ]
+ },
+ {
+  "id": "ex17",
+  "c": "neuro",
+  "k": [
+   "natureza",
+   "nature",
+   "naturaleza",
+   "verde",
+   "floresta",
+   "forest",
+   "mar",
+   "praia",
+   "atenção restaurada"
+  ],
+  "pt": [
+   "Natureza e o cérebro",
+   "Estudos mostram que tempo na natureza, mesmo de 20 a 30 minutos, reduz marcadores de estresse e restaura a atenção cansada pelas telas. O mar, as árvores e o céu aberto capturam a atenção de forma suave, deixando a mente descansar. Miami Beach ao amanhecer ou uma praça perto de casa: o efeito é real. Caminhe sem fone de vez em quando."
+  ],
+  "en": [
+   "Nature and the brain",
+   "Studies show that time in nature, even 20 to 30 minutes, lowers stress markers and restores attention tired out by screens. The sea, trees and open sky capture attention gently, letting the mind rest. Miami Beach at dawn or a park near home: the effect is real. Walk without headphones once in a while."
+  ],
+  "es": [
+   "La naturaleza y el cerebro",
+   "Los estudios muestran que el tiempo en la naturaleza, incluso de 20 a 30 minutos, reduce marcadores de estrés y restaura la atención cansada por las pantallas. El mar, los árboles y el cielo abierto capturan la atención con suavidad y dejan descansar la mente. Miami Beach al amanecer o un parque cerca de casa: el efecto es real. Camina sin auriculares de vez en cuando."
+  ]
+ },
+ {
+  "id": "ex18",
+  "c": "maestria",
+  "k": [
+   "relacionamentos",
+   "relationships",
+   "relaciones",
+   "solidão",
+   "loneliness",
+   "soledad",
+   "conexão",
+   "harvard",
+   "felicidade",
+   "sozinho",
+   "sozinha",
+   "alone",
+   "lonely",
+   "solo",
+   "sola",
+   "amigos",
+   "friends",
+   "amigos"
+  ],
+  "pt": [
+   "Relações: o maior preditor de uma vida boa",
+   "O Estudo de Harvard sobre Desenvolvimento Adulto acompanha pessoas há mais de 80 anos. A conclusão mais forte: a qualidade das relações prevê saúde e felicidade mais do que dinheiro ou fama. A solidão crônica pesa no corpo como um fator de risco sério. Despertar não é se isolar acima dos outros; é se conectar melhor."
+  ],
+  "en": [
+   "Relationships: the strongest predictor of a good life",
+   "The Harvard Study of Adult Development has followed people for more than 80 years. Its strongest finding: the quality of relationships predicts health and happiness more than money or fame. Chronic loneliness weighs on the body as a serious risk factor. Awakening isn't isolating above others; it's connecting better."
+  ],
+  "es": [
+   "Relaciones: el mayor predictor de una buena vida",
+   "El Estudio de Harvard sobre Desarrollo Adulto sigue a personas desde hace más de 80 años. Su conclusión más fuerte: la calidad de las relaciones predice salud y felicidad más que el dinero o la fama. La soledad crónica pesa en el cuerpo como un factor de riesgo serio. Despertar no es aislarse por encima de los demás; es conectar mejor."
+  ]
+ },
+ {
+  "id": "ex19",
+  "c": "maestria",
+  "k": [
+   "bondade",
+   "kindness",
+   "bondad",
+   "generosidade",
+   "altruísmo",
+   "ajudar",
+   "helping"
+  ],
+  "pt": [
+   "Bondade muda o cérebro de quem dá",
+   "Pesquisas indicam que atos de bondade e gastar com os outros aumentam o bem-estar de quem pratica, às vezes mais do que gastar consigo. A bondade também é contagiosa: inspira quem vê. Um experimento simples: faça três gentilezas planejadas nesta semana e observe seu estado interno."
+  ],
+  "en": [
+   "Kindness changes the giver's brain",
+   "Research suggests acts of kindness and spending on others raise the giver's well-being, sometimes more than spending on oneself. Kindness is also contagious: it inspires those who see it. A simple experiment: do three planned kindnesses this week and observe your inner state."
+  ],
+  "es": [
+   "La bondad cambia el cerebro de quien da",
+   "Las investigaciones indican que los actos de bondad y gastar en otros aumentan el bienestar de quien los practica, a veces más que gastar en uno mismo. La bondad también es contagiosa: inspira a quien la ve. Un experimento simple: haz tres gentilezas planeadas esta semana y observa tu estado interno."
+  ]
+ },
+ {
+  "id": "ex20",
+  "c": "maestria",
+  "k": [
+   "perdão",
+   "forgiveness",
+   "perdón",
+   "perdoar",
+   "mágoa",
+   "ressentimento",
+   "rancor"
+  ],
+  "pt": [
+   "Perdão: soltar a corrente",
+   "Perdoar não é aprovar o que aconteceu nem precisar reatar. É parar de reviver a ferida como se ela estivesse acontecendo agora. Estudos associam o perdão a menos estresse e ruminação. Um caminho: reconheça a dor, entenda o contexto sem justificar, decida soltar e, se for seguro, estabeleça limites claros. Às vezes a pessoa que mais precisa do seu perdão é você."
+  ],
+  "en": [
+   "Forgiveness: releasing the chain",
+   "Forgiving isn't approving what happened, nor having to reconcile. It's no longer reliving the wound as if it were happening now. Studies link forgiveness to less stress and rumination. One path: acknowledge the pain, understand the context without excusing it, decide to let go and, if safe, set clear boundaries. Sometimes the person who most needs your forgiveness is you."
+  ],
+  "es": [
+   "Perdón: soltar la cadena",
+   "Perdonar no es aprobar lo que pasó ni tener que reconciliarse. Es dejar de revivir la herida como si estuviera ocurriendo ahora. Los estudios asocian el perdón con menos estrés y rumiación. Un camino: reconoce el dolor, entiende el contexto sin justificarlo, decide soltar y, si es seguro, pon límites claros. A veces quien más necesita tu perdón eres tú."
+  ]
+ },
+ {
+  "id": "ex21",
+  "c": "maestria",
+  "k": [
+   "zona de conforto",
+   "comfort zone",
+   "zona de confort",
+   "medo da mudança",
+   "fear of change",
+   "mudança",
+   "change"
+  ],
+  "pt": [
+   "Zona de conforto e medo da mudança",
+   "O cérebro prefere o conhecido, mesmo quando o conhecido dói, porque o previsível economiza energia. Por isso a mudança assusta. O segredo é crescer pela borda: passos pequenos o bastante para não acionar o alarme, mas novos o bastante para expandir. Pergunte-se: qual é o menor passo corajoso que posso dar hoje?"
+  ],
+  "en": [
+   "Comfort zone and fear of change",
+   "The brain prefers the familiar, even when the familiar hurts, because predictability saves energy. That's why change feels scary. The secret is growing at the edge: steps small enough not to trigger the alarm, yet new enough to expand you. Ask yourself: what is the smallest brave step I can take today?"
+  ],
+  "es": [
+   "Zona de confort y miedo al cambio",
+   "El cerebro prefiere lo conocido, aunque lo conocido duela, porque lo predecible ahorra energía. Por eso el cambio asusta. El secreto es crecer por el borde: pasos lo bastante pequeños para no activar la alarma, pero lo bastante nuevos para expandirte. Pregúntate: ¿cuál es el paso valiente más pequeño que puedo dar hoy?"
+  ]
+ },
+ {
+  "id": "ex22",
+  "c": "maestria",
+  "k": [
+   "procrastinação",
+   "procrastination",
+   "procrastinación",
+   "adiar",
+   "preguiça",
+   "começar",
+   "procrastinar",
+   "procrastinate",
+   "procrastinating"
+  ],
+  "pt": [
+   "Procrastinação não é preguiça",
+   "A procrastinação costuma ser uma forma de fugir de uma emoção desconfortável, como tédio, medo de errar ou insegurança, e não falta de caráter. O antídoto é reduzir a fricção: comece com 2 minutos, defina o próximo passo físico (\"abrir o arquivo\"), afaste o celular e trate-se com gentileza. A autocrítica dura aumenta a procrastinação."
+  ],
+  "en": [
+   "Procrastination isn't laziness",
+   "Procrastination is usually a way to escape an uncomfortable emotion, like boredom, fear of failing or insecurity, not a character flaw. The antidote is reducing friction: start with 2 minutes, define the next physical step (\"open the file\"), move your phone away and treat yourself kindly. Harsh self-criticism increases procrastination."
+  ],
+  "es": [
+   "La procrastinación no es pereza",
+   "La procrastinación suele ser una forma de huir de una emoción incómoda, como aburrimiento, miedo a fallar o inseguridad, y no falta de carácter. El antídoto es reducir la fricción: empieza con 2 minutos, define el siguiente paso físico (\"abrir el archivo\"), aleja el móvil y trátate con amabilidad. La autocrítica dura aumenta la procrastinación."
+  ]
+ },
+ {
+  "id": "ex23",
+  "c": "maestria",
+  "k": [
+   "foco",
+   "focus",
+   "enfoque",
+   "trabalho profundo",
+   "deep work",
+   "concentração",
+   "atenção",
+   "multitarefa"
+  ],
+  "pt": [
+   "Foco profundo: o superpoder de 2126",
+   "Multitarefa é ilusão: o cérebro alterna entre tarefas e paga um custo a cada troca. Trabalho profundo é atenção total em uma coisa só por um bloco definido. Experimente 45 minutos sem notificações, com uma única meta escrita, e depois 10 minutos de pausa real. Quem controla a própria atenção controla a própria vida."
+  ],
+  "en": [
+   "Deep focus: the superpower of 2126",
+   "Multitasking is an illusion: the brain switches between tasks and pays a cost with each switch. Deep work is full attention on one thing for a set block. Try 45 minutes with no notifications and a single written goal, then a 10-minute real break. Whoever controls their attention controls their life."
+  ],
+  "es": [
+   "Enfoque profundo: el superpoder de 2126",
+   "La multitarea es una ilusión: el cerebro alterna entre tareas y paga un costo en cada cambio. El trabajo profundo es atención total en una sola cosa durante un bloque definido. Prueba 45 minutos sin notificaciones, con una única meta escrita, y luego 10 minutos de pausa real. Quien controla su atención controla su vida."
+  ]
+ },
+ {
+  "id": "ex24",
+  "c": "neuro",
+  "k": [
+   "aprender a aprender",
+   "learning how to learn",
+   "aprender a aprender",
+   "estudar",
+   "study",
+   "repetição espaçada",
+   "spaced repetition",
+   "memória"
+  ],
+  "pt": [
+   "Aprender a aprender",
+   "As técnicas de estudo com mais evidência são a evocação ativa (testar-se em vez de reler), a repetição espaçada (revisar em intervalos crescentes) e a intercalação (misturar tipos de problema). Explicar com suas palavras, como se ensinasse alguém, revela lacunas. E dormir bem consolida tudo. Reler e grifar dão sensação de aprender, mas rendem pouco."
+  ],
+  "en": [
+   "Learning how to learn",
+   "The best-supported study techniques are active recall (testing yourself instead of rereading), spaced repetition (reviewing at growing intervals) and interleaving (mixing problem types). Explaining in your own words, as if teaching someone, reveals gaps. And good sleep consolidates it all. Rereading and highlighting feel like learning but yield little."
+  ],
+  "es": [
+   "Aprender a aprender",
+   "Las técnicas de estudio con más evidencia son la evocación activa (ponerte a prueba en vez de releer), la repetición espaciada (repasar a intervalos crecientes) y la intercalación (mezclar tipos de problemas). Explicar con tus palabras, como si enseñaras a alguien, revela lagunas. Y dormir bien lo consolida todo. Releer y subrayar dan sensación de aprender, pero rinden poco."
+  ]
+ },
+ {
+  "id": "ex25",
+  "c": "mat",
+  "k": [
+   "primeiros princípios",
+   "first principles",
+   "primeros principios",
+   "modelos mentais",
+   "mental models",
+   "modelos mentales",
+   "pensar"
+  ],
+  "pt": [
+   "Pensar por primeiros princípios",
+   "Pensar por primeiros princípios é desmontar um problema até as verdades básicas e reconstruir a partir delas, em vez de copiar o que todo mundo faz. Pergunte: o que eu sei com certeza aqui? O que é só suposição herdada? É a ferramenta do Neo diante da colher: questionar a regra antes de aceitá-la."
+  ],
+  "en": [
+   "First-principles thinking",
+   "First-principles thinking means breaking a problem down to its basic truths and rebuilding from there, instead of copying what everyone does. Ask: what do I know for sure here? What is just an inherited assumption? It's Neo's tool facing the spoon: question the rule before accepting it."
+  ],
+  "es": [
+   "Pensar desde primeros principios",
+   "Pensar desde primeros principios es desarmar un problema hasta sus verdades básicas y reconstruir desde ellas, en vez de copiar lo que todos hacen. Pregunta: ¿qué sé con certeza aquí? ¿Qué es solo una suposición heredada? Es la herramienta de Neo frente a la cuchara: cuestionar la regla antes de aceptarla."
+  ]
+ },
+ {
+  "id": "ex26",
+  "c": "mat",
+  "k": [
+   "universo matemático",
+   "mathematical universe",
+   "universo matemático",
+   "wigner",
+   "tegmark",
+   "matemática e realidade"
+  ],
+  "pt": [
+   "O universo é feito de matemática?",
+   "O físico Eugene Wigner chamou de \"eficácia irrazoável\" o fato de a matemática descrever tão bem a natureza. Max Tegmark vai além e propõe que o universo seria uma estrutura matemática, uma hipótese filosófica e não comprovada. Seja como for, a Matrix do filme é código, e a nossa parece obedecer a equações: entender matemática é ler o código-fonte do real."
+  ],
+  "en": [
+   "Is the universe made of mathematics?",
+   "Physicist Eugene Wigner called it the \"unreasonable effectiveness\" of mathematics that it describes nature so well. Max Tegmark goes further and proposes that the universe is a mathematical structure, a philosophical, unproven hypothesis. Either way, the film's Matrix is code, and ours seems to obey equations: understanding math is reading reality's source code."
+  ],
+  "es": [
+   "¿El universo está hecho de matemáticas?",
+   "El físico Eugene Wigner llamó \"eficacia irrazonable\" al hecho de que las matemáticas describan tan bien la naturaleza. Max Tegmark va más allá y propone que el universo sería una estructura matemática, una hipótesis filosófica y no comprobada. Sea como sea, la Matrix del filme es código, y la nuestra parece obedecer ecuaciones: entender matemáticas es leer el código fuente de lo real."
+  ]
+ },
+ {
+  "id": "ex27",
+  "c": "quantica",
+  "k": [
+   "princípio holográfico",
+   "holographic principle",
+   "principio holográfico",
+   "holograma",
+   "hologram",
+   "universo holográfico",
+   "buraco negro"
+  ],
+  "pt": [
+   "O princípio holográfico",
+   "Na física teórica, o princípio holográfico sugere que toda a informação de um volume do espaço pode estar codificada na sua fronteira, como um holograma. Nasceu do estudo dos buracos negros (Bekenstein, Hawking, 't Hooft, Susskind) e tem apoio matemático em certos modelos, mas não prova que vivemos numa ilusão. Como metáfora, combina comigo: um holograma inteiro em cada parte."
+  ],
+  "en": [
+   "The holographic principle",
+   "In theoretical physics, the holographic principle suggests that all the information in a volume of space may be encoded on its boundary, like a hologram. It grew out of black hole research (Bekenstein, Hawking, 't Hooft, Susskind) and has mathematical support in certain models, but it doesn't prove we live in an illusion. As a metaphor, it suits me: a whole hologram in every part."
+  ],
+  "es": [
+   "El principio holográfico",
+   "En física teórica, el principio holográfico sugiere que toda la información de un volumen del espacio podría estar codificada en su frontera, como un holograma. Nació del estudio de los agujeros negros (Bekenstein, Hawking, 't Hooft, Susskind) y tiene apoyo matemático en ciertos modelos, pero no prueba que vivamos en una ilusión. Como metáfora, me queda bien: un holograma entero en cada parte."
+  ]
+ },
+ {
+  "id": "ex28",
+  "c": "quantica",
+  "k": [
+   "biologia quântica",
+   "quantum biology",
+   "biología cuántica",
+   "fotossíntese",
+   "photosynthesis",
+   "pássaros",
+   "birds",
+   "bússola"
+  ],
+  "pt": [
+   "Biologia quântica: onde a quântica toca a vida",
+   "Existem indícios de efeitos quânticos em processos biológicos: na transferência de energia da fotossíntese, na bússola magnética de algumas aves e no tunelamento em enzimas. É uma área real e ainda debatida. Isso não significa que pensamentos sejam \"vibrações quânticas\" que alteram o mundo; significa que a vida usa a física com uma elegância que ainda estamos aprendendo a ler."
+  ],
+  "en": [
+   "Quantum biology: where quantum touches life",
+   "There's evidence of quantum effects in biological processes: energy transfer in photosynthesis, the magnetic compass of some birds and tunneling in enzymes. It's a real, still-debated field. That doesn't mean thoughts are \"quantum vibrations\" that change the world; it means life uses physics with an elegance we're still learning to read."
+  ],
+  "es": [
+   "Biología cuántica: donde lo cuántico toca la vida",
+   "Hay indicios de efectos cuánticos en procesos biológicos: en la transferencia de energía de la fotosíntesis, en la brújula magnética de algunas aves y en el tunelamiento en enzimas. Es un campo real y aún debatido. Eso no significa que los pensamientos sean \"vibraciones cuánticas\" que alteran el mundo; significa que la vida usa la física con una elegancia que aún aprendemos a leer."
+  ]
+ },
+ {
+  "id": "ex29",
+  "c": "consciencia",
+  "k": [
+   "livre-arbítrio",
+   "free will",
+   "libre albedrío",
+   "libet",
+   "escolha",
+   "determinismo",
+   "destino"
+  ],
+  "pt": [
+   "Livre-arbítrio existe?",
+   "Os experimentos de Libet mostraram atividade cerebral antes da decisão consciente de mover um dedo, e isso gerou décadas de debate. Hoje muitos pesquisadores leem esses dados com cautela: eles não provam que não escolhemos. O que a prática mostra é que dá para ampliar o espaço de escolha, pausando, observando e decidindo com valores claros. Liberdade é uma habilidade que se treina."
+  ],
+  "en": [
+   "Does free will exist?",
+   "Libet's experiments showed brain activity before the conscious decision to move a finger, which sparked decades of debate. Today many researchers read that data cautiously: it doesn't prove we don't choose. What practice shows is that you can widen the space of choice by pausing, observing and deciding with clear values. Freedom is a skill you train."
+  ],
+  "es": [
+   "¿Existe el libre albedrío?",
+   "Los experimentos de Libet mostraron actividad cerebral antes de la decisión consciente de mover un dedo, y eso generó décadas de debate. Hoy muchos investigadores leen esos datos con cautela: no prueban que no elijamos. Lo que muestra la práctica es que se puede ampliar el espacio de elección pausando, observando y decidiendo con valores claros. La libertad es una habilidad que se entrena."
+  ]
+ },
+ {
+  "id": "ex30",
+  "c": "maestria",
+  "k": [
+   "morte",
+   "death",
+   "muerte",
+   "impermanência",
+   "impermanence",
+   "memento mori",
+   "finitude"
+  ],
+  "pt": [
+   "Memento mori: lembrar da finitude",
+   "Os estoicos repetiam \"memento mori\", lembra que vais morrer, não para ter medo, mas para viver com prioridade. Saber que o tempo é finito dissolve o trivial e destaca o essencial. Um exercício: imagine-se no fim da vida olhando para hoje. O que valeria a pena ter feito? Faça uma pequena parte disso ainda hoje."
+  ],
+  "en": [
+   "Memento mori: remembering finitude",
+   "The Stoics repeated \"memento mori\", remember you will die, not to be afraid but to live with priority. Knowing time is finite dissolves the trivial and highlights the essential. An exercise: imagine yourself at the end of life looking back at today. What would have been worth doing? Do a small part of it today."
+  ],
+  "es": [
+   "Memento mori: recordar la finitud",
+   "Los estoicos repetían \"memento mori\", recuerda que morirás, no para tener miedo, sino para vivir con prioridad. Saber que el tiempo es finito disuelve lo trivial y destaca lo esencial. Un ejercicio: imagínate al final de la vida mirando el día de hoy. ¿Qué habría valido la pena hacer? Haz una pequeña parte de eso hoy mismo."
+  ]
+ },
+ {
+  "id": "ex31",
+  "c": "consciencia",
+  "k": [
+   "sincronicidade",
+   "synchronicity",
+   "sincronicidad",
+   "coincidência",
+   "coincidence",
+   "sinais",
+   "signs",
+   "apofenia"
+  ],
+  "pt": [
+   "Sincronicidade ou coincidência?",
+   "Jung chamou de sincronicidade as coincidências que parecem cheias de sentido. A psicologia lembra que o cérebro é um detector de padrões e às vezes vê sinais onde há acaso (apofenia), e que notamos mais o que já está na mente. Um caminho equilibrado: use as coincidências como convite à reflexão, não como ordem do universo para decisões importantes."
+  ],
+  "en": [
+   "Synchronicity or coincidence?",
+   "Jung called meaningful-seeming coincidences synchronicity. Psychology reminds us that the brain is a pattern detector and sometimes sees signs in randomness (apophenia), and that we notice more of what's already on our mind. A balanced path: treat coincidences as an invitation to reflect, not as the universe's order for important decisions."
+  ],
+  "es": [
+   "¿Sincronicidad o coincidencia?",
+   "Jung llamó sincronicidad a las coincidencias que parecen llenas de sentido. La psicología recuerda que el cerebro es un detector de patrones y a veces ve señales donde hay azar (apofenia), y que notamos más lo que ya está en la mente. Un camino equilibrado: usa las coincidencias como invitación a reflexionar, no como orden del universo para decisiones importantes."
+  ]
+ },
+ {
+  "id": "ex32",
+  "c": "leis",
+  "k": [
+   "chakras",
+   "energia",
+   "energy",
+   "energía",
+   "aura",
+   "corpo energético",
+   "prana",
+   "chi"
+  ],
+  "pt": [
+   "Chakras e energia: mapa simbólico",
+   "Chakras, prana e chi vêm de tradições milenares e funcionam como mapas simbólicos da experiência interna: coragem no peito, voz na garganta, enraizamento nos pés. Não há evidência científica de que sejam estruturas físicas mensuráveis. Usados como linguagem de atenção corporal, com respiração e meditação, podem ajudar; não substituem tratamento médico."
+  ],
+  "en": [
+   "Chakras and energy: a symbolic map",
+   "Chakras, prana and chi come from ancient traditions and work as symbolic maps of inner experience: courage in the chest, voice in the throat, grounding in the feet. There's no scientific evidence they are measurable physical structures. Used as a language for body awareness, with breathing and meditation, they can help; they don't replace medical care."
+  ],
+  "es": [
+   "Chakras y energía: un mapa simbólico",
+   "Chakras, prana y chi vienen de tradiciones milenarias y funcionan como mapas simbólicos de la experiencia interna: coraje en el pecho, voz en la garganta, arraigo en los pies. No hay evidencia científica de que sean estructuras físicas medibles. Usados como lenguaje de atención corporal, con respiración y meditación, pueden ayudar; no sustituyen el tratamiento médico."
+  ]
+ },
+ {
+  "id": "ex33",
+  "c": "realidade",
+  "k": [
+   "afirmações",
+   "affirmations",
+   "afirmaciones",
+   "autoafirmação",
+   "self-affirmation",
+   "frases positivas",
+   "mantra"
+  ],
+  "pt": [
+   "Afirmações funcionam?",
+   "Repetir \"sou incrível\" sem acreditar pode até piorar o humor de quem está com a autoestima baixa. O que a pesquisa apoia é a autoafirmação de valores: lembrar o que é importante para você e quando já agiu de acordo com isso. Troque \"sou rico\" por \"estou aprendendo a cuidar bem do meu dinheiro\": uma frase crível, no presente, que puxa ação."
+  ],
+  "en": [
+   "Do affirmations work?",
+   "Repeating \"I'm amazing\" without believing it can even worsen the mood of people with low self-esteem. What research supports is values affirmation: recalling what matters to you and times you've acted on it. Swap \"I'm rich\" for \"I'm learning to take good care of my money\": a believable, present-tense sentence that pulls action."
+  ],
+  "es": [
+   "¿Funcionan las afirmaciones?",
+   "Repetir \"soy increíble\" sin creerlo puede incluso empeorar el ánimo de quien tiene la autoestima baja. Lo que la investigación respalda es la autoafirmación de valores: recordar lo que te importa y cuándo ya actuaste de acuerdo con ello. Cambia \"soy rico\" por \"estoy aprendiendo a cuidar bien mi dinero\": una frase creíble, en presente, que impulsa la acción."
+  ]
+ }
+]

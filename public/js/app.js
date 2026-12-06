@@ -191,7 +191,7 @@ async function perguntar(q) {
   addEu(q); $('#q').value = '';
   await kb();
   const r = search(IDX[S.lang], q, 4);
-  const forte = r[0] && r[0].score >= 5 && r[0].cov >= 0.5;
+  const forte = r[0] && r[0].score >= 3.5 && r[0].cov >= 0.5;
   if (forte) {
     const e = r[0].e;
     addEla(`${e.t}\n${e.a}`, { clip: e.id, deeper: q, refs: r.slice(1, 4).map(x => x.e) });

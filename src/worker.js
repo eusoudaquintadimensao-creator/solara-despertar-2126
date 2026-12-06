@@ -49,7 +49,7 @@ async function chat(req, env) {
   const lang = LANGS[b.lang] ? b.lang : 'pt';
   if (!q) return json({ erro: 'vazio' }, 400);
   const { idx } = await index(env, lang, new URL(req.url).origin);
-  const top = search(idx, q, 6);
+  const top = search(idx, q, 5);
   const ctx = top.map(r => `[${r.e.id}] ${r.e.t}: ${r.e.a}`).join('\n\n') || '(sem trechos relevantes)';
   const hist = (Array.isArray(b.hist) ? b.hist : []).slice(-6)
     .filter(m => m && (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string')
@@ -61,7 +61,10 @@ async function chat(req, env) {
       const out = await env.AI.run(model, { messages, max_tokens: 420, temperature: 0.6 });
       const answer = String(out?.response ?? out?.result?.response ?? '').trim();
       if (answer) return json({ answer, refs: top.slice(0, 4).map(r => r.e.id), model: model.split('/').pop() });
-    } catch (e) { console.log('ai-fail', model, String(e).slice(0, 200)); }
+    } catch (e) {
+      console.log('ai-fail', model, String(e).slice(0, 200));
+      if (/4006|daily free allocation/.test(String(e))) return json({ erro: 'cota', refs: top.map(r => r.e.id) }, 503);
+    }
   }
   return json({ erro: 'ia-indisponivel', refs: top.map(r => r.e.id) }, 502);
 }

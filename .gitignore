@@ -4,3 +4,4 @@ node_modules/
 tools/vozes.log
 .dev.vars
 *.pyc
+tools/vozes2.out
