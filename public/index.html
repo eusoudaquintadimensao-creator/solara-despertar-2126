@@ -19,8 +19,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/img/solara-face.webp" as="image">
-<link rel="stylesheet" href="/css/app.css?v=05badf0076">
-<script type="module" src="/js/app.js?v=05badf0076"></script>
+<link rel="stylesheet" href="/css/app.css?v=55fb42b2ff">
+<script type="module" src="/js/app.js?v=55fb42b2ff"></script>
 </head>
 <body class="home">
 <canvas id="rain" aria-hidden="true"></canvas>
@@ -29,7 +29,7 @@
 
 <div id="boot" role="dialog" aria-modal="true" aria-labelledby="boot-t">
   <div class="boot-in">
-    <p class="boot-code" id="boot-code">SYS://2126 · SOLARA.HOLO · v05badf0076</p>
+    <p class="boot-code" id="boot-code">SYS://2126 · SOLARA.HOLO · v55fb42b2ff</p>
     <h1 id="boot-t" class="boot-title"><span>SOLARA</span><span>DESPERTAR</span><em>2126</em></h1>
     <p class="boot-sub" data-i="bootSub">O Despertar da Matrix</p>
     <div class="boot-langs" role="group" aria-label="Idioma / Language">
@@ -55,6 +55,9 @@
     <div class="langs" role="group" aria-label="Idioma">
       <button type="button" data-lang="pt">PT</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="es">ES</button>
     </div>
+    <button type="button" class="icon-b" data-go="sobre" aria-label="Sobre" title="Sobre">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>
+    </button>
     <button type="button" id="b-som" class="icon-b" aria-label="Som" aria-pressed="true">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M16 9l5 6M21 9l-5 6"/></svg>
     </button>
@@ -81,6 +84,8 @@
         <button type="button" class="btn" data-go="jornada" data-i="ctaJornada">Iniciar jornada</button>
         <button type="button" class="btn ghost" data-go="oraculo" data-i="ctaOraculo">Perguntar à Solara</button>
         <button type="button" class="btn ghost" data-go="jogos" data-i="ctaJogos">Jogos</button>
+        <button type="button" class="btn gold" data-go="livro" data-i="ctaLivro">Ler o livro</button>
+        <button type="button" class="btn ghost" data-go="frases" data-i="ctaFrases">Frases da Matrix</button>
       </div>
       <button type="button" class="link" id="b-intro" data-i="ouvirIntro">▶ Ouvir a Solara</button>
     </div>
@@ -126,6 +131,31 @@
     <div class="palco" id="palco" hidden></div>
   </section>
 
+  <section id="v-frases" class="view" hidden aria-labelledby="h-frases">
+    <h2 id="h-frases" class="sec-t" data-i="frasesT">Frases do Despertar</h2>
+    <p class="sec-s" data-i="frasesS">As falas mais marcantes da trilogia Matrix, com tradução e o comentário da Solara.</p>
+    <div class="frases" id="frases"></div>
+    <p class="nota" data-i="frasesNota">Citações curtas, para fins de comentário e estudo. Matrix © Warner Bros.</p>
+  </section>
+
+  <section id="v-livro" class="view" hidden aria-labelledby="h-livro">
+    <div class="livro-capa">
+      <img id="livro-img" src="/livro/capa-pt.webp" alt="" width="300" height="450" loading="lazy">
+      <div>
+        <p class="kicker" data-i="livroK">LIVRO · SOLARA</p>
+        <h2 id="h-livro" class="sec-t livro-t"></h2>
+        <p class="livro-sub" id="livro-sub"></p>
+        <p class="sec-s" id="livro-linha"></p>
+        <div class="livro-dl" id="livro-dl"></div>
+      </div>
+    </div>
+    <div id="livro-indice">
+      <h3 class="kicker" data-i="livroIndice">CAPÍTULOS</h3>
+      <ol class="caps" id="caps"></ol>
+    </div>
+    <article class="leitor card" id="leitor" hidden></article>
+  </section>
+
   <section id="v-sobre" class="view" hidden aria-labelledby="h-sobre">
     <h2 id="h-sobre" class="sec-t" data-i="sobreT">Sobre</h2>
     <div class="card" id="sobre"></div>
@@ -136,8 +166,9 @@
   <button type="button" data-go="inicio"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/></svg><span data-i="tInicio">Solara</span></button>
   <button type="button" data-go="jornada"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span data-i="tJornada">Jornada</span></button>
   <button type="button" data-go="oraculo"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span data-i="tOraculo">Oráculo</span></button>
+  <button type="button" data-go="frases"><svg viewBox="0 0 24 24"><path d="M5 7h5v5H7c0 2 1 3 3 4M14 7h5v5h-3c0 2 1 3 3 4"/></svg><span data-i="tFrases">Frases</span></button>
+  <button type="button" data-go="livro"><svg viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1v14c-2-2-5-2-8-1zM20 5c-3-1-6-1-8 1v14c2-2 5-2 8-1z"/></svg><span data-i="tLivro">Livro</span></button>
   <button type="button" data-go="jogos"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/></svg><span data-i="tJogos">Jogos</span></button>
-  <button type="button" data-go="sobre"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span data-i="tSobre">Sobre</span></button>
 </nav>
 <noscript><p class="nojs">Ative o JavaScript para entrar no Despertar.</p></noscript>
 </body>

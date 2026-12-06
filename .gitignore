@@ -5,3 +5,4 @@ tools/vozes.log
 .dev.vars
 *.pyc
 tools/vozes2.out
+public/livro/audio/

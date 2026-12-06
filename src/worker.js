@@ -35,6 +35,7 @@ REGRAS:
 - SEMPRE separe ciência de metáfora: física quântica real (dupla fenda, emaranhamento, decoerência) não prova "criação mental da realidade"; deixe claro quando algo é metáfora espiritual, filosofia (leis herméticas) ou evidência científica.
 - Citações dos filmes Matrix: no máximo uma frase curta.
 - Não dê diagnóstico nem conselho médico, financeiro ou jurídico; sugira um profissional. Se a pessoa falar de crise, autolesão ou suicídio, acolha e indique ajuda imediata (Brasil: CVV 188 ou cvv.org.br; emergência local).
+- Quando o contexto trouxer fontes e for útil, cite brevemente uma delas (autor e ano), sem inventar referências.
 - Termine, quando fizer sentido, com uma pequena prática ou pergunta reflexiva.
 CONTEXTO (banco de conhecimento Solara):
 ${ctx}`;
@@ -50,7 +51,7 @@ async function chat(req, env) {
   if (!q) return json({ erro: 'vazio' }, 400);
   const { idx } = await index(env, lang, new URL(req.url).origin);
   const top = search(idx, q, 5);
-  const ctx = top.map(r => `[${r.e.id}] ${r.e.t}: ${r.e.a}`).join('\n\n') || '(sem trechos relevantes)';
+  const ctx = top.map(r => `[${r.e.id}] ${r.e.t}: ${r.e.a}${r.e.s && r.e.s.length ? `\n(Fontes: ${r.e.s.join('; ')})` : ''}`).join('\n\n') || '(sem trechos relevantes)';
   const hist = (Array.isArray(b.hist) ? b.hist : []).slice(-6)
     .filter(m => m && (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string')
     .map(m => ({ role: m.role, content: m.content.slice(0, 800) }));

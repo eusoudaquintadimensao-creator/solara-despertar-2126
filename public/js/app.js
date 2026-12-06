@@ -19,6 +19,7 @@ holo.levelFn = () => voz.level();
 rain($('#rain'));
 voz.onCaption = (txt) => { if (document.body.classList.contains('home')) $('#legenda').textContent = txt; };
 
+const VIEWS = ['inicio', 'jornada', 'oraculo', 'frases', 'livro', 'jogos', 'sobre'];
 let LEVELS = [], JOG = null, KB = {}, IDX = {}, view = 'inicio', IA = null;
 const t = () => T[S.lang];
 const fetchJSON = (u) => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
@@ -55,6 +56,8 @@ function aplicaLang() {
   $('#sobre').innerHTML = t().sobreHTML;
   voz.lang = S.lang; hud(); verdade(); trilha(); sugs(); listaJogos(); iaStatus();
   if (view === 'nivel' && nivelAtual) abrirNivel(nivelAtual);
+  if (view === 'frases') renderFrases();
+  if (view === 'livro') renderLivro();
 }
 function setLang(l) { if (l === S.lang) return; voz.stop(); S.lang = l; save(); aplicaLang(); kb().catch(() => {}); }
 $$('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
@@ -62,6 +65,7 @@ $$('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.datas
 // ---------- navegação ----------
 function go(v, push = true) {
   if (v !== 'jogos') fecharJogo();
+  if (v !== 'livro') { const au = $('#leitor audio'); if (au) au.pause(); }
   view = v;
   $$('.view').forEach(s => s.hidden = s.id !== 'v-' + v);
   document.body.classList.toggle('home', v === 'inicio');
@@ -70,10 +74,12 @@ function go(v, push = true) {
   if (push && location.hash !== '#' + v) history.pushState(null, '', '#' + v);
   scrollTo({ top: 0, behavior: 'instant' in document.documentElement.style ? 'instant' : 'auto' });
   if (v === 'oraculo') { ensureChat(); }
+  if (v === 'frases') renderFrases();
+  if (v === 'livro') renderLivro();
   if (v !== 'inicio') $('#legenda').textContent = '';
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { e.preventDefault(); go(b.dataset.go); } });
-addEventListener('popstate', () => { const h = location.hash.slice(1) || 'inicio'; if (h.startsWith('nivel-')) abrirNivel(+h.slice(6), false); else go(['inicio', 'jornada', 'oraculo', 'jogos', 'sobre'].includes(h) ? h : 'inicio', false); });
+addEventListener('popstate', () => { const h = location.hash.slice(1) || 'inicio'; if (h.startsWith('nivel-')) abrirNivel(+h.slice(6), false); else go(VIEWS.includes(h) ? h : 'inicio', false); });
 $('#holo-wrap').addEventListener('click', () => { if (view === 'inicio') falarIntro(); else go('oraculo'); });
 $('#holo-wrap').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('#holo-wrap').click(); } });
 
@@ -167,7 +173,7 @@ function rola() { chat.scrollTop = chat.scrollHeight; }
 function addEla(txt, o = {}) {
   const d = document.createElement('div'); d.className = 'msg ela';
   const tag = o.clip ? t().vozReal : t().vozDisp;
-  d.innerHTML = `<div class="quem"><span>${t().solara}</span><span>${o.ia ? 'IA · ' : ''}${tag}</span></div>${String(txt).split(/\n+/).filter(Boolean).map(p => `<p>${esc(p)}</p>`).join('')}`;
+  d.innerHTML = `<div class="quem"><span>${t().solara}</span><span>${o.ia ? 'IA · ' : ''}${tag}</span></div>${String(txt).split(/\n+/).filter(Boolean).map(p => `<p>${esc(p)}</p>`).join('')}${o.src && o.src.length ? `<p class="src"><b>${esc(t().fontesE)}</b> ${o.src.map(esc).join(' · ')}</p>` : ''}`;
   const ac = document.createElement('div'); ac.className = 'acoes';
   const ouvir = document.createElement('button'); ouvir.type = 'button'; ouvir.className = 'chip'; ouvir.textContent = t().ouvirResp;
   ouvir.onclick = () => o.clip ? voz.clip(o.clip, txt) : voz.speak(txt);
@@ -177,7 +183,7 @@ function addEla(txt, o = {}) {
   if (o.refs && o.refs.length) {
     const f = document.createElement('div'); f.className = 'fontes';
     f.innerHTML = `<span class="nota">${t().fontes}</span>`;
-    o.refs.forEach(e => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = e.t; b.onclick = () => { addEla(`${e.t}\n${e.a}`, { clip: e.id }); voz.clip(e.id, e.a); }; f.append(b); });
+    o.refs.forEach(e => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = e.t; b.onclick = () => { addEla(`${e.t}\n${e.a}`, { clip: e.id, src: e.s, silent: true }); voz.clip(e.id, e.a); }; f.append(b); });
     d.append(f);
   }
   chat.append(d); rola();
@@ -194,7 +200,7 @@ async function perguntar(q) {
   const forte = r[0] && r[0].score >= 3.5 && r[0].cov >= 0.5;
   if (forte) {
     const e = r[0].e;
-    addEla(`${e.t}\n${e.a}`, { clip: e.id, deeper: q, refs: r.slice(1, 4).map(x => x.e) });
+    addEla(`${e.t}\n${e.a}`, { clip: e.id, deeper: q, src: e.s, refs: r.slice(1, 4).map(x => x.e) });
     hist.push({ role: 'user', content: q }, { role: 'assistant', content: e.a });
     return;
   }
@@ -217,9 +223,77 @@ async function perguntaIA(q, aprofundar, r) {
   } catch (e) { dot.remove(); IA = false; iaStatus(); fallback(q, r, false); }
 }
 function fallback(q, r, off) {
-  if (r && r[0]) { const e = r[0].e; addEla(`${off ? '' : t().erroIA + '\n'}${e.t}\n${e.a}`, { clip: e.id, refs: r.slice(1, 4).map(x => x.e), silent: false }); }
+  if (r && r[0]) { const e = r[0].e; addEla(`${off ? '' : t().erroIA + '\n'}${e.t}\n${e.a}`, { clip: e.id, src: e.s, refs: r.slice(1, 4).map(x => x.e), silent: false }); }
   else addEla(off ? (falas.offline ? falas.offline[S.lang] : t().naoSei) : t().naoSei, off ? { clip: 'ui-offline' } : {});
 }
+// abre um tema do banco direto no oráculo
+async function abrirTema(id) {
+  await kb(); const e = KB[S.lang].find(x => x.id === id); if (!e) return;
+  go('oraculo'); voz.unlock();
+  addEla(`${e.t}\n${e.a}`, { clip: e.id, src: e.s, silent: true }); voz.clip(e.id, e.a);
+}
+
+// ---------- frases ----------
+let FRASES = null;
+async function renderFrases() {
+  const box = $('#frases');
+  try { FRASES = FRASES || await fetchJSON('/data/frases.json'); } catch (e) { box.textContent = '…'; return; }
+  await kb().catch(() => {});
+  const L = S.lang, tt = t();
+  box.innerHTML = FRASES.map((f, i) => {
+    const tr = f[L], chips = f.kb.map(id => (KB[L] || []).find(e => e.id === id)).filter(Boolean)
+      .map(e => `<button type="button" class="chip" data-tema="${e.id}">${esc(e.t)}</button>`).join('');
+    return `<article class="card frase" id="${f.id}">
+      <p class="fr-n">${String(i + 1).padStart(2, '0')}</p>
+      <blockquote lang="en"><p>“${esc(f.q)}”</p></blockquote>
+      ${L !== 'en' ? `<p class="fr-tr"><span class="kicker">${esc(tt.traducao)}</span> “${esc(tr.q)}”</p>` : ''}
+      <p class="fr-who">— ${esc(f.who)} · <i>${esc(f.film)}</i> (${f.year})</p>
+      <div class="fr-c"><span class="kicker">${esc(tt.comentario)}</span><p>${esc(tr.c)}</p></div>
+      <div class="row"><button type="button" class="btn ghost fr-play" data-fr="${f.id}">${esc(tt.ouvirComent)}</button></div>
+      ${chips ? `<div class="fontes"><span class="nota">${esc(tt.aprofunde)}</span>${chips}</div>` : ''}
+    </article>`;
+  }).join('');
+  $$('[data-fr]', box).forEach(b => b.onclick = () => { const f = FRASES.find(x => x.id === b.dataset.fr); voz.unlock(); voz.clip(f.id, f[S.lang].q + ' ' + f[S.lang].c); });
+  $$('[data-tema]', box).forEach(b => b.onclick = () => abrirTema(b.dataset.tema));
+}
+
+// ---------- livro ----------
+const LIVRO = {}; let capAtual = 0;
+const PDFS = { pt: 'a-matrix-da-vida-real-pt.pdf', en: 'the-matrix-of-real-life-en.pdf', es: 'la-matrix-de-la-vida-real-es.pdf' };
+const EPUBS = { pt: 'a-matrix-da-vida-real-pt.epub', en: 'the-matrix-of-real-life-en.epub', es: 'la-matrix-de-la-vida-real-es.epub' };
+async function renderLivro() {
+  const L = S.lang, tt = t();
+  try { LIVRO[L] = LIVRO[L] || await fetchJSON(`/livro/${L}.json`); } catch (e) { return; }
+  const lv = LIVRO[L];
+  $('#h-livro').textContent = lv.meta.titulo; $('#livro-sub').textContent = lv.meta.subtitulo || ''; $('#livro-linha').textContent = lv.meta.linha || '';
+  $('#livro-img').alt = lv.meta.titulo; $('#livro-img').src = `/livro/capa-${L}.webp`;
+  const nomes = { pt: 'Português', en: 'English', es: 'Español' };
+  $('#livro-dl').innerHTML = ['pt', 'en', 'es'].map(l => `<a class="btn ${l === L ? 'gold' : 'ghost'}" href="/livro/pdf/${PDFS[l]}" download data-pdf="${l}">${tt.pdf} · ${nomes[l]}</a>`).join('') +
+    `<a class="btn ghost" href="/livro/epub/${EPUBS[L]}" download data-epub="${L}">${tt.epub} · ${nomes[L]}</a>`;
+  $('#caps').innerHTML = lv.caps.map(c => `<li><button type="button" class="no" data-cap="${c.n}"><span class="gl">${String(c.n).padStart(2, '0')}</span><span><b>${esc(c.t)}</b><small>${esc(tt.capitulo)} ${c.n} · ${esc(tt.ler)} · ▶</small></span></button></li>`).join('');
+  $$('#caps [data-cap]').forEach(b => b.onclick = () => abrirCap(+b.dataset.cap));
+  if (capAtual) abrirCap(capAtual, false); else { $('#leitor').hidden = true; $('#livro-indice').hidden = false; }
+}
+function abrirCap(n, rolar = true) {
+  const L = S.lang, tt = t(), lv = LIVRO[L]; if (!lv) return;
+  const c = lv.caps.find(x => x.n === n); if (!c) return;
+  capAtual = n; voz.stop();
+  const nn = String(n).padStart(2, '0');
+  const corpo = c.blocos.map(([tp, tx]) => tp === 'h' ? `<h4>${esc(tx)}</h4>` : tp === 'pr' ? ((m) => `<div class="pratica-b"><span class="kicker">${esc(m ? m[1] : tt.pratica2)}</span><p>${esc(m ? tx.slice(m[0].length) : tx)}</p></div>`)(tx.match(/^([^:]{3,22}):\s*/)) : `<p>${esc(tx)}</p>`).join('');
+  const el = $('#leitor');
+  el.innerHTML = `<div class="row leitor-nav"><button type="button" class="btn ghost" data-idx>${esc(tt.indice)}</button></div>
+    <p class="kicker">${esc(tt.capitulo)} ${n} / ${lv.caps.length}</p><h3 class="cap-t">${esc(c.t)}</h3>
+    <div class="audio-cap"><span class="nota">${esc(tt.audioCap)}</span><audio controls preload="none" src="/livro/audio/${L}/cap-${nn}.mp3" data-audio="${L}-${nn}"></audio></div>
+    <div class="cap-corpo">${corpo}</div>
+    <div class="row leitor-nav">${n > 1 ? `<button type="button" class="btn ghost" data-prev>${esc(tt.anterior)}</button>` : ''}${n < lv.caps.length ? `<button type="button" class="btn" data-next>${esc(tt.seguinte)}</button>` : ''}</div>`;
+  el.hidden = false; $('#livro-indice').hidden = true;
+  $('[data-idx]', el).onclick = () => { capAtual = 0; $('audio', el).pause(); el.hidden = true; $('#livro-indice').hidden = false; };
+  const pv = $('[data-prev]', el), nx = $('[data-next]', el);
+  if (pv) pv.onclick = () => abrirCap(n - 1); if (nx) nx.onclick = () => abrirCap(n + 1);
+  $('audio', el).addEventListener('play', () => voz.stop());
+  if (rolar) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
 $('#ask').addEventListener('submit', e => { e.preventDefault(); voz.unlock(); perguntar($('#q').value); });
 addEventListener('online', iaStatus); addEventListener('offline', iaStatus);
 
@@ -270,7 +344,7 @@ addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e;
   aplicaLang();
   kb().catch(() => {});
   const h = location.hash.slice(1);
-  if (h.startsWith('nivel-')) abrirNivel(+h.slice(6), false); else if (h) go(['inicio', 'jornada', 'oraculo', 'jogos', 'sobre'].includes(h) ? h : 'inicio', false); else go('inicio', false);
+  if (h.startsWith('nivel-')) abrirNivel(+h.slice(6), false); else if (h) go(VIEWS.includes(h) ? h : 'inicio', false); else go('inicio', false);
   if (sessionStorage.getItem(KEY + '-in')) { $('#boot').remove(); }
   fetch('/api/health').then(r => r.json()).then(j => { IA = !!j.ia; iaStatus(); }).catch(() => { IA = false; iaStatus(); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});

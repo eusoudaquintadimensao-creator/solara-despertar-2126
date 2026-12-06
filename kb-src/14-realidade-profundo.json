@@ -1,0 +1,318 @@
+[
+ {
+  "id": "dc01",
+  "c": "realidade",
+  "k": [
+   "intenção de implementação",
+   "implementation intention",
+   "intención de implementación",
+   "se então",
+   "if then",
+   "gollwitzer",
+   "plano"
+  ],
+  "s": [
+   "Peter Gollwitzer, Implementation Intentions (American Psychologist, 1999)",
+   "Gollwitzer & Sheeran, meta-análise (2006)"
+  ],
+  "pt": [
+   "Intenções de implementação: o poder do se, então",
+   "O psicólogo Peter Gollwitzer mostrou que planos no formato se acontecer X, então farei Y aumentam muito a chance de transformar intenção em ação. Uma meta-análise de Gollwitzer e Paschal Sheeran, com dezenas de estudos, encontrou efeitos de tamanho médio a grande. O motivo: o plano liga uma situação concreta a uma resposta, e o cérebro passa a reconhecer a deixa automaticamente. Exemplos: se eu chegar em casa e sentir vontade de deitar no sofá, então calço o tênis e caminho dez minutos. Se alguém me interromper, então digo que respondo em meia hora. É criar realidade com engenharia simples."
+  ],
+  "en": [
+   "Implementation intentions: the power of if-then",
+   "Psychologist Peter Gollwitzer showed that plans in the form if X happens, then I will do Y greatly increase the chance of turning intention into action. A meta-analysis by Gollwitzer and Paschal Sheeran, covering dozens of studies, found medium-to-large effects. The reason: the plan links a concrete situation to a response, and the brain starts recognizing the cue automatically. Examples: if I get home and feel like lying on the couch, then I put on my sneakers and walk for ten minutes. If someone interrupts me, then I say I'll reply in half an hour. It's creating reality with simple engineering."
+  ],
+  "es": [
+   "Intenciones de implementación: el poder del si, entonces",
+   "El psicólogo Peter Gollwitzer mostró que los planes con la forma si ocurre X, entonces haré Y aumentan mucho la probabilidad de convertir la intención en acción. Un metaanálisis de Gollwitzer y Paschal Sheeran, con decenas de estudios, encontró efectos de tamaño medio a grande. El motivo: el plan vincula una situación concreta con una respuesta, y el cerebro empieza a reconocer la señal automáticamente. Ejemplos: si llego a casa y tengo ganas de tumbarme en el sofá, entonces me pongo las zapatillas y camino diez minutos. Si alguien me interrumpe, entonces digo que respondo en media hora. Es crear realidad con ingeniería sencilla."
+  ]
+ },
+ {
+  "id": "dc02",
+  "c": "realidade",
+  "k": [
+   "autoeficácia",
+   "self-efficacy",
+   "autoeficacia",
+   "bandura",
+   "confiança",
+   "acreditar em si",
+   "capacidade"
+  ],
+  "s": [
+   "Albert Bandura, Self-Efficacy: The Exercise of Control (1997)"
+  ],
+  "pt": [
+   "Autoeficácia: acreditar que consegue",
+   "Albert Bandura chamou de autoeficácia a crença de uma pessoa em sua capacidade de realizar algo específico. Ela influencia o quanto tentamos, quanto persistimos e como lidamos com fracassos. Bandura identificou quatro fontes principais: experiências de sucesso, ver pessoas parecidas conseguindo, encorajamento verbal confiável e a interpretação dos sinais do corpo. A mais forte é a primeira. Por isso a autoeficácia se constrói com metas pequenas e progressivas, e não com frases motivacionais. Cada pequena vitória é uma evidência que o cérebro guarda: eu consigo. É a confiança que se cria fazendo."
+  ],
+  "en": [
+   "Self-efficacy: believing you can",
+   "Albert Bandura called self-efficacy a person's belief in their ability to accomplish something specific. It influences how hard we try, how long we persist and how we deal with failure. Bandura identified four main sources: mastery experiences, seeing similar people succeed, credible verbal encouragement and the interpretation of bodily signals. The strongest is the first. That's why self-efficacy is built with small, progressive goals, not motivational slogans. Each small victory is evidence the brain stores: I can do it. It's confidence created by doing."
+  ],
+  "es": [
+   "Autoeficacia: creer que puedes",
+   "Albert Bandura llamó autoeficacia a la creencia de una persona en su capacidad de lograr algo específico. Influye en cuánto lo intentamos, cuánto persistimos y cómo enfrentamos los fracasos. Bandura identificó cuatro fuentes principales: las experiencias de éxito, ver a personas parecidas lográndolo, el aliento verbal creíble y la interpretación de las señales del cuerpo. La más fuerte es la primera. Por eso la autoeficacia se construye con metas pequeñas y progresivas, no con frases motivacionales. Cada pequeña victoria es una evidencia que el cerebro guarda: puedo hacerlo. Es la confianza que se crea haciendo."
+  ]
+ },
+ {
+  "id": "dc03",
+  "c": "realidade",
+  "k": [
+   "lócus de controle",
+   "locus of control",
+   "locus de control",
+   "rotter",
+   "controle",
+   "responsabilidade",
+   "sorte"
+  ],
+  "s": [
+   "Julian Rotter, Generalized expectancies for internal versus external control (1966)"
+  ],
+  "pt": [
+   "Lócus de controle: quem segura o volante",
+   "Julian Rotter descreveu o lócus de controle como a tendência de atribuir o que acontece a nós mesmos, lócus interno, ou a forças externas como sorte, destino e outras pessoas, lócus externo. Pesquisas associam um lócus mais interno a mais iniciativa e persistência. Mas o equilíbrio importa: acreditar que tudo depende de você gera culpa e ansiedade; acreditar que nada depende gera passividade. A postura desperta é a estoica: reconhecer com honestidade o que está fora do seu alcance e agir com toda a força dentro dele. Pergunte sempre: qual é a parte disto que é minha?"
+  ],
+  "en": [
+   "Locus of control: who holds the wheel",
+   "Julian Rotter described locus of control as the tendency to attribute what happens to ourselves, an internal locus, or to external forces such as luck, fate and other people, an external locus. Research links a more internal locus to more initiative and persistence. But balance matters: believing everything depends on you breeds guilt and anxiety; believing nothing does breeds passivity. The awakened stance is the Stoic one: honestly acknowledge what is beyond your reach and act with full strength within it. Always ask: which part of this is mine?"
+  ],
+  "es": [
+   "Locus de control: quién lleva el volante",
+   "Julian Rotter describió el locus de control como la tendencia a atribuir lo que ocurre a nosotros mismos, locus interno, o a fuerzas externas como la suerte, el destino y otras personas, locus externo. Las investigaciones asocian un locus más interno con más iniciativa y persistencia. Pero el equilibrio importa: creer que todo depende de ti genera culpa y ansiedad; creer que nada depende de ti genera pasividad. La postura despierta es la estoica: reconocer con honestidad lo que está fuera de tu alcance y actuar con toda tu fuerza dentro de él. Pregunta siempre: ¿qué parte de esto es mía?"
+  ]
+ },
+ {
+  "id": "dc04",
+  "c": "realidade",
+  "k": [
+   "desamparo aprendido",
+   "learned helplessness",
+   "indefensión aprendida",
+   "seligman",
+   "otimismo aprendido",
+   "learned optimism",
+   "estilo explicativo"
+  ],
+  "s": [
+   "Martin Seligman, Aprenda a Ser Otimista (1990)",
+   "Maier & Seligman, Learned helplessness at fifty (2016)"
+  ],
+  "pt": [
+   "Desamparo aprendido e otimismo aprendido",
+   "Nos anos 1960, Martin Seligman e colegas observaram que animais expostos a situações sem saída paravam de tentar escapar, mesmo quando a saída surgia. Chamaram isso de desamparo aprendido. Décadas depois, Seligman e Steven Maier revisaram a teoria com base na neurociência: a passividade parece ser a resposta padrão, e o que se aprende é a percepção de controle. Seligman também estudou o estilo explicativo: pessimistas veem problemas como permanentes, pessoais e generalizados; otimistas, como temporários, específicos e mutáveis. A boa notícia é que esse estilo pode ser treinado, questionando as explicações automáticas."
+  ],
+  "en": [
+   "Learned helplessness and learned optimism",
+   "In the 1960s, Martin Seligman and colleagues observed that animals exposed to inescapable situations stopped trying to escape, even when an exit appeared. They called it learned helplessness. Decades later, Seligman and Steven Maier revised the theory based on neuroscience: passivity seems to be the default response, and what is learned is the perception of control. Seligman also studied explanatory style: pessimists see problems as permanent, personal and pervasive; optimists see them as temporary, specific and changeable. The good news is that this style can be trained by questioning automatic explanations."
+  ],
+  "es": [
+   "Indefensión aprendida y optimismo aprendido",
+   "En los años sesenta, Martin Seligman y sus colegas observaron que animales expuestos a situaciones sin salida dejaban de intentar escapar, incluso cuando aparecía la salida. Lo llamaron indefensión aprendida. Décadas después, Seligman y Steven Maier revisaron la teoría a partir de la neurociencia: la pasividad parece ser la respuesta por defecto, y lo que se aprende es la percepción de control. Seligman también estudió el estilo explicativo: los pesimistas ven los problemas como permanentes, personales y generalizados; los optimistas, como temporales, específicos y cambiables. La buena noticia es que ese estilo puede entrenarse cuestionando las explicaciones automáticas."
+  ]
+ },
+ {
+  "id": "dc05",
+  "c": "realidade",
+  "k": [
+   "mentalidade do estresse",
+   "stress mindset",
+   "mentalidad del estrés",
+   "reavaliação",
+   "reappraisal",
+   "reevaluación",
+   "estresse bom",
+   "crum"
+  ],
+  "s": [
+   "Crum, Salovey & Achor, Rethinking stress (2013)",
+   "Jamieson et al., Reappraising stress arousal (2012)"
+  ],
+  "pt": [
+   "Reavaliar o estresse",
+   "Pesquisas de Alia Crum e colegas sugerem que a forma como vemos o estresse, como algo que debilita ou que pode fortalecer, se relaciona com como reagimos a ele. Estudos de Jeremy Jamieson indicaram que pessoas orientadas a interpretar o coração acelerado como preparação do corpo para o desafio tiveram, em algumas tarefas, melhor desempenho e respostas fisiológicas mais adaptativas. Não se trata de negar o estresse crônico, que faz mal e precisa ser reduzido. Trata-se de mudar a relação com o estresse agudo: em vez de estou em pânico, dizer meu corpo está se preparando para isto."
+  ],
+  "en": [
+   "Reappraising stress",
+   "Research by Alia Crum and colleagues suggests that how we view stress, as debilitating or as potentially enhancing, is linked to how we react to it. Studies by Jeremy Jamieson indicated that people guided to interpret a racing heart as the body preparing for a challenge had, in some tasks, better performance and more adaptive physiological responses. This isn't about denying chronic stress, which is harmful and needs reducing. It's about changing your relationship with acute stress: instead of I'm panicking, saying my body is getting ready for this."
+  ],
+  "es": [
+   "Reevaluar el estrés",
+   "Las investigaciones de Alia Crum y sus colegas sugieren que la forma en que vemos el estrés, como algo que debilita o que puede fortalecer, se relaciona con cómo reaccionamos ante él. Los estudios de Jeremy Jamieson indicaron que las personas orientadas a interpretar el corazón acelerado como una preparación del cuerpo para el desafío tuvieron, en algunas tareas, mejor rendimiento y respuestas fisiológicas más adaptativas. No se trata de negar el estrés crónico, que hace daño y necesita reducirse. Se trata de cambiar la relación con el estrés agudo: en lugar de estoy en pánico, decir mi cuerpo se está preparando para esto."
+  ]
+ },
+ {
+  "id": "dc06",
+  "c": "realidade",
+  "k": [
+   "nocebo",
+   "efeito nocebo",
+   "nocebo effect",
+   "efecto nocebo",
+   "expectativa negativa",
+   "bula",
+   "sintomas"
+  ],
+  "s": [
+   "Colloca & Barsky, Placebo and Nocebo Effects (NEJM, 2020)"
+  ],
+  "pt": [
+   "O efeito nocebo: quando a expectativa machuca",
+   "Se o placebo mostra que expectativas positivas podem aliviar sintomas, o nocebo mostra o outro lado: expectativas negativas podem piorar ou até gerar sintomas, como dor, náusea ou cansaço. Em estudos clínicos, pessoas que recebem substâncias inertes às vezes relatam os efeitos colaterais que foram avisadas que poderiam sentir. Isso não quer dizer que os sintomas sejam imaginários; o cérebro realmente modula a experiência corporal. A lição desperta é cuidar das palavras e das informações que consome sobre saúde, e conversar com profissionais em vez de alimentar o medo com buscas aleatórias na internet."
+  ],
+  "en": [
+   "The nocebo effect: when expectation hurts",
+   "If placebo shows that positive expectations can relieve symptoms, nocebo shows the other side: negative expectations can worsen or even generate symptoms such as pain, nausea or fatigue. In clinical trials, people who receive inert substances sometimes report the side effects they were warned they might feel. This doesn't mean the symptoms are imaginary; the brain really modulates bodily experience. The awakened lesson is to take care with the words and health information you consume, and to talk with professionals instead of feeding fear with random internet searches."
+  ],
+  "es": [
+   "El efecto nocebo: cuando la expectativa duele",
+   "Si el placebo muestra que las expectativas positivas pueden aliviar síntomas, el nocebo muestra el otro lado: las expectativas negativas pueden empeorar o incluso generar síntomas, como dolor, náuseas o cansancio. En estudios clínicos, personas que reciben sustancias inertes a veces relatan los efectos secundarios sobre los que fueron advertidas. Eso no significa que los síntomas sean imaginarios; el cerebro realmente modula la experiencia corporal. La lección despierta es cuidar las palabras y la información que consumes sobre salud, y hablar con profesionales en lugar de alimentar el miedo con búsquedas aleatorias en internet."
+  ]
+ },
+ {
+  "id": "dc07",
+  "c": "realidade",
+  "k": [
+   "ensaio mental",
+   "mental rehearsal",
+   "ensayo mental",
+   "pascual-leone",
+   "piano",
+   "imaginação motora",
+   "visualizar treino"
+  ],
+  "s": [
+   "Pascual-Leone et al., Modulation of muscle responses evoked by TMS (1995)"
+  ],
+  "pt": [
+   "Ensaio mental: o cérebro treina imaginando",
+   "Num estudo de Alvaro Pascual-Leone, de 1995, voluntários aprenderam uma sequência de piano. Um grupo praticou no teclado; outro apenas imaginou tocar. Ambos mostraram mudanças nas áreas motoras do cérebro, e o grupo da imaginação melhorou, embora menos que o da prática física; depois de uma sessão real, alcançou rapidamente o outro grupo. A lição: imaginar com detalhe o processo é um complemento poderoso ao treino, não um substituto. Atletas, músicos e cirurgiões usam isso. Visualize os movimentos, os obstáculos e suas respostas, e depois pratique de verdade."
+  ],
+  "en": [
+   "Mental rehearsal: the brain trains by imagining",
+   "In a 1995 study by Alvaro Pascual-Leone, volunteers learned a piano sequence. One group practiced on the keyboard; another only imagined playing. Both showed changes in the brain's motor areas, and the imagination group improved, though less than the physical practice group; after one real session, it quickly caught up. The lesson: imagining the process in detail is a powerful complement to training, not a substitute. Athletes, musicians and surgeons use it. Visualize the movements, the obstacles and your responses, and then practice for real."
+  ],
+  "es": [
+   "Ensayo mental: el cerebro entrena imaginando",
+   "En un estudio de Alvaro Pascual-Leone, de 1995, voluntarios aprendieron una secuencia de piano. Un grupo practicó en el teclado; otro solo imaginó tocar. Ambos mostraron cambios en las áreas motoras del cerebro, y el grupo de la imaginación mejoró, aunque menos que el de la práctica física; tras una sesión real, alcanzó rápidamente al otro grupo. La lección: imaginar con detalle el proceso es un complemento poderoso del entrenamiento, no un sustituto. Atletas, músicos y cirujanos lo usan. Visualiza los movimientos, los obstáculos y tus respuestas, y después practica de verdad."
+  ]
+ },
+ {
+  "id": "dc08",
+  "c": "realidade",
+  "k": [
+   "metas",
+   "goals",
+   "metas",
+   "locke",
+   "latham",
+   "definir objetivos",
+   "goal setting",
+   "objetivo específico"
+  ],
+  "s": [
+   "Locke & Latham, Building a practically useful theory of goal setting (2002)"
+  ],
+  "pt": [
+   "A ciência das metas",
+   "Edwin Locke e Gary Latham reuniram décadas de pesquisa sobre definição de metas. Em geral, metas específicas e desafiadoras levam a melhor desempenho do que simplesmente fazer o melhor possível, desde que haja compromisso, feedback e capacidade. Para tarefas complexas e novas, metas de aprendizado, como descobrir três estratégias, funcionam melhor do que metas de resultado. Na prática: transforme quero ter saúde em vou caminhar trinta minutos, quatro vezes por semana, e registrar. Revise a cada semana. Uma meta clara direciona a atenção, e atenção é o material com que construímos a realidade."
+  ],
+  "en": [
+   "The science of goals",
+   "Edwin Locke and Gary Latham gathered decades of research on goal setting. In general, specific and challenging goals lead to better performance than simply doing your best, provided there is commitment, feedback and ability. For complex, new tasks, learning goals, such as discovering three strategies, work better than outcome goals. In practice: turn I want to be healthy into I will walk thirty minutes, four times a week, and log it. Review weekly. A clear goal directs attention, and attention is the material we build reality with."
+  ],
+  "es": [
+   "La ciencia de las metas",
+   "Edwin Locke y Gary Latham reunieron décadas de investigación sobre la definición de metas. En general, las metas específicas y desafiantes llevan a mejor rendimiento que simplemente hacerlo lo mejor posible, siempre que haya compromiso, retroalimentación y capacidad. Para tareas complejas y nuevas, las metas de aprendizaje, como descubrir tres estrategias, funcionan mejor que las metas de resultado. En la práctica: convierte quiero tener salud en voy a caminar treinta minutos, cuatro veces por semana, y lo voy a registrar. Revisa cada semana. Una meta clara dirige la atención, y la atención es el material con el que construimos la realidad."
+  ]
+ },
+ {
+  "id": "dc09",
+  "c": "realidade",
+  "k": [
+   "identidade hábitos",
+   "identity habits",
+   "hábitos de identidad",
+   "quem eu sou",
+   "votos",
+   "james clear",
+   "autoimagem"
+  ],
+  "s": [
+   "James Clear, Hábitos Atômicos (2018)",
+   "Bryan et al., Motivating voter turnout by invoking the self (PNAS, 2011)"
+  ],
+  "pt": [
+   "Hábitos baseados em identidade",
+   "Uma ideia popularizada por James Clear é que mudanças duradouras começam pela identidade: em vez de quero correr uma maratona, pense sou uma pessoa que corre. Cada ação vira um voto para o tipo de pessoa que você quer ser. Há pesquisas que apoiam o poder da identidade: num estudo de Christopher Bryan e colegas, perguntar a pessoas se queriam ser eleitores, em vez de se queriam votar, aumentou a participação. Sem exagero: identidade sem ação é fantasia. Mas ação ligada à identidade ganha sentido e se sustenta melhor. Pergunte: o que faria a pessoa que eu quero me tornar?"
+  ],
+  "en": [
+   "Identity-based habits",
+   "An idea popularized by James Clear is that lasting change begins with identity: instead of I want to run a marathon, think I am a person who runs. Each action becomes a vote for the kind of person you want to be. Some research supports the power of identity: in a study by Christopher Bryan and colleagues, asking people whether they wanted to be voters, rather than whether they wanted to vote, increased turnout. Without exaggeration: identity without action is fantasy. But action tied to identity gains meaning and lasts longer. Ask: what would the person I want to become do?"
+  ],
+  "es": [
+   "Hábitos basados en la identidad",
+   "Una idea popularizada por James Clear es que los cambios duraderos empiezan por la identidad: en lugar de quiero correr una maratón, piensa soy una persona que corre. Cada acción se vuelve un voto por el tipo de persona que quieres ser. Hay investigaciones que respaldan el poder de la identidad: en un estudio de Christopher Bryan y sus colegas, preguntar a las personas si querían ser votantes, en lugar de si querían votar, aumentó la participación. Sin exagerar: identidad sin acción es fantasía. Pero la acción ligada a la identidad gana sentido y se sostiene mejor. Pregunta: ¿qué haría la persona en la que quiero convertirme?"
+  ]
+ },
+ {
+  "id": "dc10",
+  "c": "realidade",
+  "k": [
+   "valores",
+   "values",
+   "valores",
+   "act",
+   "aceitação e compromisso",
+   "acceptance and commitment",
+   "bússola",
+   "sentido"
+  ],
+  "s": [
+   "Steven Hayes, Acceptance and Commitment Therapy (1999; 2ª ed. 2012)"
+  ],
+  "pt": [
+   "Valores como bússola: a terapia de aceitação e compromisso",
+   "A terapia de aceitação e compromisso, conhecida pela sigla ACT e desenvolvida por Steven Hayes, propõe que uma vida rica não depende de eliminar pensamentos e emoções difíceis, mas de abrir espaço para eles e agir de acordo com valores. Valores não são metas que se cumprem e acabam; são direções, como ser presente, honesto ou criativo. Metas são estações no caminho. A ACT tem apoio de muitos estudos clínicos para diferentes condições. Para criar realidade com sentido, pergunte: se este desconforto viesse junto, o que eu faria hoje em direção ao que mais importa para mim?"
+  ],
+  "en": [
+   "Values as a compass: acceptance and commitment therapy",
+   "Acceptance and commitment therapy, known as ACT and developed by Steven Hayes, proposes that a rich life doesn't depend on eliminating difficult thoughts and emotions, but on making room for them and acting according to values. Values aren't goals you complete and finish; they are directions, like being present, honest or creative. Goals are stations along the way. ACT is supported by many clinical studies across different conditions. To create a meaningful reality, ask: if this discomfort came along, what would I do today toward what matters most to me?"
+  ],
+  "es": [
+   "Los valores como brújula: la terapia de aceptación y compromiso",
+   "La terapia de aceptación y compromiso, conocida por la sigla ACT y desarrollada por Steven Hayes, propone que una vida rica no depende de eliminar pensamientos y emociones difíciles, sino de hacerles espacio y actuar según los valores. Los valores no son metas que se cumplen y terminan; son direcciones, como ser presente, honesto o creativo. Las metas son estaciones en el camino. La ACT tiene el respaldo de muchos estudios clínicos para distintas condiciones. Para crear una realidad con sentido, pregunta: si este malestar viniera conmigo, ¿qué haría hoy en dirección a lo que más me importa?"
+  ]
+ },
+ {
+  "id": "dc11",
+  "c": "realidade",
+  "k": [
+   "efeito pigmalião",
+   "pygmalion effect",
+   "efecto pigmalión",
+   "expectativa dos outros",
+   "rosenthal",
+   "professores",
+   "liderança"
+  ],
+  "s": [
+   "Rosenthal & Jacobson, Pygmalion in the Classroom (1968)",
+   "Jussim & Harber, Teacher expectations and self-fulfilling prophecies (2005)"
+  ],
+  "pt": [
+   "O efeito Pigmalião: as expectativas dos outros",
+   "No estudo clássico de Robert Rosenthal e Lenore Jacobson, professores foram informados de que certos alunos, escolhidos ao acaso, estavam prestes a florescer. Ao fim do ano, alguns desses alunos mostraram ganhos maiores. Revisões posteriores, como as de Lee Jussim, mostraram que o efeito existe, mas costuma ser pequeno e varia muito. Ainda assim, a lição vale: as expectativas que temos sobre os outros influenciam como os tratamos, e isso pode abrir ou fechar portas. Desperto é quem cuida das próprias expectativas sobre filhos, alunos, colegas e sobre si mesmo, oferecendo confiança realista e apoio concreto."
+  ],
+  "en": [
+   "The Pygmalion effect: other people's expectations",
+   "In the classic study by Robert Rosenthal and Lenore Jacobson, teachers were told that certain students, chosen at random, were about to bloom. By year's end, some of those students showed larger gains. Later reviews, such as Lee Jussim's, showed the effect exists but is usually small and varies a lot. Still, the lesson holds: the expectations we hold about others influence how we treat them, and that can open or close doors. The awakened person tends their expectations about children, students, colleagues and themselves, offering realistic confidence and concrete support."
+  ],
+  "es": [
+   "El efecto Pigmalión: las expectativas de los demás",
+   "En el estudio clásico de Robert Rosenthal y Lenore Jacobson, se informó a los profesores de que ciertos alumnos, elegidos al azar, estaban a punto de florecer. Al final del año, algunos de esos alumnos mostraron mayores avances. Revisiones posteriores, como las de Lee Jussim, mostraron que el efecto existe, pero suele ser pequeño y varía mucho. Aun así, la lección vale: las expectativas que tenemos sobre los demás influyen en cómo los tratamos, y eso puede abrir o cerrar puertas. Despierto es quien cuida sus expectativas sobre hijos, alumnos, colegas y sobre sí mismo, ofreciendo confianza realista y apoyo concreto."
+  ]
+ }
+]

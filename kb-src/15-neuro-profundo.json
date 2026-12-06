@@ -1,0 +1,326 @@
+[
+ {
+  "id": "dn01",
+  "c": "neuro",
+  "k": [
+   "potenciação de longo prazo",
+   "long-term potentiation",
+   "potenciación a largo plazo",
+   "ltp",
+   "sinapse",
+   "synapse",
+   "sinapsis",
+   "memória"
+  ],
+  "s": [
+   "Bliss & Lømo, J. Physiol. (1973)",
+   "Eric Kandel, Em Busca da Memória (2006)"
+  ],
+  "pt": [
+   "Potenciação de longo prazo: a memória nas sinapses",
+   "Em 1973, Timothy Bliss e Terje Lømo descreveram a potenciação de longo prazo: depois de estímulos intensos e repetidos, a comunicação entre neurônios do hipocampo ficava mais forte por horas ou dias. Era a evidência física da ideia de Hebb. Eric Kandel, Nobel de 2000, mostrou em lesmas-do-mar como a memória de curto prazo envolve mudanças em proteínas existentes e a de longo prazo exige produzir novas proteínas e até novas sinapses. Em termos simples: lembrar e aprender mudam fisicamente o cérebro. Cada prática que você repete está literalmente esculpindo conexões."
+  ],
+  "en": [
+   "Long-term potentiation: memory in the synapses",
+   "In 1973, Timothy Bliss and Terje Lømo described long-term potentiation: after intense, repeated stimulation, communication between neurons in the hippocampus became stronger for hours or days. It was physical evidence for Hebb's idea. Eric Kandel, Nobel laureate in 2000, showed in sea slugs that short-term memory involves changes to existing proteins, while long-term memory requires making new proteins and even new synapses. Simply put: remembering and learning physically change the brain. Every practice you repeat is literally sculpting connections."
+  ],
+  "es": [
+   "Potenciación a largo plazo: la memoria en las sinapsis",
+   "En 1973, Timothy Bliss y Terje Lømo describieron la potenciación a largo plazo: después de estímulos intensos y repetidos, la comunicación entre neuronas del hipocampo se volvía más fuerte durante horas o días. Era la evidencia física de la idea de Hebb. Eric Kandel, Nobel en 2000, mostró en babosas marinas que la memoria a corto plazo implica cambios en proteínas existentes y la de largo plazo exige producir proteínas nuevas e incluso nuevas sinapsis. En pocas palabras: recordar y aprender cambian físicamente el cerebro. Cada práctica que repites está literalmente esculpiendo conexiones."
+  ]
+ },
+ {
+  "id": "dn02",
+  "c": "neuro",
+  "k": [
+   "mielina",
+   "myelin",
+   "mielina",
+   "substância branca",
+   "white matter",
+   "sustancia blanca",
+   "velocidade",
+   "prática"
+  ],
+  "s": [
+   "R. Douglas Fields, Myelination: an overlooked mechanism of synaptic plasticity? (2005)",
+   "Bengtsson et al., Nature Neuroscience (2005)"
+  ],
+  "pt": [
+   "Mielina: a fita isolante da prática",
+   "A mielina é uma camada de gordura que envolve os axônios, os cabos dos neurônios, e acelera a transmissão dos sinais. Por muito tempo foi vista como estrutura passiva, mas pesquisas mostram que ela também muda com a experiência. Um estudo de Sara Bengtsson e colegas encontrou diferenças na substância branca de pianistas relacionadas às horas de prática na infância. Pesquisas em animais indicam que aprender uma habilidade motora nova envolve a formação de nova mielina. A imagem é bonita e baseada em ciência: a prática torna os circuitos não só mais fortes, mas também mais rápidos."
+  ],
+  "en": [
+   "Myelin: the insulation of practice",
+   "Myelin is a fatty layer wrapping axons, the cables of neurons, that speeds up signal transmission. For a long time it was seen as a passive structure, but research shows it also changes with experience. A study by Sara Bengtsson and colleagues found differences in pianists' white matter related to hours of practice in childhood. Animal research indicates that learning a new motor skill involves forming new myelin. The image is beautiful and grounded in science: practice makes circuits not only stronger but also faster."
+  ],
+  "es": [
+   "Mielina: la cinta aislante de la práctica",
+   "La mielina es una capa grasa que envuelve los axones, los cables de las neuronas, y acelera la transmisión de las señales. Durante mucho tiempo se la consideró una estructura pasiva, pero las investigaciones muestran que también cambia con la experiencia. Un estudio de Sara Bengtsson y sus colegas encontró diferencias en la sustancia blanca de pianistas relacionadas con las horas de práctica en la infancia. La investigación en animales indica que aprender una habilidad motora nueva implica formar mielina nueva. La imagen es hermosa y tiene base científica: la práctica vuelve los circuitos no solo más fuertes, sino también más rápidos."
+  ]
+ },
+ {
+  "id": "dn03",
+  "c": "neuro",
+  "k": [
+   "neurogênese",
+   "neurogenesis",
+   "neurogénesis",
+   "novos neurônios",
+   "new neurons",
+   "nuevas neuronas",
+   "hipocampo adulto",
+   "debate"
+  ],
+  "s": [
+   "Sorrells et al., Nature (2018)",
+   "Boldrini et al., Cell Stem Cell (2018)",
+   "Moreno-Jiménez et al., Nature Medicine (2019)"
+  ],
+  "pt": [
+   "Neurogênese adulta: um debate em aberto",
+   "Sabemos que muitos animais produzem novos neurônios no hipocampo durante a vida adulta. Em humanos, a questão é debatida. Em 2018, um estudo publicado na Nature, de Shawn Sorrells e colegas, encontrou pouca ou nenhuma evidência de neurogênese em adultos, enquanto outro, de Maura Boldrini e colegas, encontrou neurônios jovens até idades avançadas. Diferenças de método, como o preparo do tecido, ajudam a explicar o conflito. A conclusão honesta: a neurogênese adulta humana é possível, mas sua extensão ainda é incerta. A plasticidade das conexões, por outro lado, é bem estabelecida e acontece a vida inteira."
+  ],
+  "en": [
+   "Adult neurogenesis: an open debate",
+   "We know many animals produce new neurons in the hippocampus throughout adulthood. In humans, the question is debated. In 2018, a study published in Nature by Shawn Sorrells and colleagues found little or no evidence of neurogenesis in adults, while another by Maura Boldrini and colleagues found young neurons into old age. Methodological differences, such as how the tissue was prepared, help explain the conflict. The honest conclusion: adult human neurogenesis is possible, but its extent is still uncertain. The plasticity of connections, on the other hand, is well established and happens throughout life."
+  ],
+  "es": [
+   "Neurogénesis adulta: un debate abierto",
+   "Sabemos que muchos animales producen nuevas neuronas en el hipocampo durante la vida adulta. En humanos, la cuestión se debate. En 2018, un estudio publicado en Nature por Shawn Sorrells y sus colegas encontró poca o ninguna evidencia de neurogénesis en adultos, mientras que otro, de Maura Boldrini y sus colegas, encontró neuronas jóvenes hasta edades avanzadas. Las diferencias de método, como la preparación del tejido, ayudan a explicar el conflicto. La conclusión honesta: la neurogénesis adulta humana es posible, pero su alcance aún es incierto. La plasticidad de las conexiones, en cambio, está bien establecida y ocurre toda la vida."
+  ]
+ },
+ {
+  "id": "dn04",
+  "c": "neuro",
+  "k": [
+   "períodos críticos",
+   "critical periods",
+   "períodos críticos",
+   "janela",
+   "infância",
+   "hubel",
+   "wiesel",
+   "linguagem"
+  ],
+  "s": [
+   "Hubel & Wiesel, Nobel de Medicina (1981)",
+   "Hensch, Critical period regulation (Annu. Rev. Neurosci., 2004)"
+  ],
+  "pt": [
+   "Períodos críticos e janelas de aprendizagem",
+   "David Hubel e Torsten Wiesel, Nobel de 1981, mostraram que o sistema visual de filhotes precisa de estímulos em um período específico para se desenvolver normalmente. Esses períodos críticos, ou sensíveis, existem para várias funções, como o sotaque de uma língua. Mas o cérebro adulto não fecha as portas: as janelas ficam mais estreitas, não trancadas. Adultos aprendem idiomas, música e esportes, muitas vezes com outras estratégias, como mais compreensão consciente. Pesquisas estudam inclusive formas de reabrir parcialmente essas janelas. A mensagem: começar cedo ajuda, mas começar tarde ainda transforma."
+  ],
+  "en": [
+   "Critical periods and learning windows",
+   "David Hubel and Torsten Wiesel, Nobel laureates in 1981, showed that the visual system of young animals needs stimulation during a specific period to develop normally. These critical, or sensitive, periods exist for several functions, such as the accent of a language. But the adult brain doesn't close its doors: the windows narrow, they don't lock. Adults learn languages, music and sports, often using other strategies, such as more conscious understanding. Researchers are even studying ways to partially reopen these windows. The message: starting early helps, but starting late still transforms."
+  ],
+  "es": [
+   "Períodos críticos y ventanas de aprendizaje",
+   "David Hubel y Torsten Wiesel, Nobel en 1981, mostraron que el sistema visual de las crías necesita estímulos en un período específico para desarrollarse con normalidad. Esos períodos críticos, o sensibles, existen para varias funciones, como el acento de una lengua. Pero el cerebro adulto no cierra sus puertas: las ventanas se estrechan, no se cierran con llave. Los adultos aprenden idiomas, música y deportes, a menudo con otras estrategias, como una comprensión más consciente. Los investigadores estudian incluso formas de reabrir parcialmente esas ventanas. El mensaje: empezar temprano ayuda, pero empezar tarde todavía transforma."
+  ]
+ },
+ {
+  "id": "dn05",
+  "c": "neuro",
+  "k": [
+   "avc",
+   "stroke",
+   "ictus",
+   "reabilitação",
+   "rehabilitation",
+   "rehabilitación",
+   "taub",
+   "terapia por contenção"
+  ],
+  "s": [
+   "Edward Taub et al., Constraint-induced movement therapy (EXCITE trial, JAMA 2006)"
+  ],
+  "pt": [
+   "Reabilitação após AVC: plasticidade que cura",
+   "Depois de um acidente vascular cerebral, áreas do cérebro podem ser danificadas, mas outras podem assumir parte das funções. O neurocientista Edward Taub desenvolveu a terapia por contenção induzida: o braço saudável é imobilizado por um período, obrigando o paciente a usar intensamente o braço afetado. Um grande ensaio clínico, o EXCITE, publicado em 2006, mostrou ganhos significativos de função em parte dos pacientes. É uma das demonstrações mais concretas da neuroplasticidade: uso intenso e direcionado reorganiza o cérebro. Toda reabilitação deve ser orientada por profissionais de saúde."
+  ],
+  "en": [
+   "Rehabilitation after stroke: plasticity that heals",
+   "After a stroke, areas of the brain can be damaged, but other areas can take over part of their functions. Neuroscientist Edward Taub developed constraint-induced movement therapy: the healthy arm is restrained for a period, forcing the patient to use the affected arm intensively. A large clinical trial, EXCITE, published in 2006, showed significant functional gains in some patients. It is one of the most concrete demonstrations of neuroplasticity: intensive, targeted use reorganizes the brain. Any rehabilitation should be guided by health professionals."
+  ],
+  "es": [
+   "Rehabilitación tras un ictus: plasticidad que cura",
+   "Después de un accidente cerebrovascular, algunas áreas del cerebro pueden dañarse, pero otras pueden asumir parte de sus funciones. El neurocientífico Edward Taub desarrolló la terapia por restricción inducida: se inmoviliza el brazo sano durante un período, obligando al paciente a usar intensamente el brazo afectado. Un gran ensayo clínico, el EXCITE, publicado en 2006, mostró mejoras funcionales significativas en parte de los pacientes. Es una de las demostraciones más concretas de la neuroplasticidad: el uso intenso y dirigido reorganiza el cerebro. Toda rehabilitación debe estar guiada por profesionales de la salud."
+  ]
+ },
+ {
+  "id": "dn06",
+  "c": "neuro",
+  "k": [
+   "membro fantasma",
+   "phantom limb",
+   "miembro fantasma",
+   "ramachandran",
+   "caixa de espelhos",
+   "mirror box",
+   "caja de espejos",
+   "mapa corporal"
+  ],
+  "s": [
+   "V. S. Ramachandran & Sandra Blakeslee, Fantasmas no Cérebro (1998)"
+  ],
+  "pt": [
+   "Membro fantasma e a caixa de espelhos",
+   "Muitas pessoas que perdem um braço ou uma perna continuam sentindo o membro, às vezes com dor. O neurocientista V. S. Ramachandran mostrou que os mapas do corpo no cérebro se reorganizam depois da amputação: áreas vizinhas invadem a região que representava o membro perdido. Ele criou uma terapia simples, a caixa de espelhos, em que o reflexo do membro saudável dá ao cérebro a ilusão de mover o membro ausente, o que aliviou a dor em alguns pacientes. A lição: o corpo que você sente é uma construção do cérebro, e essa construção pode ser atualizada."
+  ],
+  "en": [
+   "Phantom limb and the mirror box",
+   "Many people who lose an arm or a leg continue to feel the limb, sometimes with pain. Neuroscientist V. S. Ramachandran showed that the brain's body maps reorganize after amputation: neighboring areas invade the region that represented the lost limb. He created a simple therapy, the mirror box, in which the reflection of the healthy limb gives the brain the illusion of moving the missing one, which relieved pain in some patients. The lesson: the body you feel is a construction of the brain, and that construction can be updated."
+  ],
+  "es": [
+   "Miembro fantasma y la caja de espejos",
+   "Muchas personas que pierden un brazo o una pierna siguen sintiendo el miembro, a veces con dolor. El neurocientífico V. S. Ramachandran mostró que los mapas del cuerpo en el cerebro se reorganizan tras la amputación: áreas vecinas invaden la región que representaba el miembro perdido. Creó una terapia sencilla, la caja de espejos, en la que el reflejo del miembro sano le da al cerebro la ilusión de mover el ausente, lo que alivió el dolor en algunos pacientes. La lección: el cuerpo que sientes es una construcción del cerebro, y esa construcción puede actualizarse."
+  ]
+ },
+ {
+  "id": "dn07",
+  "c": "neuro",
+  "k": [
+   "poda sináptica",
+   "synaptic pruning",
+   "poda sináptica",
+   "use ou perca",
+   "use it or lose it",
+   "adolescência",
+   "eliminar"
+  ],
+  "s": [
+   "Huttenlocher, Synaptic density in human frontal cortex (1979)",
+   "Sowell et al., Nature Neuroscience (1999)"
+  ],
+  "pt": [
+   "Poda sináptica: use ou perca",
+   "Na infância, o cérebro produz um excesso de sinapses. Depois, especialmente na adolescência, ocorre a poda sináptica: conexões pouco usadas são eliminadas e as usadas são fortalecidas, tornando o cérebro mais eficiente. Peter Huttenlocher documentou esse padrão no córtex humano. O princípio use ou perca continua valendo ao longo da vida de forma mais sutil: habilidades não praticadas enfraquecem. Não é motivo de medo, mas de escolha. Se o cérebro poda o que não usa, vale perguntar: o que estou deixando morrer por falta de prática, e o que estou fortalecendo sem perceber?"
+  ],
+  "en": [
+   "Synaptic pruning: use it or lose it",
+   "In childhood, the brain produces an excess of synapses. Later, especially in adolescence, synaptic pruning occurs: little-used connections are eliminated and used ones are strengthened, making the brain more efficient. Peter Huttenlocher documented this pattern in the human cortex. The use-it-or-lose-it principle continues more subtly throughout life: unpracticed skills weaken. It's not a reason for fear, but for choice. If the brain prunes what it doesn't use, it's worth asking: what am I letting die for lack of practice, and what am I strengthening without noticing?"
+  ],
+  "es": [
+   "Poda sináptica: úsalo o piérdelo",
+   "En la infancia, el cerebro produce un exceso de sinapsis. Después, sobre todo en la adolescencia, ocurre la poda sináptica: las conexiones poco usadas se eliminan y las usadas se fortalecen, haciendo al cerebro más eficiente. Peter Huttenlocher documentó este patrón en la corteza humana. El principio úsalo o piérdelo sigue valiendo a lo largo de la vida de forma más sutil: las habilidades que no se practican se debilitan. No es motivo de miedo, sino de elección. Si el cerebro poda lo que no usa, vale la pena preguntar: ¿qué estoy dejando morir por falta de práctica, y qué estoy fortaleciendo sin darme cuenta?"
+  ]
+ },
+ {
+  "id": "dn08",
+  "c": "neuro",
+  "k": [
+   "meditação cérebro",
+   "meditation brain",
+   "meditación cerebro",
+   "espessura cortical",
+   "cortical thickness",
+   "lazar",
+   "ínsula"
+  ],
+  "s": [
+   "Lazar et al., NeuroReport (2005)",
+   "Kral et al., Science Advances (2022)"
+  ],
+  "pt": [
+   "O que a meditação faz no cérebro, com cautela",
+   "Um estudo pioneiro de Sara Lazar, de 2005, encontrou córtex mais espesso em algumas regiões ligadas à atenção e à percepção do corpo em meditadores experientes. Estudos posteriores relataram mudanças após programas de oito semanas. Mas a ciência amadureceu: um ensaio randomizado maior, publicado em 2022 por Theodore Kral e colegas, não encontrou mudanças estruturais claras após treinamentos curtos de atenção plena. A conclusão equilibrada é que a meditação tem benefícios psicológicos com boa evidência, como redução de estresse e recaídas de depressão em alguns grupos, enquanto os efeitos estruturais no cérebro ainda são incertos."
+  ],
+  "en": [
+   "What meditation does to the brain, with caution",
+   "A pioneering 2005 study by Sara Lazar found thicker cortex in some regions linked to attention and body awareness in experienced meditators. Later studies reported changes after eight-week programs. But the science has matured: a larger randomized trial, published in 2022 by Theodore Kral and colleagues, found no clear structural changes after short mindfulness trainings. The balanced conclusion is that meditation has psychological benefits with good evidence, such as reduced stress and fewer depression relapses in some groups, while its structural effects on the brain remain uncertain."
+  ],
+  "es": [
+   "Lo que la meditación hace en el cerebro, con cautela",
+   "Un estudio pionero de Sara Lazar, de 2005, encontró una corteza más gruesa en algunas regiones ligadas a la atención y a la percepción del cuerpo en meditadores experimentados. Estudios posteriores relataron cambios tras programas de ocho semanas. Pero la ciencia maduró: un ensayo aleatorizado más grande, publicado en 2022 por Theodore Kral y sus colegas, no encontró cambios estructurales claros después de entrenamientos breves de atención plena. La conclusión equilibrada es que la meditación tiene beneficios psicológicos con buena evidencia, como la reducción del estrés y de las recaídas de depresión en algunos grupos, mientras que sus efectos estructurales en el cerebro siguen siendo inciertos."
+  ]
+ },
+ {
+  "id": "dn09",
+  "c": "neuro",
+  "k": [
+   "música cérebro",
+   "music brain",
+   "música cerebro",
+   "instrumento",
+   "musician",
+   "músico",
+   "treino musical"
+  ],
+  "s": [
+   "Schlaug, Musicians and music making as a model for neuroplasticity (2015)"
+  ],
+  "pt": [
+   "Música: um laboratório de neuroplasticidade",
+   "Aprender um instrumento envolve audição, movimento fino, memória, leitura e emoção ao mesmo tempo. Por isso músicos são um modelo clássico para estudar a plasticidade. Gottfried Schlaug e outros pesquisadores descreveram diferenças em áreas motoras e auditivas e na conexão entre os hemisférios de músicos que começaram cedo. Estudos longitudinais com crianças encontraram mudanças após alguns anos de treino. Os benefícios gerais para inteligência são debatidos, mas o prazer, a disciplina e a conexão social da música são reais. Nunca é tarde para começar: o cérebro adulto também responde à prática musical."
+  ],
+  "en": [
+   "Music: a laboratory of neuroplasticity",
+   "Learning an instrument involves hearing, fine movement, memory, reading and emotion all at once. That's why musicians are a classic model for studying plasticity. Gottfried Schlaug and other researchers described differences in motor and auditory areas and in the connection between hemispheres in musicians who started early. Longitudinal studies with children found changes after a few years of training. General benefits for intelligence are debated, but the pleasure, discipline and social connection of music are real. It's never too late to start: the adult brain also responds to musical practice."
+  ],
+  "es": [
+   "La música: un laboratorio de neuroplasticidad",
+   "Aprender un instrumento implica audición, movimiento fino, memoria, lectura y emoción a la vez. Por eso los músicos son un modelo clásico para estudiar la plasticidad. Gottfried Schlaug y otros investigadores describieron diferencias en áreas motoras y auditivas y en la conexión entre los hemisferios de músicos que empezaron temprano. Estudios longitudinales con niños encontraron cambios tras algunos años de entrenamiento. Los beneficios generales para la inteligencia se debaten, pero el placer, la disciplina y la conexión social de la música son reales. Nunca es tarde para empezar: el cerebro adulto también responde a la práctica musical."
+  ]
+ },
+ {
+  "id": "dn10",
+  "c": "neuro",
+  "k": [
+   "reconsolidação",
+   "reconsolidation",
+   "reconsolidación",
+   "memória muda",
+   "memory changes",
+   "lembrança",
+   "trauma"
+  ],
+  "s": [
+   "Nader, Schafe & LeDoux, Nature (2000)",
+   "Elizabeth Loftus, The Myth of Repressed Memory (1994)"
+  ],
+  "pt": [
+   "Reconsolidação: cada lembrança é reescrita",
+   "Durante muito tempo se pensou que memórias, uma vez gravadas, ficavam fixas. Em 2000, Karim Nader, Glenn Schafe e Joseph LeDoux mostraram em animais que, ao ser relembrada, uma memória pode ficar temporariamente instável e precisa ser reconsolidada, abrindo espaço para modificação. A psicóloga Elizabeth Loftus mostrou como memórias humanas podem ser distorcidas por sugestões. Isso tem dois lados: nossas lembranças não são gravações perfeitas, por isso merecem humildade; e lembranças dolorosas podem, com acompanhamento terapêutico adequado, ganhar novos significados. Sua história pessoal também pode ser relida."
+  ],
+  "en": [
+   "Reconsolidation: every memory is rewritten",
+   "For a long time it was thought that memories, once stored, remained fixed. In 2000, Karim Nader, Glenn Schafe and Joseph LeDoux showed in animals that when recalled, a memory can become temporarily unstable and must be reconsolidated, opening room for modification. Psychologist Elizabeth Loftus showed how human memories can be distorted by suggestion. This has two sides: our memories aren't perfect recordings, so they deserve humility; and painful memories can, with proper therapeutic support, take on new meanings. Your personal story can also be reread."
+  ],
+  "es": [
+   "Reconsolidación: cada recuerdo se reescribe",
+   "Durante mucho tiempo se pensó que los recuerdos, una vez grabados, quedaban fijos. En 2000, Karim Nader, Glenn Schafe y Joseph LeDoux mostraron en animales que, al recordarse, una memoria puede volverse temporalmente inestable y necesita reconsolidarse, lo que abre espacio para modificarla. La psicóloga Elizabeth Loftus mostró cómo los recuerdos humanos pueden distorsionarse con sugestiones. Esto tiene dos lados: nuestros recuerdos no son grabaciones perfectas, por eso merecen humildad; y los recuerdos dolorosos pueden, con acompañamiento terapéutico adecuado, adquirir nuevos significados. Tu historia personal también puede releerse."
+  ]
+ },
+ {
+  "id": "dn11",
+  "c": "neuro",
+  "k": [
+   "reserva cognitiva",
+   "cognitive reserve",
+   "reserva cognitiva",
+   "envelhecimento",
+   "aging",
+   "envejecimiento",
+   "demência",
+   "idosos"
+  ],
+  "s": [
+   "Yaakov Stern, Cognitive reserve (Lancet Neurology, 2012)",
+   "Livingston et al., Comissão Lancet sobre demência (2020; 2024)"
+  ],
+  "pt": [
+   "Reserva cognitiva: um cérebro que resiste",
+   "O neurocientista Yaakov Stern propôs o conceito de reserva cognitiva para explicar por que pessoas com alterações cerebrais parecidas podem ter sintomas muito diferentes. Educação, trabalho intelectualmente estimulante, vida social e atividade física parecem construir uma reserva que ajuda o cérebro a compensar danos. A Comissão Lancet sobre demência estimou que uma parte importante dos casos poderia estar associada a fatores de risco modificáveis, como perda auditiva não tratada, sedentarismo, isolamento social e hipertensão. Não há garantias, mas há escolhas: aprender, mover-se e conviver é investir no cérebro do futuro."
+  ],
+  "en": [
+   "Cognitive reserve: a brain that resists",
+   "Neuroscientist Yaakov Stern proposed the concept of cognitive reserve to explain why people with similar brain changes can have very different symptoms. Education, intellectually stimulating work, social life and physical activity seem to build a reserve that helps the brain compensate for damage. The Lancet Commission on dementia estimated that a significant share of cases may be associated with modifiable risk factors, such as untreated hearing loss, physical inactivity, social isolation and hypertension. There are no guarantees, but there are choices: learning, moving and connecting are investments in your future brain."
+  ],
+  "es": [
+   "Reserva cognitiva: un cerebro que resiste",
+   "El neurocientífico Yaakov Stern propuso el concepto de reserva cognitiva para explicar por qué personas con alteraciones cerebrales parecidas pueden tener síntomas muy distintos. La educación, un trabajo intelectualmente estimulante, la vida social y la actividad física parecen construir una reserva que ayuda al cerebro a compensar daños. La Comisión Lancet sobre la demencia estimó que una parte importante de los casos podría estar asociada a factores de riesgo modificables, como la pérdida auditiva no tratada, el sedentarismo, el aislamiento social y la hipertensión. No hay garantías, pero hay elecciones: aprender, moverse y convivir es invertir en el cerebro del futuro."
+  ]
+ }
+]

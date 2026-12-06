@@ -1,0 +1,333 @@
+[
+ {
+  "id": "dq01",
+  "c": "quantica",
+  "k": [
+   "planck",
+   "quantum",
+   "quanta",
+   "corpo negro",
+   "black body",
+   "cuerpo negro",
+   "1900",
+   "constante de planck"
+  ],
+  "s": [
+   "Max Planck, Annalen der Physik (1901)",
+   "Nobel de Física 1918"
+  ],
+  "pt": [
+   "Planck e o nascimento do quantum",
+   "Em 1900, Max Planck tentava explicar a luz emitida por objetos aquecidos, a chamada radiação de corpo negro. A física clássica dava previsões absurdas. Planck resolveu o problema supondo que a energia era trocada em pacotes discretos, proporcionais à frequência, com uma constante hoje chamada constante de Planck. Ele próprio via isso quase como um truque matemático. Mas era o início de uma revolução: a natureza, em escala muito pequena, não é contínua, e sim feita de quanta. [Ciência] Planck recebeu o Nobel de Física de 1918. [Metáfora] Às vezes, mudanças profundas começam com um pequeno ajuste que ninguém leva a sério."
+  ],
+  "en": [
+   "Planck and the birth of the quantum",
+   "In 1900, Max Planck was trying to explain the light emitted by heated objects, so-called black-body radiation. Classical physics gave absurd predictions. Planck solved the problem by assuming energy was exchanged in discrete packets, proportional to frequency, with a constant now called Planck's constant. He himself saw it almost as a mathematical trick. But it was the start of a revolution: nature, at very small scales, isn't continuous but made of quanta. [Science] Planck received the 1918 Nobel Prize in Physics. [Metaphor] Sometimes deep changes begin with a small adjustment nobody takes seriously."
+  ],
+  "es": [
+   "Planck y el nacimiento del cuanto",
+   "En 1900, Max Planck intentaba explicar la luz emitida por los objetos calientes, la llamada radiación de cuerpo negro. La física clásica daba predicciones absurdas. Planck resolvió el problema suponiendo que la energía se intercambiaba en paquetes discretos, proporcionales a la frecuencia, con una constante hoy llamada constante de Planck. Él mismo lo veía casi como un truco matemático. Pero era el inicio de una revolución: la naturaleza, a escala muy pequeña, no es continua, sino que está hecha de cuantos. [Ciencia] Planck recibió el Nobel de Física de 1918. [Metáfora] A veces los cambios profundos empiezan con un pequeño ajuste que nadie toma en serio."
+  ]
+ },
+ {
+  "id": "dq02",
+  "c": "quantica",
+  "k": [
+   "efeito fotoelétrico",
+   "photoelectric effect",
+   "efecto fotoeléctrico",
+   "einstein",
+   "fóton",
+   "photon",
+   "fotón",
+   "1905"
+  ],
+  "s": [
+   "Albert Einstein, Annalen der Physik (1905)",
+   "Nobel de Física 1921"
+  ],
+  "pt": [
+   "Einstein e o efeito fotoelétrico",
+   "Em 1905, Albert Einstein explicou por que a luz, ao atingir um metal, pode arrancar elétrons apenas se tiver frequência suficiente, não importa quão intensa seja. Sua proposta: a luz é formada por pacotes de energia, depois chamados fótons. Foi por esse trabalho, e não pela relatividade, que ele recebeu o Nobel de Física de 1921. Curiosamente, Einstein ajudou a fundar a física quântica e depois passou a vida questionando sua interpretação, com a famosa frase de que Deus não joga dados. [Ciência] Os fótons são a base de painéis solares e câmeras digitais. [Metáfora] Mesmo os gênios mantêm dúvidas, e isso faz parte da ciência."
+  ],
+  "en": [
+   "Einstein and the photoelectric effect",
+   "In 1905, Albert Einstein explained why light striking a metal can knock out electrons only if it has enough frequency, no matter how intense it is. His proposal: light is made of energy packets, later called photons. It was for this work, not relativity, that he received the 1921 Nobel Prize in Physics. Curiously, Einstein helped found quantum physics and then spent his life questioning its interpretation, famously saying God does not play dice. [Science] Photons are the basis of solar panels and digital cameras. [Metaphor] Even geniuses keep doubts, and that is part of science."
+  ],
+  "es": [
+   "Einstein y el efecto fotoeléctrico",
+   "En 1905, Albert Einstein explicó por qué la luz, al incidir sobre un metal, puede arrancar electrones solo si tiene frecuencia suficiente, sin importar cuán intensa sea. Su propuesta: la luz está formada por paquetes de energía, luego llamados fotones. Fue por este trabajo, y no por la relatividad, que recibió el Nobel de Física de 1921. Curiosamente, Einstein ayudó a fundar la física cuántica y después pasó la vida cuestionando su interpretación, con la famosa frase de que Dios no juega a los dados. [Ciencia] Los fotones son la base de los paneles solares y las cámaras digitales. [Metáfora] Incluso los genios mantienen dudas, y eso es parte de la ciencia."
+  ]
+ },
+ {
+  "id": "dq03",
+  "c": "quantica",
+  "k": [
+   "função de onda",
+   "wave function",
+   "función de onda",
+   "schrödinger equação",
+   "schrodinger equation",
+   "born",
+   "probabilidade",
+   "probability"
+  ],
+  "s": [
+   "Erwin Schrödinger (1926)",
+   "Max Born, Zeitschrift für Physik (1926)"
+  ],
+  "pt": [
+   "A função de onda e a regra de Born",
+   "Em 1926, Erwin Schrödinger escreveu a equação que descreve como a função de onda de um sistema quântico evolui no tempo. No mesmo ano, Max Born propôs como interpretá-la: o quadrado da amplitude da função de onda dá a probabilidade de encontrar a partícula em determinado lugar ao medir. A teoria não diz onde a partícula estará, mas com que probabilidade. Essa regra funciona com precisão impressionante em milhões de experimentos. [Ciência] A probabilidade é parte fundamental da teoria, não ignorância nossa, segundo a visão padrão. [Metáfora] O futuro como leque de possibilidades, e não como roteiro fixo."
+  ],
+  "en": [
+   "The wave function and the Born rule",
+   "In 1926, Erwin Schrödinger wrote the equation describing how the wave function of a quantum system evolves over time. That same year, Max Born proposed how to interpret it: the square of the wave function's amplitude gives the probability of finding the particle in a given place upon measurement. The theory doesn't say where the particle will be, but with what probability. This rule works with astonishing precision across millions of experiments. [Science] Probability is a fundamental part of the theory, not our ignorance, according to the standard view. [Metaphor] The future as a fan of possibilities rather than a fixed script."
+  ],
+  "es": [
+   "La función de onda y la regla de Born",
+   "En 1926, Erwin Schrödinger escribió la ecuación que describe cómo evoluciona en el tiempo la función de onda de un sistema cuántico. Ese mismo año, Max Born propuso cómo interpretarla: el cuadrado de la amplitud de la función de onda da la probabilidad de encontrar la partícula en un lugar determinado al medir. La teoría no dice dónde estará la partícula, sino con qué probabilidad. Esta regla funciona con una precisión impresionante en millones de experimentos. [Ciencia] La probabilidad es parte fundamental de la teoría, no ignorancia nuestra, según la visión estándar. [Metáfora] El futuro como abanico de posibilidades y no como guion fijo."
+  ]
+ },
+ {
+  "id": "dq04",
+  "c": "quantica",
+  "k": [
+   "teorema de bell",
+   "bell theorem",
+   "teorema de bell",
+   "localidade",
+   "locality",
+   "localidad",
+   "variáveis ocultas",
+   "hidden variables"
+  ],
+  "s": [
+   "John S. Bell, Physics 1, 195 (1964)",
+   "Hensen et al., Nature (2015)",
+   "Nobel de Física 2022"
+  ],
+  "pt": [
+   "O teorema de Bell",
+   "Einstein suspeitava que a mecânica quântica era incompleta e que haveria variáveis ocultas determinando os resultados. Em 1964, John Bell mostrou que qualquer teoria com variáveis ocultas locais faria previsões estatísticas diferentes das da mecânica quântica, e que isso podia ser testado. Experimentos de Alain Aspect, John Clauser, Anton Zeilinger e outros, culminando em testes sem brechas em 2015, confirmaram as previsões quânticas. [Ciência] A natureza não pode ser explicada por variáveis ocultas locais; isso não permite enviar mensagens mais rápido que a luz. [Metáfora] A realidade é mais interligada do que a intuição cotidiana sugere."
+  ],
+  "en": [
+   "Bell's theorem",
+   "Einstein suspected quantum mechanics was incomplete and that hidden variables would determine outcomes. In 1964, John Bell showed that any theory with local hidden variables would make statistical predictions different from those of quantum mechanics, and that this could be tested. Experiments by Alain Aspect, John Clauser, Anton Zeilinger and others, culminating in loophole-free tests in 2015, confirmed the quantum predictions. [Science] Nature cannot be explained by local hidden variables; this doesn't allow messages faster than light. [Metaphor] Reality is more interconnected than everyday intuition suggests."
+  ],
+  "es": [
+   "El teorema de Bell",
+   "Einstein sospechaba que la mecánica cuántica estaba incompleta y que habría variables ocultas que determinaban los resultados. En 1964, John Bell mostró que cualquier teoría con variables ocultas locales haría predicciones estadísticas distintas de las de la mecánica cuántica, y que eso podía comprobarse. Experimentos de Alain Aspect, John Clauser, Anton Zeilinger y otros, que culminaron en pruebas sin resquicios en 2015, confirmaron las predicciones cuánticas. [Ciencia] La naturaleza no puede explicarse con variables ocultas locales; eso no permite enviar mensajes más rápido que la luz. [Metáfora] La realidad está más interconectada de lo que sugiere la intuición cotidiana."
+  ]
+ },
+ {
+  "id": "dq05",
+  "c": "quantica",
+  "k": [
+   "decoerência",
+   "decoherence",
+   "decoherencia",
+   "zurek",
+   "clássico",
+   "classical",
+   "clásico",
+   "ambiente"
+  ],
+  "s": [
+   "H. Dieter Zeh, Foundations of Physics (1970)",
+   "Wojciech Zurek, Physics Today (1991)"
+  ],
+  "pt": [
+   "Decoerência: por que não vemos gatos em superposição",
+   "Se partículas podem estar em superposição, por que objetos grandes nunca aparecem em dois lugares? A teoria da decoerência, desenvolvida por H. Dieter Zeh, Wojciech Zurek e outros, explica grande parte disso: quando um sistema quântico interage com o ambiente, como moléculas de ar e luz, a informação sobre seu estado se espalha e os efeitos de interferência desaparecem rapidamente para fins práticos. Quanto maior e mais quente o objeto, mais rápida a decoerência. [Ciência] Por isso computadores quânticos precisam de isolamento e temperaturas extremas. [Metáfora] Coerência interior também exige proteger-se do ruído excessivo do ambiente."
+  ],
+  "en": [
+   "Decoherence: why we don't see cats in superposition",
+   "If particles can be in superposition, why do large objects never appear in two places? The theory of decoherence, developed by H. Dieter Zeh, Wojciech Zurek and others, explains much of this: when a quantum system interacts with its environment, such as air molecules and light, information about its state spreads out and interference effects quickly vanish for practical purposes. The larger and warmer the object, the faster decoherence happens. [Science] That's why quantum computers need isolation and extreme temperatures. [Metaphor] Inner coherence also requires protecting yourself from excessive environmental noise."
+  ],
+  "es": [
+   "Decoherencia: por qué no vemos gatos en superposición",
+   "Si las partículas pueden estar en superposición, ¿por qué los objetos grandes nunca aparecen en dos lugares? La teoría de la decoherencia, desarrollada por H. Dieter Zeh, Wojciech Zurek y otros, explica gran parte de esto: cuando un sistema cuántico interactúa con el entorno, como moléculas de aire y luz, la información sobre su estado se dispersa y los efectos de interferencia desaparecen rápidamente a efectos prácticos. Cuanto más grande y caliente es el objeto, más rápida es la decoherencia. [Ciencia] Por eso las computadoras cuánticas necesitan aislamiento y temperaturas extremas. [Metáfora] La coherencia interior también exige protegerse del ruido excesivo del entorno."
+  ]
+ },
+ {
+  "id": "dq06",
+  "c": "quantica",
+  "k": [
+   "apagador quântico",
+   "quantum eraser",
+   "borrador cuántico",
+   "escolha retardada",
+   "delayed choice",
+   "elección retardada",
+   "wheeler",
+   "retrocausalidade"
+  ],
+  "s": [
+   "John Wheeler (1978)",
+   "Kim et al., Physical Review Letters (2000)",
+   "Ma et al., Reviews of Modern Physics (2016)"
+  ],
+  "pt": [
+   "Escolha retardada e apagador quântico",
+   "Variações da dupla fenda, propostas por John Wheeler e realizadas em laboratório, parecem mostrar que uma escolha feita depois de a partícula passar pelas fendas decide se haverá interferência. Isso costuma ser divulgado como prova de que o futuro muda o passado ou de que a mente altera a realidade. Mas a análise cuidadosa mostra outra coisa: o padrão de interferência só aparece quando os dados são separados posteriormente, usando informação que é registrada fisicamente. Nenhuma mensagem é enviada ao passado. [Ciência] Os resultados confirmam a mecânica quântica, sem retrocausalidade. [Metáfora] O sentido de um momento às vezes só se revela depois."
+  ],
+  "en": [
+   "Delayed choice and the quantum eraser",
+   "Variations of the double slit, proposed by John Wheeler and carried out in labs, seem to show that a choice made after the particle passes the slits decides whether there will be interference. This is often promoted as proof that the future changes the past or that the mind alters reality. But careful analysis shows something else: the interference pattern only appears when the data are sorted afterward, using information that is physically recorded. No message is sent to the past. [Science] The results confirm quantum mechanics, without retrocausality. [Metaphor] The meaning of a moment sometimes only reveals itself later."
+  ],
+  "es": [
+   "Elección retardada y borrador cuántico",
+   "Variaciones de la doble rendija, propuestas por John Wheeler y realizadas en laboratorio, parecen mostrar que una elección hecha después de que la partícula pasa por las rendijas decide si habrá interferencia. Esto suele difundirse como prueba de que el futuro cambia el pasado o de que la mente altera la realidad. Pero el análisis cuidadoso muestra otra cosa: el patrón de interferencia solo aparece cuando los datos se separan después, usando información registrada físicamente. No se envía ningún mensaje al pasado. [Ciencia] Los resultados confirman la mecánica cuántica, sin retrocausalidad. [Metáfora] El sentido de un momento a veces solo se revela después."
+  ]
+ },
+ {
+  "id": "dq07",
+  "c": "quantica",
+  "k": [
+   "exclusão de pauli",
+   "pauli exclusion",
+   "exclusión de pauli",
+   "matéria sólida",
+   "solid matter",
+   "materia sólida",
+   "férmions",
+   "por que não atravessamos"
+  ],
+  "s": [
+   "Wolfgang Pauli (1925)",
+   "Freeman Dyson & Andrew Lenard, J. Math. Phys. (1967)"
+  ],
+  "pt": [
+   "Por que a matéria é sólida: o princípio de Pauli",
+   "Se os átomos são quase vazios, por que não atravessamos paredes? Uma parte importante da resposta é o princípio de exclusão de Pauli, de 1925: dois elétrons não podem ocupar o mesmo estado quântico. Isso força os elétrons a ocupar níveis diferentes, dá estrutura à tabela periódica e cria resistência quando a matéria é comprimida. Freeman Dyson e Andrew Lenard mostraram que esse princípio é essencial para a estabilidade da matéria. Somam-se as forças eletromagnéticas. [Ciência] A solidez é um efeito quântico real. [Metáfora] Cada um tem seu lugar único, e a diversidade dá forma ao mundo."
+  ],
+  "en": [
+   "Why matter is solid: the Pauli principle",
+   "If atoms are nearly empty, why don't we walk through walls? An important part of the answer is the Pauli exclusion principle, from 1925: two electrons cannot occupy the same quantum state. This forces electrons into different levels, gives structure to the periodic table and creates resistance when matter is compressed. Freeman Dyson and Andrew Lenard showed this principle is essential for the stability of matter. Electromagnetic forces add to it. [Science] Solidity is a real quantum effect. [Metaphor] Each one has a unique place, and diversity gives the world its shape."
+  ],
+  "es": [
+   "Por qué la materia es sólida: el principio de Pauli",
+   "Si los átomos están casi vacíos, ¿por qué no atravesamos paredes? Una parte importante de la respuesta es el principio de exclusión de Pauli, de 1925: dos electrones no pueden ocupar el mismo estado cuántico. Eso obliga a los electrones a ocupar niveles distintos, da estructura a la tabla periódica y crea resistencia cuando la materia se comprime. Freeman Dyson y Andrew Lenard mostraron que este principio es esencial para la estabilidad de la materia. A ello se suman las fuerzas electromagnéticas. [Ciencia] La solidez es un efecto cuántico real. [Metáfora] Cada uno tiene su lugar único, y la diversidad da forma al mundo."
+  ]
+ },
+ {
+  "id": "dq08",
+  "c": "quantica",
+  "k": [
+   "teoria quântica de campos",
+   "quantum field theory",
+   "teoría cuántica de campos",
+   "campos",
+   "fields",
+   "bóson de higgs",
+   "higgs",
+   "partículas"
+  ],
+  "s": [
+   "Richard Feynman, QED: A Estranha Teoria da Luz e da Matéria (1985)",
+   "CERN, descoberta do bóson de Higgs (2012)"
+  ],
+  "pt": [
+   "Campos quânticos: tudo é vibração de campos?",
+   "Na física moderna, as partículas são entendidas como excitações de campos quânticos que preenchem o espaço: o elétron é uma excitação do campo do elétron, o fóton, do campo eletromagnético. A eletrodinâmica quântica, desenvolvida por Feynman, Schwinger, Tomonaga e Dyson, é uma das teorias com previsões mais precisas da história. Em 2012, o CERN confirmou o bóson de Higgs, ligado ao campo que dá massa a partículas elementares. [Ciência] Dizer que tudo é vibração de campos tem base, mas em sentido matemático preciso. [Metáfora] Isso não significa que emoções ou intenções sejam frequências que atraem coisas."
+  ],
+  "en": [
+   "Quantum fields: is everything a vibration of fields?",
+   "In modern physics, particles are understood as excitations of quantum fields that fill space: the electron is an excitation of the electron field, the photon of the electromagnetic field. Quantum electrodynamics, developed by Feynman, Schwinger, Tomonaga and Dyson, is one of the theories with the most precise predictions in history. In 2012, CERN confirmed the Higgs boson, linked to the field that gives mass to elementary particles. [Science] Saying everything is a vibration of fields has a basis, but in a precise mathematical sense. [Metaphor] It doesn't mean emotions or intentions are frequencies that attract things."
+  ],
+  "es": [
+   "Campos cuánticos: ¿todo es vibración de campos?",
+   "En la física moderna, las partículas se entienden como excitaciones de campos cuánticos que llenan el espacio: el electrón es una excitación del campo del electrón, el fotón, del campo electromagnético. La electrodinámica cuántica, desarrollada por Feynman, Schwinger, Tomonaga y Dyson, es una de las teorías con predicciones más precisas de la historia. En 2012, el CERN confirmó el bosón de Higgs, ligado al campo que da masa a las partículas elementales. [Ciencia] Decir que todo es vibración de campos tiene base, pero en un sentido matemático preciso. [Metáfora] No significa que las emociones o las intenciones sean frecuencias que atraen cosas."
+  ]
+ },
+ {
+  "id": "dq09",
+  "c": "quantica",
+  "k": [
+   "teletransporte quântico",
+   "quantum teleportation",
+   "teletransporte cuántico",
+   "teletransporte",
+   "bennett",
+   "informação quântica",
+   "star trek"
+  ],
+  "s": [
+   "Bennett et al., Physical Review Letters (1993)",
+   "Bouwmeester et al., Nature (1997)",
+   "Ren et al., Nature (2017)"
+  ],
+  "pt": [
+   "Teletransporte quântico: o que é e o que não é",
+   "Em 1993, Charles Bennett e colegas propuseram o teletransporte quântico, realizado em laboratório pela primeira vez em 1997. Usando emaranhamento e um canal de comunicação comum, é possível transferir o estado quântico de uma partícula para outra distante, destruindo o estado original. Em 2017, uma equipe chinesa teletransportou estados de fótons entre a Terra e um satélite. [Ciência] Não se transporta matéria, apenas informação quântica, e o processo exige comunicação clássica, por isso não é mais rápido que a luz. [Metáfora] O que viaja de verdade entre as pessoas é informação, e ela muda quem a recebe."
+  ],
+  "en": [
+   "Quantum teleportation: what it is and isn't",
+   "In 1993, Charles Bennett and colleagues proposed quantum teleportation, first achieved in a lab in 1997. Using entanglement plus an ordinary communication channel, it's possible to transfer the quantum state of one particle to another far away, destroying the original state. In 2017, a Chinese team teleported photon states between Earth and a satellite. [Science] No matter is transported, only quantum information, and the process requires classical communication, so it isn't faster than light. [Metaphor] What truly travels between people is information, and it changes whoever receives it."
+  ],
+  "es": [
+   "Teletransporte cuántico: qué es y qué no es",
+   "En 1993, Charles Bennett y sus colegas propusieron el teletransporte cuántico, logrado por primera vez en laboratorio en 1997. Usando entrelazamiento y un canal de comunicación común, es posible transferir el estado cuántico de una partícula a otra lejana, destruyendo el estado original. En 2017, un equipo chino teletransportó estados de fotones entre la Tierra y un satélite. [Ciencia] No se transporta materia, solo información cuántica, y el proceso exige comunicación clásica, por lo que no es más rápido que la luz. [Metáfora] Lo que de verdad viaja entre las personas es información, y cambia a quien la recibe."
+  ]
+ },
+ {
+  "id": "dq10",
+  "c": "quantica",
+  "k": [
+   "consciência quântica",
+   "quantum consciousness",
+   "conciencia cuántica",
+   "penrose",
+   "hameroff",
+   "orch or",
+   "microtúbulos",
+   "microtubules"
+  ],
+  "s": [
+   "Penrose & Hameroff, Physics of Life Reviews (2014)",
+   "Max Tegmark, Physical Review E (2000)"
+  ],
+  "pt": [
+   "Consciência quântica: hipóteses e críticas",
+   "Algumas hipóteses propõem que a consciência envolve processos quânticos. A mais conhecida é a Orch OR, do físico Roger Penrose e do anestesiologista Stuart Hameroff, que sugere efeitos quânticos em microtúbulos dos neurônios. É uma ideia ousada e debatida. O físico Max Tegmark calculou que a decoerência no cérebro quente e úmido seria rápida demais para esses efeitos importarem, embora defensores contestem. [Ciência] Não há consenso nem evidência decisiva de que a consciência seja quântica. [Metáfora] Mesmo que fosse, isso não provaria que pensamentos controlam a matéria externa. O mistério da consciência continua aberto."
+  ],
+  "en": [
+   "Quantum consciousness: hypotheses and critiques",
+   "Some hypotheses propose that consciousness involves quantum processes. The best known is Orch OR, by physicist Roger Penrose and anesthesiologist Stuart Hameroff, which suggests quantum effects in neuron microtubules. It's a bold, debated idea. Physicist Max Tegmark calculated that decoherence in the warm, wet brain would be too fast for such effects to matter, though proponents dispute this. [Science] There is no consensus or decisive evidence that consciousness is quantum. [Metaphor] Even if it were, that wouldn't prove thoughts control external matter. The mystery of consciousness remains open."
+  ],
+  "es": [
+   "Conciencia cuántica: hipótesis y críticas",
+   "Algunas hipótesis proponen que la conciencia implica procesos cuánticos. La más conocida es la Orch OR, del físico Roger Penrose y el anestesiólogo Stuart Hameroff, que sugiere efectos cuánticos en los microtúbulos de las neuronas. Es una idea audaz y debatida. El físico Max Tegmark calculó que la decoherencia en el cerebro, cálido y húmedo, sería demasiado rápida para que esos efectos importaran, aunque sus defensores lo discuten. [Ciencia] No hay consenso ni evidencia decisiva de que la conciencia sea cuántica. [Metáfora] Aunque lo fuera, eso no probaría que los pensamientos controlan la materia externa. El misterio de la conciencia sigue abierto."
+  ]
+ },
+ {
+  "id": "dq11",
+  "c": "quantica",
+  "k": [
+   "efeito zeno quântico",
+   "quantum zeno effect",
+   "efecto zenón cuántico",
+   "zeno",
+   "medição frequente",
+   "itano",
+   "panela"
+  ],
+  "s": [
+   "Misra & Sudarshan, J. Math. Phys. (1977)",
+   "Itano et al., Physical Review A (1990)"
+  ],
+  "pt": [
+   "O efeito Zeno quântico",
+   "Em 1977, Baidyanath Misra e George Sudarshan descreveram o efeito Zeno quântico: medições muito frequentes podem inibir a evolução de um sistema quântico, como se ele ficasse congelado. Em 1990, Wayne Itano e colegas observaram o efeito com íons em laboratório. O nome vem do filósofo Zenão de Eleia e seus paradoxos sobre o movimento. Há também o efeito anti-Zeno, em que medições aceleram transições. [Ciência] O efeito depende de interações físicas de medição, não de alguém olhando com intenção. [Metáfora] Vigiar algo o tempo todo pode impedir que ele se desenvolva, como checar uma semente a cada hora."
+  ],
+  "en": [
+   "The quantum Zeno effect",
+   "In 1977, Baidyanath Misra and George Sudarshan described the quantum Zeno effect: very frequent measurements can inhibit the evolution of a quantum system, as if it were frozen. In 1990, Wayne Itano and colleagues observed the effect with ions in the lab. The name comes from the philosopher Zeno of Elea and his paradoxes about motion. There is also an anti-Zeno effect, in which measurements speed up transitions. [Science] The effect depends on physical measurement interactions, not on someone watching with intention. [Metaphor] Watching something constantly can keep it from developing, like checking a seed every hour."
+  ],
+  "es": [
+   "El efecto Zenón cuántico",
+   "En 1977, Baidyanath Misra y George Sudarshan describieron el efecto Zenón cuántico: las mediciones muy frecuentes pueden inhibir la evolución de un sistema cuántico, como si quedara congelado. En 1990, Wayne Itano y sus colegas observaron el efecto con iones en el laboratorio. El nombre viene del filósofo Zenón de Elea y sus paradojas sobre el movimiento. Existe también el efecto anti-Zenón, en el que las mediciones aceleran las transiciones. [Ciencia] El efecto depende de interacciones físicas de medición, no de alguien mirando con intención. [Metáfora] Vigilar algo todo el tiempo puede impedir que se desarrolle, como revisar una semilla cada hora."
+  ]
+ }
+]

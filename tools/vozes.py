@@ -28,6 +28,10 @@ def trabalhos():
     for n in json.load(open(os.path.join(R, 'content', 'levels.json'))):
         for lg in VOZ:
             L = n[lg]; J.append((lg, f'nivel-{n["id"]}', f'{L["t"]}. {L["b"]} {L["r"]}'))
+    fr = os.path.join(R, 'content', 'frases.json')
+    if os.path.exists(fr):
+        for q in json.load(open(fr)):
+            for lg in VOZ: J.append((lg, q['id'], q[lg]['q'] + ' ' + q[lg]['c']))
     for f in sorted(glob.glob(os.path.join(R, 'kb-src', '*.json'))):
         for e in json.load(open(f)):
             for lg in VOZ: J.append((lg, e['id'], e[lg][1]))
