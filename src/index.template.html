@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solara Despertar 2126 · O Despertar da Matrix</title>
+<meta name="description" content="Solara Despertar 2126: a guia holográfica Solara conduz o despertar da Matrix da vida real. Jornada de 8 níveis, oráculo com IA, jogos de consciência, em português, inglês e espanhol.">
+<meta name="theme-color" content="#01080a">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Despertar 2126">
+<meta property="og:title" content="Solara Despertar 2126 · O Despertar da Matrix">
+<meta property="og:description" content="IA holográfica, jornada da consciência e jogos. Rede de App Portal Solar.">
+<meta property="og:image" content="https://solara-despertar-2126.mestresolar.workers.dev/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/img/solara-face.webp" as="image">
+<link rel="stylesheet" href="/css/app.css?v=__V__">
+<script type="module" src="/js/app.js?v=__V__"></script>
+</head>
+<body class="home">
+<canvas id="rain" aria-hidden="true"></canvas>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<div id="boot" role="dialog" aria-modal="true" aria-labelledby="boot-t">
+  <div class="boot-in">
+    <p class="boot-code" id="boot-code">SYS://2126 · SOLARA.HOLO · v__V__</p>
+    <h1 id="boot-t" class="boot-title"><span>SOLARA</span><span>DESPERTAR</span><em>2126</em></h1>
+    <p class="boot-sub" data-i="bootSub">O Despertar da Matrix</p>
+    <div class="boot-langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt">Português</button>
+      <button type="button" data-lang="en">English</button>
+      <button type="button" data-lang="es">Español</button>
+    </div>
+    <button type="button" id="boot-go" class="btn-pill" data-i="bootGo">Tomar a pílula vermelha</button>
+    <button type="button" id="boot-mute" class="link" data-i="bootMute">Entrar sem som</button>
+  </div>
+</div>
+
+<header class="top">
+  <button type="button" class="brand" data-go="inicio" aria-label="Início">
+    <span class="brand-a">SOLARA</span><span class="brand-b">DESPERTAR</span><span class="brand-y">2126</span>
+  </button>
+  <div class="xp" title="XP">
+    <span class="xp-rank" id="xp-rank">—</span>
+    <span class="xp-bar"><i id="xp-fill"></i></span>
+    <span class="xp-n" id="xp-n">0 XP</span>
+  </div>
+  <div class="top-r">
+    <div class="langs" role="group" aria-label="Idioma">
+      <button type="button" data-lang="pt">PT</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="es">ES</button>
+    </div>
+    <button type="button" id="b-som" class="icon-b" aria-label="Som" aria-pressed="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M16 9l5 6M21 9l-5 6"/></svg>
+    </button>
+  </div>
+</header>
+
+<div id="holo-wrap" class="holo-wrap" role="button" tabindex="0" aria-label="Solara">
+  <div class="holo-tilt">
+    <canvas id="holo" width="360" height="450" aria-hidden="true"></canvas>
+    <div class="holo-ring r1"></div><div class="holo-ring r2"></div>
+    <div class="holo-beam"></div>
+  </div>
+</div>
+
+<main id="main">
+  <section id="v-inicio" class="view" aria-labelledby="h-inicio">
+    <div class="holo-space"></div>
+    <div class="legenda" id="legenda" aria-live="polite"></div>
+    <div class="hero">
+      <p class="kicker" data-i="kicker">ANO 2126 · TRANSMISSÃO HOLOGRÁFICA</p>
+      <h2 id="h-inicio" class="hero-t" data-i="heroT">O Despertar da Matrix</h2>
+      <p class="hero-s" data-i="heroS">Projeto Maestria Adelino, evoluído. Solara guia você do véu à maestria.</p>
+      <div class="hero-cta">
+        <button type="button" class="btn" data-go="jornada" data-i="ctaJornada">Iniciar jornada</button>
+        <button type="button" class="btn ghost" data-go="oraculo" data-i="ctaOraculo">Perguntar à Solara</button>
+        <button type="button" class="btn ghost" data-go="jogos" data-i="ctaJogos">Jogos</button>
+      </div>
+      <button type="button" class="link" id="b-intro" data-i="ouvirIntro">▶ Ouvir a Solara</button>
+    </div>
+    <div class="hud-grid">
+      <div class="hud"><b id="st-niveis">0/8</b><span data-i="stNiveis">níveis</span></div>
+      <div class="hud"><b id="st-xp">0</b><span>XP</span></div>
+      <div class="hud"><b id="st-jogos">0</b><span data-i="stJogos">treinos</span></div>
+    </div>
+    <article class="card verdade">
+      <p class="kicker" data-i="verdadeDia">VERDADE DO DIA</p>
+      <p id="verdade" class="verdade-t"></p>
+    </article>
+  </section>
+
+  <section id="v-jornada" class="view" hidden aria-labelledby="h-jornada">
+    <h2 id="h-jornada" class="sec-t" data-i="jornadaT">Jornada da Consciência</h2>
+    <p class="sec-s" data-i="jornadaS">Oito níveis separam o véu da maestria.</p>
+    <div class="prog"><i id="prog-fill"></i><span id="prog-n">0%</span></div>
+    <ol class="trilha" id="trilha"></ol>
+  </section>
+
+  <section id="v-nivel" class="view" hidden aria-labelledby="h-nivel">
+    <button type="button" class="voltar" data-go="jornada" data-i="voltar">← Jornada</button>
+    <div class="nivel" id="nivel"></div>
+  </section>
+
+  <section id="v-oraculo" class="view" hidden aria-labelledby="h-oraculo">
+    <h2 id="h-oraculo" class="sec-t" data-i="oraculoT">Oráculo · Pergunte à Solara</h2>
+    <p class="sec-s" data-i="oraculoS">Matrix, consciência, leis universais, neuroplasticidade, física quântica e maestria.</p>
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <div class="sugs" id="sugs"></div>
+    <form class="ask" id="ask" autocomplete="off">
+      <input id="q" name="q" maxlength="500" required data-ph="askPh" placeholder="Pergunte o que quiser…" aria-label="Pergunta">
+      <button type="submit" class="btn" aria-label="Enviar">➤</button>
+    </form>
+    <p class="nota" id="ia-status"></p>
+  </section>
+
+  <section id="v-jogos" class="view" hidden aria-labelledby="h-jogos">
+    <h2 id="h-jogos" class="sec-t" data-i="jogosT">Campo de Treino</h2>
+    <p class="sec-s" data-i="jogosS">Aprenda jogando. Cada treino dá XP.</p>
+    <div class="jogos" id="jogos-lista"></div>
+    <div class="palco" id="palco" hidden></div>
+  </section>
+
+  <section id="v-sobre" class="view" hidden aria-labelledby="h-sobre">
+    <h2 id="h-sobre" class="sec-t" data-i="sobreT">Sobre</h2>
+    <div class="card" id="sobre"></div>
+  </section>
+</main>
+
+<nav class="tabbar" aria-label="Seções">
+  <button type="button" data-go="inicio"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/></svg><span data-i="tInicio">Solara</span></button>
+  <button type="button" data-go="jornada"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span data-i="tJornada">Jornada</span></button>
+  <button type="button" data-go="oraculo"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span data-i="tOraculo">Oráculo</span></button>
+  <button type="button" data-go="jogos"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/></svg><span data-i="tJogos">Jogos</span></button>
+  <button type="button" data-go="sobre"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span data-i="tSobre">Sobre</span></button>
+</nav>
+<noscript><p class="nojs">Ative o JavaScript para entrar no Despertar.</p></noscript>
+</body>
+</html>

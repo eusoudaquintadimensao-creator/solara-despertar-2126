@@ -1,0 +1,6 @@
+.venv-tools/
+node_modules/
+.wrangler/
+tools/vozes.log
+.dev.vars
+*.pyc

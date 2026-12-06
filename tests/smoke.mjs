@@ -1,0 +1,73 @@
+// Uso: node tests/smoke.mjs <baseURL> [saida-screens] [mockApi]
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
+const { chromium } = require(process.env.PWCORE || 'playwright-core');
+const base = process.argv[2] || 'http://127.0.0.1:8787';
+const out = process.argv[3] || '/tmp';
+const mock = process.argv[4] === 'mock';
+const errs = [];
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--autoplay-policy=no-user-gesture-required', '--no-sandbox'] });
+const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true });
+const p = await ctx.newPage();
+p.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text()); });
+p.on('pageerror', e => errs.push('pageerror: ' + e.message));
+p.on('requestfailed', r => errs.push('reqfail: ' + r.url() + ' ' + r.failure()?.errorText));
+p.on('response', r => { if (r.status() >= 400 && !r.url().includes('/api/')) errs.push('http ' + r.status() + ' ' + r.url()); });
+if (mock) {
+  await p.route('**/api/health', r => r.fulfill({ json: { ok: true, ia: true } }));
+  await p.route('**/api/chat', async r => { const b = JSON.parse(r.request().postData()); r.fulfill({ json: { answer: `[mock ${b.lang}] resposta para: ${b.q}`, refs: ['mx01', 'qt01'] } }); });
+}
+await p.goto(base + '/', { waitUntil: 'networkidle' });
+await p.screenshot({ path: `${out}/01-boot.png` });
+await p.click('#boot-go'); await p.waitForTimeout(1500);
+await p.screenshot({ path: `${out}/02-inicio.png` });
+const r = {};
+r.title = await p.title();
+r.verdade = (await p.textContent('#verdade')).slice(0, 60);
+await p.click('.tabbar [data-go=jornada]'); await p.waitForTimeout(400);
+r.niveis = await p.locator('#trilha li').count();
+await p.click('#trilha [data-nivel="1"]'); await p.waitForTimeout(500);
+await p.click('[data-rev]'); await p.click('.vc button >> nth=0'); await p.waitForTimeout(700);
+await p.screenshot({ path: `${out}/03-nivel.png`, fullPage: true });
+await p.click('[data-ok]'); await p.waitForTimeout(300);
+r.xpAfterLevel = await p.textContent('#xp-n');
+await p.click('.tabbar [data-go=oraculo]'); await p.waitForTimeout(800);
+for (const [lang, q] of [['pt', 'O que é a pílula vermelha?'], ['en', 'Is quantum physics proof that thoughts create reality?'], ['es', '¿Qué es la neuroplasticidad?']]) {
+  await p.click(`[data-lang=${lang}]`); await p.waitForTimeout(300);
+  await p.fill('#q', q); await p.press('#q', 'Enter');
+  await p.waitForFunction(() => !document.querySelector('.digitando'), null, { timeout: 40000 }).catch(() => {});
+  await p.waitForTimeout(1200);
+  r['chat_' + lang] = (await p.locator('.msg.ela').last().innerText()).replace(/\s+/g, ' ').slice(0, 220);
+}
+await p.screenshot({ path: `${out}/04-oraculo.png` });
+await p.click('[data-lang=pt]');
+await p.click('.tabbar [data-go=jogos]'); await p.waitForTimeout(400);
+r.jogos = await p.locator('[data-jogo]').count();
+await p.click('[data-jogo=pilula]'); await p.waitForTimeout(300);
+for (let i = 0; i < 7; i++) { await p.click('.quiz-ops button >> nth=0'); await p.click('[data-next]'); await p.waitForTimeout(80); }
+r.quizFim = await p.locator('.fim .xpg').innerText().catch(() => 'sem fim');
+await p.click('[data-out]');
+await p.click('[data-jogo=observador]'); await p.waitForTimeout(3500);
+const cv = await p.locator('#palco canvas').boundingBox();
+for (let i = 0; i < 10; i++) await p.mouse.click(cv.x + cv.width * Math.random(), cv.y + cv.height * (0.3 + Math.random() * 0.6));
+await p.screenshot({ path: `${out}/05-observador.png` });
+await p.click('[data-sair]');
+await p.click('[data-jogo=neuro]'); await p.click('#palco .row .btn'); await p.waitForTimeout(1600);
+await p.screenshot({ path: `${out}/06-neuro.png` });
+await p.click('[data-sair]');
+await p.click('[data-jogo=fenda]'); await p.click('[data-f]'); await p.waitForTimeout(3500);
+await p.click('[data-d]'); await p.click('[data-f]'); await p.waitForTimeout(3500);
+await p.screenshot({ path: `${out}/07-fenda.png` });
+r.fendaPergunta = await p.locator('#palco .card .quiz-q').count();
+await p.click('[data-sair]');
+r.voz = await p.evaluate(async () => (await fetch('/voz/pt/ui-intro.mp3')).headers.get('content-type'));
+r.sw = await p.evaluate(() => navigator.serviceWorker.getRegistration().then(x => !!x));
+r.xp = await p.textContent('#xp-n');
+await p.click('.tabbar [data-go=inicio]'); await p.waitForTimeout(800);
+await p.screenshot({ path: `${out}/08-home-final.png` });
+const d = await b.newContext({ viewport: { width: 1440, height: 900 } }); const pd = await d.newPage();
+await pd.goto(base + '/'); await pd.click('#boot-go'); await pd.waitForTimeout(1800);
+await pd.screenshot({ path: `${out}/09-desktop.png` });
+console.log(JSON.stringify(r, null, 1));
+console.log('ERRORS', errs.length, JSON.stringify(errs.slice(0, 20), null, 1));
+await b.close();
