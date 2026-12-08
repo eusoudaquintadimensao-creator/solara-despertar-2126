@@ -62,7 +62,8 @@ V = h.hexdigest()[:10]
 (P / 'index.html').write_text((R / 'src' / 'index.template.html').read_text().replace('__V__', V))
 
 shell = ['/', '/index.html', f'/css/app.css?v={V}', f'/js/app.js?v={V}', '/js/i18n.js', '/js/rain.js', '/js/holo.js', '/js/voice.js', '/js/kb-core.js', '/js/games.js',
-         '/js/vida.js', '/js/vida-i18n.js', '/js/vida-lex.js',
+         '/js/vida.js', '/js/vida-i18n.js', '/js/vida-lex.js', '/js/verdade.js', '/js/verdade-i18n.js',
+         '/data/verdade/pt.json', '/data/verdade/en.json', '/data/verdade/es.json',
          '/fonts/orbitron.woff2', '/fonts/exo2.woff2', '/img/solara-face.webp', '/img/solara-retrato.webp', '/img/icon-192.png', '/img/favicon.png', '/manifest.webmanifest',
          '/data/kb-pt.json', '/data/kb-en.json', '/data/kb-es.json', '/data/levels.json', '/data/falas.json', '/data/jogos.json', '/data/frases.json',
          '/data/rituais.json', '/data/biblioteca.json', '/data/midia.json', '/dados/formato.md',

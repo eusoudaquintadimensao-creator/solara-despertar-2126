@@ -3,6 +3,7 @@
 import { TV } from './vida-i18n.js';
 import { EMO, detecta, EXTRA_STOP } from './vida-lex.js';
 import { norm, toks } from './kb-core.js';
+import { tileHome as verdadeTile } from './verdade.js';
 
 let C = null;            // contexto vindo do app.js
 let RIT = null, BIB = null, MIDIA = null;
@@ -84,9 +85,11 @@ export async function home() {
     ['capsula', '⏳', tr('hCapsula'), prox ? tr('hCapsProx', { d: fmtData(prox.abreEm) }) : tr('hCapsulaN', { n: nc })],
     ['biblioteca', '❖', tr('hBiblio'), `${lidas}/${total} · ${tr('hBiblioN')}`],
     ['dados', '⛁', tr('hDados'), off ? tr('offOk') : tr('offNao')],
+
+    ['verdade', '✶', ...verdadeTile(C.S), 'vh-wide vh-cosmos'],
   ];
   box.innerHTML = `<p class="kicker">${esc(tr('santuarioK'))}</p><h3 class="sec-t sm">${esc(tr('santuarioT'))}</h3><p class="sec-s">${esc(tr('santuarioS'))}</p>
-  <div class="vh-grid">${tiles.map(([v, g, t, s2]) => `<button type="button" class="vh" data-go="${v}"><span class="vh-g">${g}</span><b>${esc(t)}</b><small>${esc(s2)}</small></button>`).join('')}</div>`;
+  <div class="vh-grid">${tiles.map(([v, g, t, s2, cls]) => `<button type="button" class="vh ${cls || ''}" data-go="${v}"><span class="vh-g">${g}</span><b>${esc(t)}</b><small>${esc(s2)}</small></button>`).join('')}</div>`;
 }
 
 // ================= RITUAIS =================
@@ -235,6 +238,8 @@ const emosDe = (e) => (e.emocoes && e.emocoes.length ? e.emocoes : e.auto || [])
 const valDe = (e) => { const a = emosDe(e); return a.length ? a.reduce((s, k) => s + EMOK[k].v, 0) / a.length : null; };
 let diarioFiltro = 'todos', diarioPrefill = '';
 export function prefillDiario(txt) { diarioPrefill = txt; }
+// usado por outras abas (ex.: Verdade Universal) para guardar uma reflexão direto no diário
+export async function salvarNoDiario(texto, tipo = 'insight', origem = null) { const e = novaEntrada({ tipo, texto, origem }); await grava('diario', e); home(); return e; }
 export async function renderDiario() {
   st();
   const box = $('#diario');
