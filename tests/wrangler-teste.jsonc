@@ -1,0 +1,11 @@
+// Configuração SÓ para testes locais (wrangler dev): sem IA remota, nome diferente, armazenamento local separado.
+// Nunca use para deploy. Uso: npx wrangler@4 dev -c tests/wrangler-teste.jsonc --persist-to /var/tmp/arq-wstate
+{
+  "name": "solara-despertar-2126-teste-local",
+  "main": "../src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "../public", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "none" },
+  "durable_objects": { "bindings": [{ "name": "ARQUIVO", "class_name": "ArquivoAnimais" }] },
+  "migrations": [{ "tag": "v1-arquivo-animais", "new_sqlite_classes": ["ArquivoAnimais"] }],
+  "vars": { "ARQ_LIMITE_IP": "100000", "ARQ_ADMIN": "teste-local" }
+}

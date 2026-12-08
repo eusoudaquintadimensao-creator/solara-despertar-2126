@@ -6,6 +6,7 @@ import { prep, search } from './kb-core.js';
 import { JOGOS } from './games.js';
 import * as Vida from './vida.js';
 import * as Verdade from './verdade.js';
+import * as Arq from './arquetipos.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -21,7 +22,7 @@ holo.levelFn = () => voz.level();
 rain($('#rain'));
 voz.onCaption = (txt) => { if (document.body.classList.contains('home')) $('#legenda').textContent = txt; };
 
-const VIEWS = ['inicio', 'verdade', 'ritual', 'diario', 'capsula', 'biblioteca', 'dados', 'jornada', 'oraculo', 'frases', 'livro', 'jogos', 'sobre'];
+const VIEWS = ['inicio', 'animais', 'arquetipo', 'verdade', 'ritual', 'diario', 'capsula', 'biblioteca', 'dados', 'jornada', 'oraculo', 'frases', 'livro', 'jogos', 'sobre'];
 let LEVELS = [], JOG = null, KB = {}, IDX = {}, view = 'inicio', IA = null;
 const t = () => T[S.lang];
 const fetchJSON = (u) => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
@@ -57,7 +58,7 @@ function aplicaLang() {
   $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === S.lang));
   $('#sobre').innerHTML = t().sobreHTML;
   voz.lang = S.lang; hud(); verdade(); trilha(); sugs(); listaJogos(); iaStatus();
-  Vida.aplicaLang(); Verdade.aplicaLang(); renderVida(view);
+  Vida.aplicaLang(); Verdade.aplicaLang(); Arq.aplicaLang(); renderVida(view);
   if (view === 'nivel' && nivelAtual) abrirNivel(nivelAtual);
   if (view === 'frases') renderFrases();
   if (view === 'livro') renderLivro();
@@ -69,13 +70,14 @@ $$('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.datas
 function go(v, push = true) {
   if (v !== 'jogos') fecharJogo();
   if (v !== 'livro') { const au = $('#leitor audio'); if (au) au.pause(); }
-  if (v !== view && ['ritual', 'capsula', 'verdade'].includes(view)) voz.stop();
-  Vida.sair(v); Verdade.sair(v);
+  if (v !== view && ['ritual', 'capsula', 'verdade', 'animais', 'arquetipo'].includes(view)) voz.stop();
+  Vida.sair(v); Verdade.sair(v); Arq.sair(v);
   view = v;
   $$('.view').forEach(s => s.hidden = s.id !== 'v-' + v);
   document.body.classList.toggle('home', v === 'inicio');
   document.body.classList.toggle('oraculo', v === 'oraculo');
   document.body.classList.toggle('in-verdade', v === 'verdade');
+  document.body.classList.toggle('in-arq', v === 'animais' || v === 'arquetipo');
   $$('.tabbar [data-go]').forEach(b => { if (b.dataset.go === (v === 'nivel' ? 'jornada' : v)) { b.setAttribute('aria-current', 'page'); b.scrollIntoView({ block: 'nearest', inline: 'center' }); } else b.removeAttribute('aria-current'); });
   if (push && location.hash !== '#' + v) history.pushState(null, '', '#' + v);
   scrollTo({ top: 0, behavior: 'instant' in document.documentElement.style ? 'instant' : 'auto' });
@@ -86,7 +88,7 @@ function go(v, push = true) {
   if (v !== 'inicio') $('#legenda').textContent = '';
 }
 function renderVida(v) {
-  const f = { inicio: Vida.home, ritual: () => Vida.renderRitual(), diario: Vida.renderDiario, capsula: Vida.renderCapsula, biblioteca: () => Vida.renderBiblioteca(), dados: Vida.renderDados, verdade: Verdade.render }[v];
+  const f = { inicio: Vida.home, ritual: () => Vida.renderRitual(), diario: Vida.renderDiario, capsula: Vida.renderCapsula, biblioteca: () => Vida.renderBiblioteca(), dados: Vida.renderDados, verdade: Verdade.render, animais: Arq.renderAnimais, arquetipo: Arq.renderGuia }[v];
   if (f) Promise.resolve(f()).catch(e => console.warn(e));
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { e.preventDefault(); go(b.dataset.go); } });
@@ -353,6 +355,7 @@ addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e;
   aplicaSom();
   try { [LEVELS, JOG] = await Promise.all([fetchJSON('/data/levels.json'), fetchJSON('/data/jogos.json'), carregaFalas()]); } catch (e) { console.warn(e); }
   Verdade.initVerdade({ S, save, ganharXP, toast, voz, go, rankOf, fetchJSON, ranks: () => t().ranks, view: () => view, salvarDiario: Vida.salvarNoDiario });
+  Arq.initArq({ S, save, ganharXP, toast, voz, go, fetchJSON, view: () => view, salvarDiario: Vida.salvarNoDiario, home: () => Vida.home() });
   Vida.initVida({ S, save, ganharXP, toast, voz, go, rankOf, hud, fetchJSON, ranks: () => t().ranks, view: () => view, refresh: () => { hud(); trilha(); listaJogos(); } });
   aplicaLang();
   kb().catch(() => {});

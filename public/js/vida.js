@@ -4,6 +4,7 @@ import { TV } from './vida-i18n.js';
 import { EMO, detecta, EXTRA_STOP } from './vida-lex.js';
 import { norm, toks } from './kb-core.js';
 import { tileHome as verdadeTile } from './verdade.js';
+import { tileHome as arqTile, tileGuia as arqGuiaTile } from './arquetipos.js';
 
 let C = null;            // contexto vindo do app.js
 let RIT = null, BIB = null, MIDIA = null;
@@ -86,7 +87,9 @@ export async function home() {
     ['biblioteca', '❖', tr('hBiblio'), `${lidas}/${total} · ${tr('hBiblioN')}`],
     ['dados', '⛁', tr('hDados'), off ? tr('offOk') : tr('offNao')],
 
-    ['verdade', '✶', ...verdadeTile(C.S), 'vh-wide vh-cosmos'],
+    ['animais', '🜂', ...arqTile(C.S), 'vh-wide vh-arq'],
+    ['arquetipo', '☉', ...arqGuiaTile(C.S), 'vh-arq2'],
+    ['verdade', '✶', ...verdadeTile(C.S), 'vh-cosmos'],
   ];
   box.innerHTML = `<p class="kicker">${esc(tr('santuarioK'))}</p><h3 class="sec-t sm">${esc(tr('santuarioT'))}</h3><p class="sec-s">${esc(tr('santuarioS'))}</p>
   <div class="vh-grid">${tiles.map(([v, g, t, s2, cls]) => `<button type="button" class="vh ${cls || ''}" data-go="${v}"><span class="vh-g">${g}</span><b>${esc(t)}</b><small>${esc(s2)}</small></button>`).join('')}</div>`;
@@ -549,7 +552,9 @@ const mb = (b) => b >= 1073741824 ? (b / 1073741824).toLocaleString(LOC(), { max
 export async function exportarTudo() {
   const [diario, caps] = await Promise.all([todos('diario'), todos('capsulas')]);
   const progresso = JSON.parse(JSON.stringify(C.S));
-  return { formato: 'solara-despertar-2126', versao: 1, exportadoEm: new Date().toISOString(), app: APP, progresso, diario, capsulas: await Promise.all(caps.map(capParaJSON)) };
+  const ae = C.S.arq && C.S.arq.escolha;
+  const animalDePoder = ae ? { animal: ae.animal, numero: ae.numero, ordemAnimal: ae.ordemAnimal, data: ae.data, escolhidoEm: ae.escolhidoEm, pendente: !!ae.pendente, arquivo: APP.url + '/api/arquetipos/export' } : null;
+  return { formato: 'solara-despertar-2126', versao: 1, exportadoEm: new Date().toISOString(), app: APP, progresso, animalDePoder, diario, capsulas: await Promise.all(caps.map(capParaJSON)) };
 }
 async function importarTudo(j) {
   if (!j || j.formato !== 'solara-despertar-2126' || typeof j.versao !== 'number') throw new Error('formato');
@@ -557,6 +562,9 @@ async function importarTudo(j) {
   S.xp = Math.max(S.xp || 0, +p.xp || 0); S.jogos = Math.max(S.jogos || 0, +p.jogos || 0);
   S.niveis = [...new Set([...(S.niveis || []), ...(p.niveis || [])])].filter(n => Number.isInteger(n));
   S.rec = Object.assign({}, p.rec || {}, S.rec || {}); for (const k in p.rec || {}) S.rec[k] = Math.max(S.rec[k] || 0, p.rec[k]);
+  // Animal de Poder: escolha permanente; só é importada se este aparelho ainda não tiver uma
+  if (p.arq && p.arq.escolha && !(C.S.arq && C.S.arq.escolha)) { C.S.arq = Object.assign({}, C.S.arq || {}, { token: p.arq.token || (C.S.arq || {}).token, escolha: p.arq.escolha }); }
+  if (p.arq && p.arq.guiaLido) { C.S.arq = Object.assign({}, C.S.arq || {}, { guiaLido: true }); }
   if (p.rit) { S.rit.dias = Object.assign({}, p.rit.dias || {}, S.rit.dias); S.rit.melhor = Math.max(S.rit.melhor || 0, p.rit.melhor || 0); }
   if (p.lib) S.lib.lidas = [...new Set([...S.lib.lidas, ...(p.lib.lidas || [])])];
   if (p.diar) S.diar.xpDias = [...new Set([...S.diar.xpDias, ...(p.diar.xpDias || [])])];

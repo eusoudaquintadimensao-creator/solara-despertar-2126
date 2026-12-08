@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Solara Despertar 2126 · O Despertar da Matrix</title>
-<meta name="description" content="Solara Despertar 2126: a guia holográfica Solara conduz o despertar da Matrix da vida real. Rituais diários, Diário do Observador, Cápsula do Tempo, biblioteca por nível, oráculo com IA e jogos; funciona offline, em português, inglês e espanhol.">
+<meta name="description" content="Solara Despertar 2126: a guia holográfica Solara conduz o despertar da Matrix da vida real. Animais de Poder, rituais diários, Diário do Observador, Cápsula do Tempo, biblioteca por nível, oráculo com IA e jogos; funciona offline, em português, inglês e espanhol.">
 <meta name="theme-color" content="#01080a">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/img/favicon.png" type="image/png">
@@ -19,8 +19,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/img/solara-face.webp" as="image">
-<link rel="stylesheet" href="/css/app.css?v=763aa2b4cb">
-<script type="module" src="/js/app.js?v=763aa2b4cb"></script>
+<link rel="stylesheet" href="/css/app.css?v=cb7b4e8c52">
+<script type="module" src="/js/app.js?v=cb7b4e8c52"></script>
 </head>
 <body class="home">
 <canvas id="rain" aria-hidden="true"></canvas>
@@ -30,7 +30,7 @@
 
 <div id="boot" role="dialog" aria-modal="true" aria-labelledby="boot-t">
   <div class="boot-in">
-    <p class="boot-code" id="boot-code">SYS://2126 · SOLARA.HOLO · v763aa2b4cb</p>
+    <p class="boot-code" id="boot-code">SYS://2126 · SOLARA.HOLO · vcb7b4e8c52</p>
     <h1 id="boot-t" class="boot-title"><span>SOLARA</span><span>DESPERTAR</span><em>2126</em></h1>
     <p class="boot-sub" data-i="bootSub">O Despertar da Matrix</p>
     <div class="boot-langs" role="group" aria-label="Idioma / Language">
@@ -89,8 +89,10 @@
         <button type="button" class="btn gold" data-go="livro" data-i="ctaLivro">Ler o livro</button>
         <button type="button" class="btn ghost" data-go="frases" data-i="ctaFrases">Frases da Matrix</button>
         <button type="button" class="btn cosmos" data-go="verdade" data-vd="home">Verdade Universal</button>
+        <button type="button" class="btn arq" data-go="animais" data-aq="titulo">Animais de Poder</button>
       </div>
       <button type="button" class="link" id="b-intro" data-i="ouvirIntro">▶ Ouvir a Solara</button>
+      <div class="eras" role="note"><span class="eras-b" data-aq="erasBadge">TECNOLOGIA DAS ERAS · 2026 → ∞</span><p class="eras-t" data-aq="eras">Criado para atravessar as eras.</p></div>
     </div>
     <div class="hud-grid">
       <div class="hud"><b id="st-niveis">0/8</b><span data-i="stNiveis">níveis</span></div>
@@ -187,7 +189,16 @@
   <section id="v-dados" class="view" hidden aria-labelledby="h-dados">
     <h2 id="h-dados" class="sec-t" data-v="dadosT">Offline e seus para sempre</h2>
     <p class="sec-s" data-v="dadosS"></p>
+    <div class="eras eras-m" role="note"><span class="eras-b" data-aq="erasBadge">TECNOLOGIA DAS ERAS · 2026 → ∞</span><p class="eras-t" data-aq="eras">Criado para atravessar as eras.</p></div>
     <div id="dados"></div>
+  </section>
+
+  <section id="v-animais" class="view" hidden aria-labelledby="h-animais">
+    <div id="aq-root"></div>
+  </section>
+
+  <section id="v-arquetipo" class="view" hidden aria-labelledby="h-arquetipo">
+    <div id="aq-guia"></div>
   </section>
 
   <section id="v-verdade" class="view" hidden aria-labelledby="h-verdade">
@@ -198,12 +209,15 @@
     <h2 id="h-sobre" class="sec-t" data-i="sobreT">Sobre</h2>
     <div class="card" id="sobre"></div>
     <div class="row"><button type="button" class="btn ghost" data-go="dados" data-v="hDados">Offline e dados</button></div>
+    <footer class="eras eras-m eras-f" role="note"><span class="eras-b" data-aq="erasBadge">TECNOLOGIA DAS ERAS · 2026 → ∞</span><p class="eras-t" data-aq="eras">Criado para atravessar as eras.</p></footer>
   </section>
 </main>
 
 <nav class="tabbar" aria-label="Seções">
   <button type="button" data-go="inicio"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/></svg><span data-i="tInicio">Solara</span></button>
+  <button type="button" data-go="animais"><svg viewBox="0 0 24 24"><path d="M12 3c2 3 5 4 8 4-1 6-4 11-8 14-4-3-7-8-8-14 3 0 6-1 8-4z"/><circle cx="9.5" cy="11" r=".9"/><circle cx="14.5" cy="11" r=".9"/><path d="M10 15c1.2.8 2.8.8 4 0"/></svg><span data-aq="tab">Animais</span></button>
   <button type="button" data-go="verdade"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-25 12 12)"/><path d="M5 4.5l.01 0M19 19l.01 0M19.5 5.5l.01 0"/></svg><span data-vd="tab">Verdade</span></button>
+  <button type="button" data-go="arquetipo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg><span data-aq="tabGuia">Arquétipo</span></button>
   <button type="button" data-go="ritual"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><span data-v="tRitual">Ritual</span></button>
   <button type="button" data-go="diario"><svg viewBox="0 0 24 24"><path d="M6 3h11a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2V4a1 1 0 0 1 1-1z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span data-v="tDiario">Diário</span></button>
   <button type="button" data-go="jornada"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span data-i="tJornada">Jornada</span></button>

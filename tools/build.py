@@ -48,6 +48,20 @@ for f in sorted((R / 'content' / 'biblioteca').glob('*.json'), key=lambda x: int
         assert all(k in l[lg] for lg in ('pt', 'en', 'es') for k in ('t', 's', 'b', 'p', 'q')), l['id']
         l['ordem'] = i; l['seq'] = SEQ[l['nivel'] - 1]; bib.append(l)
 (P / 'data' / 'biblioteca.json').write_text(json.dumps(bib, ensure_ascii=False, separators=(',', ':')))
+# ---- Animais de Poder (30 arquétipos) e guia "O que é um Arquétipo" ----
+import glob as _g
+ARQ = sum([json.loads(Path(f).read_text()) for f in sorted(_g.glob(str(R / 'content' / 'arquetipos' / '*.json')))], [])
+assert len(ARQ) == 30 and len({a['id'] for a in ARQ}) == 30
+assert sum(1 for a in ARQ if a.get('mitico')) <= 2
+for a in ARQ:
+    assert (P / 'arquetipos' / 'img' / f"{a['id']}.webp").exists() and (P / 'arquetipos' / 'img' / f"{a['id']}-p.webp").exists(), a['id']
+    for lg in ('pt', 'en', 'es'):
+        d = a[lg]; assert all(k in d for k in ('n', 'a', 'e', 'es', 'q', 's', 'g', 'p', 'r')) and len(d['q']) >= 5 and len(d['s']) >= 5, (a['id'], lg)
+(P / 'data' / 'arquetipos.json').write_text(json.dumps({'falas': json.loads((R / 'content' / 'arquetipos-falas.json').read_text()), 'animais': ARQ}, ensure_ascii=False, separators=(',', ':')))
+for lg in ('pt', 'en', 'es'):
+    (P / 'data' / f'arquetipos-guia-{lg}.json').write_text(json.dumps(json.loads((R / 'content' / f'arquetipos-guia-{lg}.json').read_text()), ensure_ascii=False, separators=(',', ':')))
+(R / 'src' / 'arquetipos-ids.js').write_text('// gerado por tools/build.py: ids válidos do Arquivo dos Animais de Poder (a ordem nunca muda; novos animais só no fim)\nexport const ANIMAIS = ' + json.dumps([a['id'] for a in ARQ]) + ';\n')
+
 midia = {'voz': {}, 'livro': {}}
 for lg in ('pt', 'en', 'es'):
     fs = sorted((P / 'voz' / lg).glob('*.mp3')); midia['voz'][lg] = {'f': [x.name for x in fs], 'b': sum(x.stat().st_size for x in fs)}
@@ -56,7 +70,7 @@ for lg in ('pt', 'en', 'es'):
 
 h = hashlib.sha1()
 for f in sorted(P.rglob('*')):
-    if f.is_file() and '/voz/' not in str(f) and '/livro/audio/' not in str(f) and '/livro/pdf/' not in str(f) and '/livro/epub/' not in str(f) and f.name not in ('sw.js', 'index.html'):
+    if f.is_file() and '/voz/' not in str(f) and '/livro/audio/' not in str(f) and '/livro/pdf/' not in str(f) and '/livro/epub/' not in str(f) and '/arquetipos/pdf/' not in str(f) and f.name not in ('sw.js', 'index.html'):
         h.update(f.read_bytes())
 V = h.hexdigest()[:10]
 (P / 'index.html').write_text((R / 'src' / 'index.template.html').read_text().replace('__V__', V))
@@ -64,10 +78,12 @@ V = h.hexdigest()[:10]
 shell = ['/', '/index.html', f'/css/app.css?v={V}', f'/js/app.js?v={V}', '/js/i18n.js', '/js/rain.js', '/js/holo.js', '/js/voice.js', '/js/kb-core.js', '/js/games.js',
          '/js/vida.js', '/js/vida-i18n.js', '/js/vida-lex.js', '/js/verdade.js', '/js/verdade-i18n.js',
          '/data/verdade/pt.json', '/data/verdade/en.json', '/data/verdade/es.json',
+         '/js/arquetipos.js', '/js/arquetipos-i18n.js', '/js/arquetipos-arte.js', '/data/arquetipos.json', '/data/arquetipos-guia-pt.json', '/data/arquetipos-guia-en.json', '/data/arquetipos-guia-es.json', '/dados/arquetipos-registro.md',
          '/fonts/orbitron.woff2', '/fonts/exo2.woff2', '/img/solara-face.webp', '/img/solara-retrato.webp', '/img/icon-192.png', '/img/favicon.png', '/manifest.webmanifest',
          '/data/kb-pt.json', '/data/kb-en.json', '/data/kb-es.json', '/data/levels.json', '/data/falas.json', '/data/jogos.json', '/data/frases.json',
          '/data/rituais.json', '/data/biblioteca.json', '/data/midia.json', '/dados/formato.md',
-         '/livro/pt.json', '/livro/en.json', '/livro/es.json', '/livro/capa-pt.webp', '/livro/capa-en.webp', '/livro/capa-es.webp']
+         '/livro/pt.json', '/livro/en.json', '/livro/es.json', '/livro/capa-pt.webp', '/livro/capa-en.webp', '/livro/capa-es.webp',
+         ] + [f"/arquetipos/img/{a['id']}-p.webp" for a in ARQ]
 (P / 'sw.js').write_text(f"""// Solara Despertar 2126 · service worker (offline-first, feito para durar)
 const V = 'sd2126-{V}';
 const KEEP = [V, 'sd2126-voz', 'sd2126-audio', 'sd2126-livro'];
@@ -85,7 +101,7 @@ self.addEventListener('fetch', e => {{
     return;
   }}
   // PDF e EPUB: rede primeiro, cópia guardada para ler offline depois
-  if (/^\\/livro\\/(pdf|epub)\\//.test(u.pathname)) {{
+  if (/^\\/(livro\\/(pdf|epub)|arquetipos\\/pdf)\\//.test(u.pathname)) {{
     e.respondWith(fetch(e.request).then(n => guarda('sd2126-livro', u.pathname, n)).catch(() => caches.match(u.pathname)));
     return;
   }}
@@ -128,7 +144,11 @@ csp = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; 
   Cache-Control: public, max-age=86400
 /livro/epub/*
   Cache-Control: public, max-age=86400
+/arquetipos/img/*
+  Cache-Control: public, max-age=604800
+/arquetipos/pdf/*
+  Cache-Control: public, max-age=86400
 /sw.js
   Cache-Control: no-cache
 """)
-print('build', V, {l: len(a) for l, a in kb.items()}, 'frases', len(fr), 'rituais', len(DIAS), 'licoes', len(bib))
+print('build', V, {l: len(a) for l, a in kb.items()}, 'frases', len(fr), 'rituais', len(DIAS), 'licoes', len(bib), 'animais', len(ARQ))

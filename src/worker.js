@@ -1,5 +1,7 @@
 // Solara Despertar 2126 · Worker: estáticos + /api/chat (Workers AI, ancorado no banco de conhecimento)
 import { prep, search } from '../public/js/kb-core.js';
+import { ArquivoAnimais } from './arquivo.js';
+export { ArquivoAnimais };
 
 const MODELS = ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/meta/llama-3.1-8b-instruct-fast'];
 const LANGS = { pt: 'português do Brasil', en: 'English', es: 'español' };
@@ -70,9 +72,46 @@ async function chat(req, env) {
   return json({ erro: 'ia-indisponivel', fallback: true, refs: top.map(r => r.e.id) });
 }
 
+// ---------- Arquivo dos Animais de Poder ----------
+const novos = new Map();   // IP → horários de registros novos (só em memória, nunca gravado)
+function excedeu(ip, env) {
+  const now = Date.now(), max = Number(env.ARQ_LIMITE_IP || 12);
+  const a = (novos.get(ip) || []).filter(t => now - t < 60000); novos.set(ip, a);
+  if (novos.size > 5000) novos.clear();
+  return a.length >= max;
+}
+function marca(ip) { const a = novos.get(ip) || []; a.push(Date.now()); novos.set(ip, a); }
+const arquivo = (env) => env.ARQUIVO.get(env.ARQUIVO.idFromName('arquivo-animais-v1'));
+async function sha256(s) { const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)); return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, '0')).join(''); }
+async function arquetipos(req, env, u) {
+  if (!env.ARQUIVO) return json({ erro: 'sem-arquivo' }, 503);
+  const r = u.pathname.replace('/api/arquetipos', '');
+  if (r === '/stats' && req.method === 'GET') return arquivo(env).fetch('https://arquivo/stats');
+  if (r === '/export' && req.method === 'GET') return arquivo(env).fetch('https://arquivo/export' + u.search);
+  if (r === '/escolher') {
+    if (req.method !== 'POST') return json({ erro: 'metodo' }, 405);
+    let b; try { b = await req.json(); } catch { return json({ erro: 'json' }, 400); }
+    const token = String(b.deviceToken || '');
+    if (!/^[A-Za-z0-9-]{16,80}$/.test(token)) return json({ erro: 'token-invalido' }, 400);
+    const hash = await sha256('solara-arquivo-v1:' + token);
+    const ip = req.headers.get('cf-connecting-ip') || 'x';
+    // o limite só se aplica a registros novos; repetir o mesmo token sempre devolve o mesmo número
+    const res = await arquivo(env).fetch('https://arquivo/escolher', { method: 'POST', body: JSON.stringify({ animal: String(b.animal || ''), hash, bloqueado: excedeu(ip, env) }) });
+    const out = await res.json();
+    if (out.novo) marca(ip);
+    return json(out, res.status);
+  }
+  if (r === '/admin/zerar' && req.method === 'POST') {
+    if (!env.ARQ_ADMIN || req.headers.get('x-admin') !== env.ARQ_ADMIN) return json({ erro: 'proibido' }, 403);
+    return arquivo(env).fetch('https://arquivo/zerar', { method: 'POST' });
+  }
+  return json({ erro: 'nao-encontrado' }, 404);
+}
+
 export default {
   async fetch(req, env) {
     const u = new URL(req.url);
+    if (u.pathname.startsWith('/api/arquetipos/')) { try { return await arquetipos(req, env, u); } catch (e) { console.log('arq-err', String(e)); return json({ erro: 'interno' }, 500); } }
     if (u.pathname === '/api/health') return json({ ok: true, ia: !!env.AI, app: 'solara-despertar-2126' });
     if (u.pathname === '/api/chat') {
       if (req.method === 'OPTIONS') return new Response(null, { status: 204 });

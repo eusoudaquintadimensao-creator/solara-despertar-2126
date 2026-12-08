@@ -39,6 +39,15 @@
     - vozes e audiolivro podem ser baixados para uso offline, com indicador de armazenamento e pedido de armazenamento persistente;
     - exportação e importação completas em JSON aberto, versão 1, documentado em [`public/dados/formato.md`](public/dados/formato.md);
     - o diário também pode ser exportado em HTML legível e em Markdown.
+- 🜂 **Animais de Poder · O Arquivo Primordial** (aba própria e destaque no Santuário):
+  - 30 arquétipos (28 animais reais + Fênix e Dragão, os 2 míticos), com imagens celestiais em WebP (`public/arquetipos/img`) e, em pt/en/es, nome, epíteto, essência, 6 qualidades, 6 sombras, como protege e guia, prática e pergunta de reflexão (`content/arquetipos/*.json`);
+  - os 30 aparecem juntos numa grade, só com imagem e nome. Ao tocar, abre a contemplação e depois a confirmação "Esta escolha é única e permanente";
+  - cerimônia de revelação com a voz da Solara (Kokoro, 96 clipes), certificado "Escolhedor(a) nº N" e "o Nº a escolher o Lobo". As qualidades e sombras só aparecem depois da escolha;
+  - **salvar para sempre**: certificado PNG 1080×1350, papel de parede 1080×1920, PDF pessoal "Meu Animal de Poder" e Compartilhar (Web Share). Tudo é gerado no aparelho e funciona offline;
+  - **registro eterno e anônimo**: numeração atômica num Durable Object com SQLite (`src/arquivo.js`). Ele guarda só o número, o animal, a ordem por animal, a data e o hash SHA-256 do token do aparelho. A escolha sem internet fica na fila e é registrada ao voltar. Arquivo público com o total, a contagem por animal e as últimas escolhas. Veja [`public/dados/arquetipos-registro.md`](public/dados/arquetipos-registro.md).
+  - API: `GET /api/arquetipos/stats`, `POST /api/arquetipos/escolher {animal, deviceToken}`, `GET /api/arquetipos/export?desde=0&limite=10000`.
+- ☉ **O Livro dos Arquétipos** (guia): 9 seções sobre Jung, o inconsciente coletivo, Platão, mitos, animais de poder xamânicos, totens, luz e sombra, a jornada do herói, como trabalhar com o seu animal e o respeito às tradições indígenas. Tem introdução narrada nos 3 idiomas e um PDF A5 de 48 páginas (guia + 30 animais) em `public/arquetipos/pdf/`.
+- **Tecnologia das Eras · 2026 → ∞**: a frase de longevidade aparece no início, em "Offline e dados" e no "Sobre".
 - **pt-BR / English / Español**, e a voz acompanha o idioma.
 - **PWA**: instalável, com service worker, funciona offline, mobile-first, sem frameworks e sem bundler.
 
@@ -65,7 +74,25 @@ tests/vida.mjs       teste ponta a ponta dos módulos Vida (inclui offline e exp
 tools/livro/       holo_retrato.py (retrato holográfico), capa.mjs (capas), pdf.mjs (PDFs), epub.py (EPUBs)
 tests/smoke.mjs    teste de ponta a ponta com Playwright
 tests/livro.mjs    teste de frases, banco, leitor, PDFs, EPUB e audiolivro
+src/arquivo.js     Durable Object ArquivoAnimais (SQLite): numeração, contagem, exportação
+public/js/arquetipos*.js  aba Animais de Poder, guia, certificado/PDF no canvas, textos pt/en/es
+content/arquetipos/, arquetipos-guia-*.json, arquetipos-falas.json
+tools/arquetipos_voz.py   vozes da cerimônia e do guia → public/voz/<lang>/arq-*
+tools/arquetipos_pdf.mjs  "O Livro dos Arquétipos" em PDF (pt/en/es)
+tests/wrangler-teste.jsonc  configuração SÓ LOCAL para testes (outro nome, sem IA, limite alto)
+tests/arquivo.mjs  200 POSTs paralelos: números únicos e consecutivos, idempotência, validação
+tests/arquetipos.mjs  ponta a ponta mobile pt-BR: grade, escolha, certificado, downloads, offline, guia
 ```
+
+### Testes do Arquivo (nunca contra produção)
+
+```bash
+npx wrangler@4 dev -c tests/wrangler-teste.jsonc --port 8830 --persist-to /var/tmp/arq-wstate
+node tests/arquivo.mjs http://127.0.0.1:8830 200
+PWCORE=<playwright-core> node tests/arquetipos.mjs http://127.0.0.1:8830 /var/tmp/arq-shots
+```
+
+Os dois testes se recusam a rodar contra `workers.dev`. Eles zeram o armazenamento local antes e depois. Em produção não existe segredo `ARQ_ADMIN`, então a rota de zerar fica desativada.
 
 ## Rodar e publicar
 

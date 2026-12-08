@@ -14,7 +14,8 @@ O app guarda tudo no seu aparelho e permite exportar um único arquivo **JSON** 
   "app": { "nome": "Solara Despertar 2126", "url": "https://solara-despertar-2126.mestresolar.workers.dev", "formatoDoc": "/dados/formato.md" },
   "progresso": { ... },
   "diario": [ ... ],
-  "capsulas": [ ... ]
+  "capsulas": [ ... ],
+  "animalDePoder": { "animal": "lobo", "numero": 1, "ordemAnimal": 1, "data": "2026-12-08T23:00:00Z", "escolhidoEm": "2026-12-08T23:00:00.000Z", "pendente": false, "arquivo": "https://solara-despertar-2126.mestresolar.workers.dev/api/arquetipos/export" }
 }
 ```
 
@@ -37,6 +38,12 @@ O app guarda tudo no seu aparelho e permite exportar um único arquivo **JSON** 
 | `lib.lidas` | IDs das lições estudadas na Biblioteca (`b1-1` … `b8-3`). |
 | `diar.xpDias` | Dias em que o diário já rendeu XP. |
 | `som` | Som ligado ou desligado. |
+| `arq.token` | Token aleatório do aparelho (só fica aqui e no seu backup). O servidor guarda apenas o hash SHA-256 dele, para que a escolha não se repita. |
+| `arq.escolha` | `{animal, numero, ordemAnimal, data, escolhidoEm, pendente}`. `pendente: true` quer dizer escolhida offline e ainda na fila de registro. |
+| `arq.guiaLido` | Se o Livro dos Arquétipos já foi concluído. |
+
+### `animalDePoder`
+Resumo legível da escolha permanente: o id do animal (um dos 30 de `/data/arquetipos.json`), o número no Arquivo Primordial (`numero`), a ordem entre quem escolheu o mesmo animal (`ordemAnimal`) a data do registro (UTC), o momento da escolha no aparelho (`escolhidoEm`) e o endereço do registro público (`arquivo`). Fica `null` se ainda não houver escolha. Ao importar, a escolha só é aplicada se o aparelho ainda não tiver uma. O registro público está descrito em [`arquetipos-registro.md`](arquetipos-registro.md).
 
 ### `diario[]`: Diário do Observador
 | Campo | Significado |

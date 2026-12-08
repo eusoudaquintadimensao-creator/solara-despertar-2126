@@ -1,0 +1,2 @@
+// gerado por tools/build.py: ids válidos do Arquivo dos Animais de Poder (a ordem nunca muda; novos animais só no fim)
+export const ANIMAIS = ["aguia", "leao", "lobo", "coruja", "serpente", "urso", "cervo", "golfinho", "baleia", "cavalo", "elefante", "tigre", "onca", "falcao", "corvo", "borboleta", "beija-flor", "tartaruga", "cisne", "raposa", "bisao", "condor", "leopardo-neves", "polvo", "garca", "abelha", "pavao", "gorila", "fenix", "dragao"];
