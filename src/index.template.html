@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Solara Despertar 2126 · O Despertar da Matrix</title>
-<meta name="description" content="Solara Despertar 2126: a guia holográfica Solara conduz o despertar da Matrix da vida real. Jornada de 8 níveis, oráculo com IA, jogos de consciência, em português, inglês e espanhol.">
+<meta name="description" content="Solara Despertar 2126: a guia holográfica Solara conduz o despertar da Matrix da vida real. Rituais diários, Diário do Observador, Cápsula do Tempo, biblioteca por nível, oráculo com IA e jogos; funciona offline, em português, inglês e espanhol.">
 <meta name="theme-color" content="#01080a">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/img/favicon.png" type="image/png">
@@ -81,6 +81,7 @@
       <h2 id="h-inicio" class="hero-t" data-i="heroT">O Despertar da Matrix</h2>
       <p class="hero-s" data-i="heroS">Projeto Maestria Adelino, evoluído. Solara guia você do véu à maestria.</p>
       <div class="hero-cta">
+        <button type="button" class="btn gold" data-go="ritual" data-v="hRitual">Ritual de hoje</button>
         <button type="button" class="btn" data-go="jornada" data-i="ctaJornada">Iniciar jornada</button>
         <button type="button" class="btn ghost" data-go="oraculo" data-i="ctaOraculo">Perguntar à Solara</button>
         <button type="button" class="btn ghost" data-go="jogos" data-i="ctaJogos">Jogos</button>
@@ -94,6 +95,7 @@
       <div class="hud"><b id="st-xp">0</b><span>XP</span></div>
       <div class="hud"><b id="st-jogos">0</b><span data-i="stJogos">treinos</span></div>
     </div>
+    <section id="vida-home" class="vida-home card" aria-live="polite"></section>
     <article class="card verdade">
       <p class="kicker" data-i="verdadeDia">VERDADE DO DIA</p>
       <p id="verdade" class="verdade-t"></p>
@@ -156,19 +158,55 @@
     <article class="leitor card" id="leitor" hidden></article>
   </section>
 
+  <section id="v-ritual" class="view" hidden aria-labelledby="h-ritual">
+    <h2 id="h-ritual" class="sec-t" data-v="ritualT">Rituais de 3 minutos</h2>
+    <p class="sec-s" data-v="ritualS"></p>
+    <div id="ritual"></div>
+  </section>
+
+  <section id="v-diario" class="view" hidden aria-labelledby="h-diario">
+    <h2 id="h-diario" class="sec-t" data-v="diarioT">Diário do Observador</h2>
+    <p class="sec-s" data-v="diarioS"></p>
+    <div id="diario"></div>
+  </section>
+
+  <section id="v-capsula" class="view" hidden aria-labelledby="h-capsula">
+    <h2 id="h-capsula" class="sec-t" data-v="capsulaT">Cápsula do Tempo</h2>
+    <p class="sec-s" data-v="capsulaS"></p>
+    <div id="capsula"></div>
+  </section>
+
+  <section id="v-biblioteca" class="view" hidden aria-labelledby="h-biblioteca">
+    <h2 id="h-biblioteca" class="sec-t" data-v="biblioT">Biblioteca</h2>
+    <p class="sec-s" data-v="biblioS"></p>
+    <div id="biblioteca"></div>
+  </section>
+
+  <section id="v-dados" class="view" hidden aria-labelledby="h-dados">
+    <h2 id="h-dados" class="sec-t" data-v="dadosT">Offline e seus para sempre</h2>
+    <p class="sec-s" data-v="dadosS"></p>
+    <div id="dados"></div>
+  </section>
+
   <section id="v-sobre" class="view" hidden aria-labelledby="h-sobre">
     <h2 id="h-sobre" class="sec-t" data-i="sobreT">Sobre</h2>
     <div class="card" id="sobre"></div>
+    <div class="row"><button type="button" class="btn ghost" data-go="dados" data-v="hDados">Offline e dados</button></div>
   </section>
 </main>
 
 <nav class="tabbar" aria-label="Seções">
   <button type="button" data-go="inicio"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/></svg><span data-i="tInicio">Solara</span></button>
+  <button type="button" data-go="ritual"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><span data-v="tRitual">Ritual</span></button>
+  <button type="button" data-go="diario"><svg viewBox="0 0 24 24"><path d="M6 3h11a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2V4a1 1 0 0 1 1-1z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span data-v="tDiario">Diário</span></button>
   <button type="button" data-go="jornada"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span data-i="tJornada">Jornada</span></button>
+  <button type="button" data-go="biblioteca"><svg viewBox="0 0 24 24"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16 5l3.5-1 2.5 15-3.5 1z"/></svg><span data-v="tBiblio">Biblioteca</span></button>
   <button type="button" data-go="oraculo"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span data-i="tOraculo">Oráculo</span></button>
-  <button type="button" data-go="frases"><svg viewBox="0 0 24 24"><path d="M5 7h5v5H7c0 2 1 3 3 4M14 7h5v5h-3c0 2 1 3 3 4"/></svg><span data-i="tFrases">Frases</span></button>
   <button type="button" data-go="livro"><svg viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1v14c-2-2-5-2-8-1zM20 5c-3-1-6-1-8 1v14c2-2 5-2 8-1z"/></svg><span data-i="tLivro">Livro</span></button>
+  <button type="button" data-go="capsula"><svg viewBox="0 0 24 24"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/></svg><span data-v="tCapsula">Cápsula</span></button>
+  <button type="button" data-go="frases"><svg viewBox="0 0 24 24"><path d="M5 7h5v5H7c0 2 1 3 3 4M14 7h5v5h-3c0 2 1 3 3 4"/></svg><span data-i="tFrases">Frases</span></button>
   <button type="button" data-go="jogos"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/></svg><span data-i="tJogos">Jogos</span></button>
+  <button type="button" data-go="dados"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg><span data-v="tDados">Dados</span></button>
 </nav>
 <noscript><p class="nojs">Ative o JavaScript para entrar no Despertar.</p></noscript>
 </body>

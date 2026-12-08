@@ -24,6 +24,21 @@
   - 👁️ Observador (toque nos pensamentos automáticos, deixe os lúcidos subirem);
   - 🧠 Neuroplástico (sequência de memória 3×3 com sons);
   - ⚛️ Dupla Fenda (simulador de interferência com detector ligado/desligado).
+- **Santuário da Vida** (feito para durar 100 anos), no início do app:
+  - ☀ **Rituais diários de 3 minutos**: manhã e noite, com respiração guiada (4-2-6) sincronizada com a voz da Solara, intenção, prática e pergunta do dia. São 32 dias de conteúdo rotativo em pt/en/es, todos narrados pela Solara (Kokoro): 12 aberturas e fechamentos e 192 falas diárias. Inclui sequência (dias seguidos e maior sequência), XP (+10, ou +15 ao fazer os dois no mesmo dia) e lembrete local opcional por notificação.
+  - ✎ **Diário do Observador com memória viva** (IndexedDB, só no aparelho): pensamentos, sonhos, sincronicidades, gratidão e insights, com 13 emoções e nível de consciência. A Solara mostra:
+    - linha do tempo emocional e da consciência dos últimos 30 dias;
+    - distribuição das emoções e os temas que mais voltam;
+    - mudanças como "do medo para a confiança";
+    - reflexões semanal e mensal geradas localmente, com léxico emocional em 3 idiomas.
+    A reflexão com IA é opcional: envia só um resumo e tem fallback local.
+  - ⏳ **Cápsula do Tempo da Consciência**: mensagem escrita e gravação de voz (MediaRecorder) para o eu do futuro, filhos, netos ou herdeiros. Abre em 1, 5, 10, 25 ou 50 anos, ou numa data escolhida, e fica selada com contagem regressiva. Pode ser exportada e importada como arquivo `.json` para passar adiante.
+  - ❖ **Biblioteca que cresce por nível**: 24 lições originais (3 por nível × 8 níveis) em pt/en/es, cerca de 14 mil palavras. A 1ª e a 2ª lição de cada nível abrem pelo nível de XP; a 3ª pede também uma sequência de rituais (1, 2, 3, 4, 5, 7, 10 e 14 dias). Cada lição traz prática, pergunta e "próximo passo" (+15 XP por lição).
+  - ⛁ **Offline e exportável para sempre**:
+    - o service worker guarda o app, os dados, o livro e as capas;
+    - vozes e audiolivro podem ser baixados para uso offline, com indicador de armazenamento e pedido de armazenamento persistente;
+    - exportação e importação completas em JSON aberto, versão 1, documentado em [`public/dados/formato.md`](public/dados/formato.md);
+    - o diário também pode ser exportado em HTML legível e em Markdown.
 - **pt-BR / English / Español**, e a voz acompanha o idioma.
 - **PWA**: instalável, com service worker, funciona offline, mobile-first, sem frameworks e sem bundler.
 
@@ -43,6 +58,10 @@ tools/build.py     gera public/data, index.html, sw.js, manifest, _headers
 tools/vozes.py     gera as vozes com kokoro-onnx
 tools/imagens.py   rosto, ícones e og:image
 tools/audiolivro.py  narração do livro (Kokoro → MP3 por capítulo)
+tools/rituais_voz.py voz dos rituais (respiração sincronizada + 32 dias) → public/voz/<lang>/rit-*, rd-*
+content/rituais-dias.json, ritual-voz.json, ritual-tempo.json, biblioteca/1..8.json
+public/js/vida.js    rituais, diário, cápsula, biblioteca, offline e dados (+ vida-i18n.js, vida-lex.js)
+tests/vida.mjs       teste ponta a ponta dos módulos Vida (inclui offline e exportar/importar)
 tools/livro/       holo_retrato.py (retrato holográfico), capa.mjs (capas), pdf.mjs (PDFs), epub.py (EPUBs)
 tests/smoke.mjs    teste de ponta a ponta com Playwright
 tests/livro.mjs    teste de frases, banco, leitor, PDFs, EPUB e audiolivro

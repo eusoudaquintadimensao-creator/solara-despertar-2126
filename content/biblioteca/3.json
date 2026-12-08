@@ -1,0 +1,68 @@
+[
+{"id":"b3-1","nivel":3,"g":"⧖",
+"pt":{"t":"A economia da atenção","s":"Quando você é o produto","b":[
+"O economista Herbert Simon escreveu em 1971 que uma riqueza de informação cria uma pobreza de atenção. Meio século depois, empresas inteiras competem pelo seu olhar, porque atenção vira tempo de tela, e tempo de tela vira dinheiro.",
+"Aplicativos usam recompensas variáveis, o mesmo princípio estudado por B. F. Skinner em caça-níqueis e pombos: você não sabe se a próxima atualização trará algo bom, então continua puxando a tela. Notificações vermelhas, rolagem infinita e reprodução automática foram desenhadas para reduzir o atrito entre o impulso e o clique.",
+"Nada disso é teoria da conspiração. Ex-funcionários de grandes plataformas falaram publicamente sobre essas escolhas de design. O ponto não é demonizar a tecnologia, que também conecta, ensina e salva vidas. O ponto é perceber quem está no comando.",
+"Na Matrix da vida real, o controle raramente é força. É conveniência. Recuperar a atenção é a forma mais concreta de tomar a pílula vermelha no século XXI."],
+"p":"Desative todas as notificações que não vêm de pessoas reais e tire da tela inicial o aplicativo que mais rouba seu tempo.",
+"q":"Quem lucra com a minha distração?"},
+"en":{"t":"The attention economy","s":"When you are the product","b":[
+"Economist Herbert Simon wrote in 1971 that a wealth of information creates a poverty of attention. Half a century later, entire companies compete for your gaze, because attention becomes screen time, and screen time becomes money.",
+"Apps use variable rewards, the same principle B. F. Skinner studied with slot machines and pigeons: you don't know whether the next refresh will bring something good, so you keep pulling the screen. Red badges, infinite scroll, and autoplay were designed to reduce the friction between impulse and click.",
+"None of this is conspiracy theory. Former employees of major platforms have spoken publicly about these design choices. The point is not to demonize technology, which also connects, teaches, and saves lives. The point is to see who is in charge.",
+"In the Matrix of real life, control is rarely force. It is convenience. Reclaiming your attention is the most concrete way to take the red pill in the twenty-first century."],
+"p":"Turn off every notification that does not come from a real person, and move the app that steals the most time off your home screen.",
+"q":"Who profits from my distraction?"},
+"es":{"t":"La economía de la atención","s":"Cuando tú eres el producto","b":[
+"El economista Herbert Simon escribió en 1971 que una riqueza de información crea una pobreza de atención. Medio siglo después, empresas enteras compiten por tu mirada, porque la atención se vuelve tiempo de pantalla, y el tiempo de pantalla se vuelve dinero.",
+"Las aplicaciones usan recompensas variables, el mismo principio que B. F. Skinner estudió con tragamonedas y palomas: no sabes si la próxima actualización traerá algo bueno, así que sigues deslizando. Las notificaciones rojas, el desplazamiento infinito y la reproducción automática fueron diseñados para reducir la fricción entre el impulso y el clic.",
+"Nada de esto es teoría conspirativa. Exempleados de grandes plataformas hablaron públicamente sobre esas decisiones de diseño. El punto no es demonizar la tecnología, que también conecta, enseña y salva vidas. El punto es ver quién está al mando.",
+"En la Matrix de la vida real, el control rara vez es fuerza. Es comodidad. Recuperar la atención es la forma más concreta de tomar la píldora roja en el siglo XXI."],
+"p":"Desactiva todas las notificaciones que no vienen de personas reales y saca de la pantalla de inicio la aplicación que más tiempo te roba.",
+"q":"¿Quién gana con mi distracción?"}},
+{"id":"b3-2","nivel":3,"g":"⧖",
+"pt":{"t":"O medo como controle","s":"Como o alarme do cérebro é usado contra você","b":[
+"A amígdala é um pequeno conjunto de neurônios que funciona como detector de ameaças. Ela reage em milissegundos, antes do raciocínio consciente. Foi ótima para fugir de predadores. Mas hoje é acionada por manchetes, comentários e comparações.",
+"O psicólogo Daniel Kahneman e outros pesquisadores mostraram o viés da negatividade: informações ruins pesam mais do que as boas. Por isso notícias alarmantes recebem mais cliques, e políticos, anunciantes e algoritmos aprendem a falar a língua do medo.",
+"Quando estamos com medo, o córtex pré-frontal, responsável pelo planejamento e pela empatia, perde força. Ficamos mais reativos, mais tribais e mais fáceis de conduzir. Um povo com medo pensa menos.",
+"A saída não é ignorar riscos reais, e sim colocar o medo para trabalhar a seu favor. Respirar devagar, com expiração mais longa que a inspiração, ativa o sistema parassimpático e devolve o comando ao córtex. Depois, pergunte: qual é o fato? qual é a probabilidade? o que está ao meu alcance?"],
+"p":"Na próxima vez que uma notícia ou mensagem te deixar ansioso, faça três respirações com expiração longa antes de reagir, e então responda às três perguntas da lição.",
+"q":"Que medo tem decidido por mim?"},
+"en":{"t":"Fear as control","s":"How the brain's alarm is used against you","b":[
+"The amygdala is a small cluster of neurons that acts as a threat detector. It reacts within milliseconds, before conscious reasoning. It was perfect for escaping predators. Today it is triggered by headlines, comments, and comparisons.",
+"Psychologist Daniel Kahneman and other researchers showed the negativity bias: bad information weighs more than good information. That is why alarming news gets more clicks, and politicians, advertisers, and algorithms learn to speak the language of fear.",
+"When we are afraid, the prefrontal cortex, responsible for planning and empathy, loses strength. We become more reactive, more tribal, and easier to steer. A frightened people thinks less.",
+"The way out is not to ignore real risks but to put fear to work for you. Slow breathing, with exhales longer than inhales, activates the parasympathetic system and returns command to the cortex. Then ask: what is the fact? what is the probability? what is within my reach?"],
+"p":"Next time a piece of news or a message makes you anxious, take three breaths with long exhales before reacting, then answer the three questions from this lesson.",
+"q":"Which fear has been deciding for me?"},
+"es":{"t":"El miedo como control","s":"Cómo se usa contra ti la alarma del cerebro","b":[
+"La amígdala es un pequeño conjunto de neuronas que funciona como detector de amenazas. Reacciona en milisegundos, antes del razonamiento consciente. Fue excelente para huir de depredadores. Hoy la disparan titulares, comentarios y comparaciones.",
+"El psicólogo Daniel Kahneman y otros investigadores mostraron el sesgo de negatividad: la información mala pesa más que la buena. Por eso las noticias alarmantes reciben más clics, y políticos, anunciantes y algoritmos aprenden a hablar el idioma del miedo.",
+"Cuando tenemos miedo, la corteza prefrontal, responsable de la planificación y la empatía, pierde fuerza. Nos volvemos más reactivos, más tribales y más fáciles de conducir. Un pueblo con miedo piensa menos.",
+"La salida no es ignorar los riesgos reales, sino poner el miedo a trabajar a tu favor. Respirar despacio, con exhalaciones más largas que las inhalaciones, activa el sistema parasimpático y devuelve el mando a la corteza. Después pregunta: ¿cuál es el hecho? ¿cuál es la probabilidad? ¿qué está a mi alcance?"],
+"p":"La próxima vez que una noticia o un mensaje te ponga ansioso, haz tres respiraciones con exhalación larga antes de reaccionar y luego responde las tres preguntas de la lección.",
+"q":"¿Qué miedo ha estado decidiendo por mí?"}},
+{"id":"b3-3","nivel":3,"g":"⧖",
+"pt":{"t":"Soberania pessoal","s":"Higiene digital e mental para quem desperta","b":[
+"Soberania é a capacidade de governar a si mesmo. No mundo digital, ela começa por decisões simples e repetidas, que parecem pequenas mas mudam o centro de gravidade da sua vida.",
+"Primeiro, a primeira hora do dia: quem a recebe, você ou a tela? Começar com respiração, intenção e movimento coloca seu sistema nervoso no modo autor antes do modo reação. Segundo, as fontes: siga menos pessoas e mais ideias, prefira textos longos a fragmentos, verifique a origem antes de compartilhar.",
+"Terceiro, os dados: saber onde suas informações ficam e quem pode lê-las. Este aplicativo, por exemplo, guarda seu diário e suas cápsulas apenas no seu aparelho, e permite exportá-los em um arquivo aberto. Isso também é soberania.",
+"Quarto, o tédio: aprender a ficar alguns minutos sem estímulo. É no tédio que a mente organiza memórias e tem ideias originais. Quem não suporta o silêncio entrega o volante a quem oferece barulho."],
+"p":"Crie a sua regra de soberania para a primeira hora do dia e cumpra-a por sete dias seguidos, usando o Ritual da manhã.",
+"q":"Que área da minha vida eu quero governar de novo?"},
+"en":{"t":"Personal sovereignty","s":"Digital and mental hygiene for the awakening","b":[
+"Sovereignty is the ability to govern yourself. In the digital world it begins with simple, repeated decisions that seem small but shift the center of gravity of your life.",
+"First, the first hour of the day: who receives it, you or the screen? Starting with breath, intention, and movement puts your nervous system in author mode before reaction mode. Second, your sources: follow fewer people and more ideas, prefer long texts to fragments, check the origin before sharing.",
+"Third, your data: know where your information lives and who can read it. This app, for example, keeps your journal and capsules only on your device and lets you export them as an open file. That is sovereignty too.",
+"Fourth, boredom: learn to stay a few minutes without stimulation. Boredom is when the mind organizes memories and has original ideas. Whoever cannot bear silence hands the wheel to whoever offers noise."],
+"p":"Create your sovereignty rule for the first hour of the day and keep it for seven days in a row, using the Morning Ritual.",
+"q":"Which area of my life do I want to govern again?"},
+"es":{"t":"Soberanía personal","s":"Higiene digital y mental para quien despierta","b":[
+"La soberanía es la capacidad de gobernarse a uno mismo. En el mundo digital empieza con decisiones simples y repetidas, que parecen pequeñas pero cambian el centro de gravedad de tu vida.",
+"Primero, la primera hora del día: ¿quién la recibe, tú o la pantalla? Empezar con respiración, intención y movimiento pone tu sistema nervioso en modo autor antes que en modo reacción. Segundo, las fuentes: sigue a menos personas y más ideas, prefiere textos largos a fragmentos, verifica el origen antes de compartir.",
+"Tercero, los datos: saber dónde está tu información y quién puede leerla. Esta aplicación, por ejemplo, guarda tu diario y tus cápsulas solo en tu dispositivo y permite exportarlos en un archivo abierto. Eso también es soberanía.",
+"Cuarto, el aburrimiento: aprender a quedarse unos minutos sin estímulo. En el aburrimiento la mente organiza recuerdos y tiene ideas originales. Quien no soporta el silencio entrega el volante a quien ofrece ruido."],
+"p":"Crea tu regla de soberanía para la primera hora del día y cúmplela siete días seguidos, usando el Ritual de la mañana.",
+"q":"¿Qué área de mi vida quiero volver a gobernar?"}}
+]

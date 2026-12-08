@@ -1,0 +1,68 @@
+[
+{"id":"b2-1","nivel":2,"g":"⌬",
+"pt":{"t":"Crenças herdadas","s":"De onde vêm as regras invisíveis que você segue","b":[
+"Antes dos sete anos, a criança absorve o mundo quase sem filtro. Frases como 'dinheiro é sujo', 'homem não chora' ou 'quem você pensa que é?' entram como verdades, não como opiniões. Elas viram o sistema operacional sobre o qual o adulto roda.",
+"A psicologia cognitiva chama essas estruturas de esquemas: crenças profundas sobre si, os outros e o mundo. Aaron Beck, criador da terapia cognitiva, mostrou que muitos sofrimentos nascem menos dos fatos e mais da interpretação que esses esquemas impõem aos fatos.",
+"Uma crença herdada não é boa nem má por ter sido herdada. Muitas protegem: 'olhe para os dois lados antes de atravessar'. O ponto é que ninguém escolheu conscientemente a maioria delas. Revisá-las é o primeiro ato de autoria sobre a própria vida.",
+"Repare que crenças se escondem em palavras como sempre, nunca, todo mundo, ninguém, tenho que. Quando você as ouvir na sua boca, acenda a luz: aqui pode haver um código antigo rodando."],
+"p":"Liste três frases que você ouvia com frequência na infância. Ao lado de cada uma, escreva: isso é um fato, uma opinião ou um medo?",
+"q":"Qual crença eu nunca escolhi, mas continuo seguindo?"},
+"en":{"t":"Inherited beliefs","s":"Where the invisible rules you follow come from","b":[
+"Before the age of seven, a child absorbs the world almost without a filter. Phrases like 'money is dirty', 'boys don't cry', or 'who do you think you are?' enter as truths, not opinions. They become the operating system the adult runs on.",
+"Cognitive psychology calls these structures schemas: deep beliefs about oneself, others, and the world. Aaron Beck, the founder of cognitive therapy, showed that much suffering comes less from facts and more from the interpretation these schemas impose on them.",
+"An inherited belief is neither good nor bad for having been inherited. Many protect us: 'look both ways before crossing'. The point is that nobody consciously chose most of them. Reviewing them is the first act of authorship over your own life.",
+"Notice that beliefs hide in words like always, never, everybody, nobody, I have to. When you hear them in your own mouth, turn on the light: there may be old code running here."],
+"p":"List three phrases you heard often as a child. Next to each one, write: is this a fact, an opinion, or a fear?",
+"q":"Which belief did I never choose but still follow?"},
+"es":{"t":"Creencias heredadas","s":"De dónde vienen las reglas invisibles que sigues","b":[
+"Antes de los siete años, el niño absorbe el mundo casi sin filtro. Frases como 'el dinero es sucio', 'los hombres no lloran' o '¿quién te crees que eres?' entran como verdades, no como opiniones. Se convierten en el sistema operativo sobre el que funciona el adulto.",
+"La psicología cognitiva llama a esas estructuras esquemas: creencias profundas sobre uno mismo, los demás y el mundo. Aaron Beck, creador de la terapia cognitiva, mostró que mucho sufrimiento nace menos de los hechos y más de la interpretación que esos esquemas les imponen.",
+"Una creencia heredada no es buena ni mala por haber sido heredada. Muchas protegen: 'mira a ambos lados antes de cruzar'. Lo importante es que nadie eligió conscientemente la mayoría de ellas. Revisarlas es el primer acto de autoría sobre la propia vida.",
+"Fíjate en que las creencias se esconden en palabras como siempre, nunca, todo el mundo, nadie, tengo que. Cuando las escuches en tu boca, enciende la luz: aquí puede haber un código antiguo funcionando."],
+"p":"Enumera tres frases que escuchabas a menudo en la infancia. Al lado de cada una, escribe: ¿es un hecho, una opinión o un miedo?",
+"q":"¿Qué creencia nunca elegí, pero sigo obedeciendo?"}},
+{"id":"b2-2","nivel":2,"g":"⌬",
+"pt":{"t":"O roteiro da cultura","s":"Desejos que parecem seus, mas foram ensinados","b":[
+"O filósofo René Girard propôs que boa parte dos nossos desejos é mimética: desejamos o que vemos outros desejarem. Hoje, essa imitação é acelerada por publicidade e redes sociais que mostram, o tempo todo, a vida que supostamente deveríamos querer.",
+"A cultura entrega um roteiro pronto: estude isso, compre aquilo, tenha esse corpo, esse carro, essa opinião. Seguir o roteiro dá sensação de pertencimento, e pertencer foi questão de sobrevivência para nossos ancestrais. Por isso discordar do grupo ativa no cérebro sinais parecidos com os de ameaça.",
+"Despertar da programação social não significa rejeitar tudo, virar do contra. Isso seria apenas outro roteiro. Significa perguntar, a cada desejo: eu quero isso, ou aprendi a querer isso?",
+"Quando um desejo é seu, ele costuma trazer calma e direção. Quando é emprestado, traz ansiedade e comparação. Essa diferença no corpo é uma bússola confiável."],
+"p":"Escolha algo que você deseja muito comprar ou conquistar. Imagine que ninguém jamais saberia que você conseguiu. Você ainda o desejaria?",
+"q":"Que desejo meu é realmente meu?"},
+"en":{"t":"The cultural script","s":"Desires that seem yours but were taught","b":[
+"Philosopher René Girard proposed that many of our desires are mimetic: we desire what we see others desire. Today that imitation is accelerated by advertising and social media, which constantly show the life we supposedly should want.",
+"Culture hands us a ready-made script: study this, buy that, have this body, this car, this opinion. Following the script feels like belonging, and belonging was a matter of survival for our ancestors. That is why disagreeing with the group triggers brain signals similar to those of threat.",
+"Waking up from social programming does not mean rejecting everything and becoming a contrarian. That would be just another script. It means asking, about every desire: do I want this, or did I learn to want this?",
+"When a desire is yours, it usually brings calm and direction. When it is borrowed, it brings anxiety and comparison. That difference in the body is a reliable compass."],
+"p":"Choose something you really want to buy or achieve. Imagine no one would ever know you got it. Would you still want it?",
+"q":"Which of my desires is truly mine?"},
+"es":{"t":"El guion de la cultura","s":"Deseos que parecen tuyos, pero fueron enseñados","b":[
+"El filósofo René Girard propuso que buena parte de nuestros deseos es mimética: deseamos lo que vemos desear a otros. Hoy esa imitación se acelera con la publicidad y las redes sociales, que muestran todo el tiempo la vida que supuestamente deberíamos querer.",
+"La cultura entrega un guion listo: estudia esto, compra aquello, ten este cuerpo, este auto, esta opinión. Seguir el guion da sensación de pertenencia, y pertenecer fue cuestión de supervivencia para nuestros ancestros. Por eso discrepar del grupo activa en el cerebro señales parecidas a las de amenaza.",
+"Despertar de la programación social no significa rechazarlo todo y llevar la contraria. Eso sería solo otro guion. Significa preguntar ante cada deseo: ¿quiero esto, o aprendí a quererlo?",
+"Cuando un deseo es tuyo, suele traer calma y dirección. Cuando es prestado, trae ansiedad y comparación. Esa diferencia en el cuerpo es una brújula confiable."],
+"p":"Elige algo que deseas mucho comprar o conquistar. Imagina que nadie sabría jamás que lo conseguiste. ¿Todavía lo desearías?",
+"q":"¿Qué deseo mío es realmente mío?"}},
+{"id":"b2-3","nivel":2,"g":"⌬",
+"pt":{"t":"Reescrevendo uma crença","s":"Um método simples em quatro perguntas","b":[
+"Saber que uma crença foi herdada não basta. É preciso reescrevê-la. A terapia cognitivo-comportamental, uma das abordagens psicológicas com mais evidências, oferece um caminho prático chamado reestruturação cognitiva.",
+"Primeira pergunta: qual é exatamente a crença? Escreva-a em uma frase. Segunda: que evidências confirmam e que evidências contradizem essa crença? Seja honesto como um juiz. Terceira: qual seria uma versão mais equilibrada e verdadeira? Não uma afirmação mágica, e sim uma frase em que você consiga acreditar. Quarta: que pequena ação mostraria ao seu cérebro que essa nova versão é real?",
+"Por exemplo: 'eu não sou bom com pessoas' pode virar 'eu fico nervoso no começo, e melhoro quando faço perguntas'. A ação: fazer uma pergunta sincera a alguém hoje.",
+"O cérebro acredita mais no que você faz do que no que você diz. Por isso a quarta pergunta é a mais importante. Cada ação coerente com a nova crença é uma repetição que fortalece novos circuitos. É assim que o código é reescrito."],
+"p":"Aplique as quatro perguntas a uma crença que te limita e registre a nova versão no Diário do Observador.",
+"q":"Que pequena ação prova a minha nova crença?"},
+"en":{"t":"Rewriting a belief","s":"A simple four-question method","b":[
+"Knowing a belief was inherited is not enough. You have to rewrite it. Cognitive behavioral therapy, one of the most evidence-based psychological approaches, offers a practical path called cognitive restructuring.",
+"First question: what exactly is the belief? Write it as one sentence. Second: which evidence supports it and which evidence contradicts it? Be as honest as a judge. Third: what would be a more balanced and truthful version? Not a magic affirmation, but a sentence you can actually believe. Fourth: which small action would show your brain that the new version is real?",
+"For example: 'I am bad with people' might become 'I get nervous at first, and I improve when I ask questions'. The action: ask someone a sincere question today.",
+"The brain believes what you do more than what you say. That is why the fourth question is the most important. Every action consistent with the new belief is a repetition that strengthens new circuits. That is how the code is rewritten."],
+"p":"Apply the four questions to a belief that limits you and record the new version in the Observer's Journal.",
+"q":"Which small action proves my new belief?"},
+"es":{"t":"Reescribir una creencia","s":"Un método simple en cuatro preguntas","b":[
+"Saber que una creencia fue heredada no basta. Hay que reescribirla. La terapia cognitivo-conductual, uno de los enfoques psicológicos con más evidencia, ofrece un camino práctico llamado reestructuración cognitiva.",
+"Primera pregunta: ¿cuál es exactamente la creencia? Escríbela en una frase. Segunda: ¿qué evidencias la confirman y cuáles la contradicen? Sé honesto como un juez. Tercera: ¿cuál sería una versión más equilibrada y verdadera? No una afirmación mágica, sino una frase que puedas creer. Cuarta: ¿qué pequeña acción le mostraría a tu cerebro que esa nueva versión es real?",
+"Por ejemplo: 'no soy bueno con la gente' puede convertirse en 'me pongo nervioso al principio y mejoro cuando hago preguntas'. La acción: hacerle hoy una pregunta sincera a alguien.",
+"El cerebro cree más en lo que haces que en lo que dices. Por eso la cuarta pregunta es la más importante. Cada acción coherente con la nueva creencia es una repetición que fortalece nuevos circuitos. Así se reescribe el código."],
+"p":"Aplica las cuatro preguntas a una creencia que te limita y registra la nueva versión en el Diario del Observador.",
+"q":"¿Qué pequeña acción prueba mi nueva creencia?"}}
+]

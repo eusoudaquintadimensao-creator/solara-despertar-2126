@@ -4,6 +4,7 @@ import { Holo } from './holo.js';
 import { Voz } from './voice.js';
 import { prep, search } from './kb-core.js';
 import { JOGOS } from './games.js';
+import * as Vida from './vida.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -19,7 +20,7 @@ holo.levelFn = () => voz.level();
 rain($('#rain'));
 voz.onCaption = (txt) => { if (document.body.classList.contains('home')) $('#legenda').textContent = txt; };
 
-const VIEWS = ['inicio', 'jornada', 'oraculo', 'frases', 'livro', 'jogos', 'sobre'];
+const VIEWS = ['inicio', 'ritual', 'diario', 'capsula', 'biblioteca', 'dados', 'jornada', 'oraculo', 'frases', 'livro', 'jogos', 'sobre'];
 let LEVELS = [], JOG = null, KB = {}, IDX = {}, view = 'inicio', IA = null;
 const t = () => T[S.lang];
 const fetchJSON = (u) => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
@@ -55,6 +56,7 @@ function aplicaLang() {
   $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === S.lang));
   $('#sobre').innerHTML = t().sobreHTML;
   voz.lang = S.lang; hud(); verdade(); trilha(); sugs(); listaJogos(); iaStatus();
+  Vida.aplicaLang(); renderVida(view);
   if (view === 'nivel' && nivelAtual) abrirNivel(nivelAtual);
   if (view === 'frases') renderFrases();
   if (view === 'livro') renderLivro();
@@ -66,17 +68,24 @@ $$('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.datas
 function go(v, push = true) {
   if (v !== 'jogos') fecharJogo();
   if (v !== 'livro') { const au = $('#leitor audio'); if (au) au.pause(); }
+  if (v !== view && ['ritual', 'capsula'].includes(view)) voz.stop();
+  Vida.sair(v);
   view = v;
   $$('.view').forEach(s => s.hidden = s.id !== 'v-' + v);
   document.body.classList.toggle('home', v === 'inicio');
   document.body.classList.toggle('oraculo', v === 'oraculo');
-  $$('.tabbar [data-go]').forEach(b => { if (b.dataset.go === (v === 'nivel' ? 'jornada' : v)) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+  $$('.tabbar [data-go]').forEach(b => { if (b.dataset.go === (v === 'nivel' ? 'jornada' : v)) { b.setAttribute('aria-current', 'page'); b.scrollIntoView({ block: 'nearest', inline: 'center' }); } else b.removeAttribute('aria-current'); });
   if (push && location.hash !== '#' + v) history.pushState(null, '', '#' + v);
   scrollTo({ top: 0, behavior: 'instant' in document.documentElement.style ? 'instant' : 'auto' });
   if (v === 'oraculo') { ensureChat(); }
   if (v === 'frases') renderFrases();
   if (v === 'livro') renderLivro();
+  renderVida(v);
   if (v !== 'inicio') $('#legenda').textContent = '';
+}
+function renderVida(v) {
+  const f = { inicio: Vida.home, ritual: () => Vida.renderRitual(), diario: Vida.renderDiario, capsula: Vida.renderCapsula, biblioteca: () => Vida.renderBiblioteca(), dados: Vida.renderDados }[v];
+  if (f) Promise.resolve(f()).catch(e => console.warn(e));
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { e.preventDefault(); go(b.dataset.go); } });
 addEventListener('popstate', () => { const h = location.hash.slice(1) || 'inicio'; if (h.startsWith('nivel-')) abrirNivel(+h.slice(6), false); else go(VIEWS.includes(h) ? h : 'inicio', false); });
@@ -341,6 +350,7 @@ addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e;
 (async function init() {
   aplicaSom();
   try { [LEVELS, JOG] = await Promise.all([fetchJSON('/data/levels.json'), fetchJSON('/data/jogos.json'), carregaFalas()]); } catch (e) { console.warn(e); }
+  Vida.initVida({ S, save, ganharXP, toast, voz, go, rankOf, hud, fetchJSON, ranks: () => t().ranks, view: () => view, refresh: () => { hud(); trilha(); listaJogos(); } });
   aplicaLang();
   kb().catch(() => {});
   const h = location.hash.slice(1);

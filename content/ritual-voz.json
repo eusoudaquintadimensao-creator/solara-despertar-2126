@@ -1,0 +1,50 @@
+{
+ "ciclo": [4, 2, 6],
+ "ciclos": 5,
+ "manha": {
+  "pt": {
+   "intro": "Bom dia. Eu sou Solara. Este é o seu ritual da manhã, três minutos para acordar de verdade, antes que o mundo acorde você. Sente-se confortável, solte os ombros e deixe a respiração me acompanhar.",
+   "cues": ["Inspire pelo nariz.", "Segure.", "Solte devagar, pela boca."],
+   "meio": "Continue no seu ritmo. Cada expiração apaga um pouco do piloto automático.",
+   "fim": "Agora você está aqui. Leia a intenção do dia, faça a pequena prática e responda à pergunta com sinceridade. O dia ainda não foi escrito. Você segura a caneta.",
+   "fecha": "Ritual concluído. Leve esta intenção com você. Quando perceber que voltou ao automático, apenas respire uma vez e lembre: eu escolho. Tenha um dia desperto."
+  },
+  "en": {
+   "intro": "Good morning. I am Solara. This is your morning ritual, three minutes to truly wake up before the world wakes you. Sit comfortably, let your shoulders drop, and let your breath follow me.",
+   "cues": ["Breathe in through your nose.", "Hold.", "Let it go slowly, through your mouth."],
+   "meio": "Keep your own rhythm. Each exhale erases a little of the autopilot.",
+   "fim": "Now you are here. Read today's intention, do the small practice, and answer the question honestly. The day has not been written yet. You hold the pen.",
+   "fecha": "Ritual complete. Carry this intention with you. When you notice you are back on autopilot, take one breath and remember: I choose. Have an awake day."
+  },
+  "es": {
+   "intro": "Buenos días. Soy Solara. Este es tu ritual de la mañana, tres minutos para despertar de verdad, antes de que el mundo te despierte. Siéntate cómodo, suelta los hombros y deja que la respiración me acompañe.",
+   "cues": ["Inhala por la nariz.", "Sostén.", "Suelta despacio, por la boca."],
+   "meio": "Sigue a tu ritmo. Cada exhalación borra un poco del piloto automático.",
+   "fim": "Ahora estás aquí. Lee la intención del día, haz la pequeña práctica y responde la pregunta con sinceridad. El día todavía no está escrito. Tú sostienes la pluma.",
+   "fecha": "Ritual completado. Lleva esta intención contigo. Cuando notes que volviste al automático, respira una vez y recuerda: yo elijo. Que tengas un día despierto."
+  }
+ },
+ "noite": {
+  "pt": {
+   "intro": "Boa noite. Eu sou Solara. Este é o seu ritual da noite, três minutos para fechar o dia com consciência. Deixe o corpo pesar, solte a mandíbula e respire comigo.",
+   "cues": ["Inspire suavemente.", "Pause.", "Expire longo, soltando o dia."],
+   "meio": "Nada mais precisa ser resolvido agora. Apenas observe o ar entrando e saindo.",
+   "fim": "Agora olhe para o seu dia como um observador gentil, sem julgamento. Leia a reflexão, faça a prática e responda à pergunta. O que você percebe hoje já é despertar.",
+   "fecha": "Ritual concluído. Agradeça a si mesmo por ter estado presente. Enquanto você dorme, seu cérebro reorganiza o que aprendeu. Descanse. Amanhã continuamos."
+  },
+  "en": {
+   "intro": "Good evening. I am Solara. This is your evening ritual, three minutes to close the day with awareness. Let your body grow heavy, relax your jaw, and breathe with me.",
+   "cues": ["Breathe in gently.", "Pause.", "Breathe out long, releasing the day."],
+   "meio": "Nothing else needs to be solved right now. Just watch the air coming in and going out.",
+   "fim": "Now look at your day as a kind observer, without judgment. Read the reflection, do the practice, and answer the question. What you notice today is already awakening.",
+   "fecha": "Ritual complete. Thank yourself for being present. While you sleep, your brain reorganizes what it learned. Rest. Tomorrow we continue."
+  },
+  "es": {
+   "intro": "Buenas noches. Soy Solara. Este es tu ritual de la noche, tres minutos para cerrar el día con conciencia. Deja que el cuerpo pese, suelta la mandíbula y respira conmigo.",
+   "cues": ["Inhala suavemente.", "Pausa.", "Exhala largo, soltando el día."],
+   "meio": "Nada más necesita resolverse ahora. Solo observa el aire que entra y sale.",
+   "fim": "Ahora mira tu día como un observador amable, sin juicio. Lee la reflexión, haz la práctica y responde la pregunta. Lo que notas hoy ya es despertar.",
+   "fecha": "Ritual completado. Agradécete por haber estado presente. Mientras duermes, tu cerebro reorganiza lo que aprendió. Descansa. Mañana continuamos."
+  }
+ }
+}

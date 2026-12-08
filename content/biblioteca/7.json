@@ -1,0 +1,68 @@
+[
+{"id":"b7-1","nivel":7,"g":"∞",
+"pt":{"t":"Dupla fenda: o que ela realmente mostra","s":"O experimento mais famoso da física quântica, sem mitos","b":[
+"Quando partículas como elétrons passam, uma de cada vez, por duas fendas, elas formam na tela um padrão de interferência, como se fossem ondas passando pelas duas aberturas ao mesmo tempo. Quando um detector registra por qual fenda cada partícula passou, o padrão desaparece. Esse experimento foi realizado com elétrons por Claus Jönsson em 1961 e, de forma célebre, um elétron por vez por Akira Tonomura em 1989.",
+"Muita gente conclui que a consciência humana altera a matéria só de olhar. Não é isso que a física diz. Na mecânica quântica, observar significa interagir: qualquer medição, feita por uma máquina, deixa uma marca no sistema e destrói a interferência. Esse processo é chamado de decoerência e não exige uma pessoa olhando.",
+"O que o experimento mostra de verdade já é extraordinário: a natureza, no nível mais fundamental, não se comporta como bolinhas nem como ondas comuns, e as perguntas que fazemos, por meio dos instrumentos, definem que tipo de resposta podemos obter.",
+"A metáfora para a vida, desde que dita como metáfora, é bonita: o modo como você pergunta molda as respostas que encontra. O jogo Dupla Fenda, neste app, permite ver o padrão aparecer e sumir ao ligar o detector."],
+"p":"Abra o jogo Dupla Fenda, alterne o detector e, depois, escreva no Diário uma pergunta sobre sua vida que você poderia fazer de outro jeito.",
+"q":"Que pergunta minha está limitando as respostas que encontro?"},
+"en":{"t":"Double slit: what it really shows","s":"The most famous quantum experiment, without myths","b":[
+"When particles such as electrons pass, one at a time, through two slits, they build up an interference pattern on the screen, as if they were waves going through both openings at once. When a detector records which slit each particle went through, the pattern disappears. This experiment was performed with electrons by Claus Jönsson in 1961 and, famously, one electron at a time by Akira Tonomura in 1989.",
+"Many people conclude that human consciousness changes matter just by looking. That is not what physics says. In quantum mechanics, observing means interacting: any measurement, even one made by a machine, leaves a mark on the system and destroys the interference. This process is called decoherence, and it does not require a person watching.",
+"What the experiment truly shows is already extraordinary: at the most fundamental level, nature behaves neither like little balls nor like ordinary waves, and the questions we ask through our instruments define what kind of answer we can get.",
+"The metaphor for life, as long as it is stated as metaphor, is beautiful: the way you ask shapes the answers you find. The Double Slit game in this app lets you watch the pattern appear and vanish as you switch the detector."],
+"p":"Open the Double Slit game, toggle the detector, and then write in the Journal one question about your life that you could ask differently.",
+"q":"Which of my questions is limiting the answers I find?"},
+"es":{"t":"Doble rendija: lo que realmente muestra","s":"El experimento cuántico más famoso, sin mitos","b":[
+"Cuando partículas como los electrones pasan, una a la vez, por dos rendijas, forman en la pantalla un patrón de interferencia, como si fueran ondas que atraviesan ambas aberturas al mismo tiempo. Cuando un detector registra por qué rendija pasó cada partícula, el patrón desaparece. Este experimento se realizó con electrones por Claus Jönsson en 1961 y, de forma célebre, un electrón a la vez por Akira Tonomura en 1989.",
+"Mucha gente concluye que la conciencia humana altera la materia solo con mirar. No es lo que dice la física. En la mecánica cuántica, observar significa interactuar: cualquier medición, aunque la haga una máquina, deja una marca en el sistema y destruye la interferencia. Ese proceso se llama decoherencia y no requiere que una persona esté mirando.",
+"Lo que el experimento muestra de verdad ya es extraordinario: la naturaleza, en su nivel más fundamental, no se comporta ni como bolitas ni como ondas comunes, y las preguntas que hacemos, a través de los instrumentos, definen qué tipo de respuesta podemos obtener.",
+"La metáfora para la vida, siempre que se diga como metáfora, es hermosa: la forma en que preguntas moldea las respuestas que encuentras. El juego Doble Rendija, en esta app, permite ver el patrón aparecer y desaparecer al encender el detector."],
+"p":"Abre el juego Doble Rendija, alterna el detector y luego escribe en el Diario una pregunta sobre tu vida que podrías hacer de otra manera.",
+"q":"¿Qué pregunta mía está limitando las respuestas que encuentro?"}},
+{"id":"b7-2","nivel":7,"g":"∞",
+"pt":{"t":"Emaranhamento","s":"Conexão real, limites reais","b":[
+"Duas partículas emaranhadas compartilham um estado único: medir uma delas revela instantaneamente algo correlacionado sobre a outra, mesmo a grande distância. Einstein chamou isso de ação fantasmagórica à distância e duvidou que fosse verdade.",
+"Em 1964, John Bell propôs um teste. Nas décadas seguintes, experimentos de John Clauser, Alain Aspect (1982) e Anton Zeilinger mostraram que a natureza viola as desigualdades de Bell: as correlações são reais e não podem ser explicadas por instruções escondidas locais. Os três receberam o Nobel de Física de 2022.",
+"Mas há um limite crucial: o emaranhamento não permite enviar mensagens mais rápido que a luz, nem conectar mentes, nem transmitir intenções. As correlações só aparecem quando os resultados das duas pontas são comparados por um canal comum. Por isso, usar o emaranhamento como prova de telepatia é um erro.",
+"Como metáfora, ele inspira algo verdadeiro em outro plano: estamos ligados uns aos outros por redes biológicas, sociais e ecológicas, e uma ação aqui ecoa ali. Essa conexão não precisa da física quântica para ser real. Basta olhar a sua própria vida."],
+"p":"Pense em três pessoas cujas vidas estão entrelaçadas com a sua. Faça hoje um gesto concreto que fortaleça um desses laços.",
+"q":"Com quem a minha vida está entrelaçada?"},
+"en":{"t":"Entanglement","s":"Real connection, real limits","b":[
+"Two entangled particles share a single state: measuring one instantly reveals something correlated about the other, even at a great distance. Einstein called it spooky action at a distance and doubted it was true.",
+"In 1964, John Bell proposed a test. Over the following decades, experiments by John Clauser, Alain Aspect (1982), and Anton Zeilinger showed that nature violates Bell's inequalities: the correlations are real and cannot be explained by local hidden instructions. All three received the 2022 Nobel Prize in Physics.",
+"But there is a crucial limit: entanglement does not allow sending messages faster than light, connecting minds, or transmitting intentions. The correlations only show up when results from both ends are compared through an ordinary channel. That is why using entanglement as proof of telepathy is a mistake.",
+"As a metaphor, it inspires something true on another plane: we are linked to one another through biological, social, and ecological networks, and an action here echoes there. That connection doesn't need quantum physics to be real. Just look at your own life."],
+"p":"Think of three people whose lives are intertwined with yours. Today, make one concrete gesture that strengthens one of those bonds.",
+"q":"Whose life is intertwined with mine?"},
+"es":{"t":"Entrelazamiento","s":"Conexión real, límites reales","b":[
+"Dos partículas entrelazadas comparten un estado único: medir una revela al instante algo correlacionado sobre la otra, incluso a gran distancia. Einstein lo llamó acción fantasmal a distancia y dudó de que fuera cierto.",
+"En 1964, John Bell propuso una prueba. En las décadas siguientes, experimentos de John Clauser, Alain Aspect (1982) y Anton Zeilinger mostraron que la naturaleza viola las desigualdades de Bell: las correlaciones son reales y no pueden explicarse con instrucciones ocultas locales. Los tres recibieron el Nobel de Física de 2022.",
+"Pero hay un límite crucial: el entrelazamiento no permite enviar mensajes más rápido que la luz, ni conectar mentes, ni transmitir intenciones. Las correlaciones solo aparecen cuando se comparan los resultados de ambos extremos por un canal común. Por eso usar el entrelazamiento como prueba de telepatía es un error.",
+"Como metáfora, inspira algo verdadero en otro plano: estamos unidos unos a otros por redes biológicas, sociales y ecológicas, y una acción aquí resuena allá. Esa conexión no necesita la física cuántica para ser real. Basta con mirar tu propia vida."],
+"p":"Piensa en tres personas cuyas vidas están entrelazadas con la tuya. Haz hoy un gesto concreto que fortalezca uno de esos lazos.",
+"q":"¿Con quién está entrelazada mi vida?"}},
+{"id":"b7-3","nivel":7,"g":"∞",
+"pt":{"t":"O observador na física e na mente","s":"Duas palavras iguais, dois significados","b":[
+"A palavra observador aparece na física quântica e nas tradições contemplativas, e essa coincidência gera muita confusão. Na física, observador é qualquer interação que registra informação: um detector, um fóton, uma molécula de ar. Na meditação, observador é a consciência que percebe a experiência.",
+"Os físicos ainda debatem como interpretar a medição. Existe a interpretação de Copenhague, a de muitos mundos de Hugh Everett, a teoria de de Broglie-Bohm, o QBism, entre outras. Nenhuma delas é consenso, e só algumas poucas propostas minoritárias dão papel especial à consciência humana. Honestidade intelectual é dizer: não sabemos tudo, e isso é fascinante.",
+"Na mente, por outro lado, o efeito do observador é bem documentado: observar uma emoção a modifica, nomear um pensamento reduz sua força, monitorar um hábito muda o hábito. Psicólogos chamam isso de reatividade da auto-observação. Quem registra o que come tende a comer diferente.",
+"O mestre desperto mantém as duas verdades sem misturá-las: o universo é mais estranho do que imaginamos, e a sua atenção é a ferramenta mais poderosa que você tem para transformar a si mesmo."],
+"p":"Escolha um hábito para observar e registrar no Diário durante sete dias, sem tentar mudá-lo. No oitavo dia, veja se ele mudou sozinho.",
+"q":"O que muda em mim quando eu simplesmente observo?"},
+"en":{"t":"The observer in physics and in the mind","s":"Same word, two meanings","b":[
+"The word observer appears in quantum physics and in contemplative traditions, and that coincidence causes a lot of confusion. In physics, an observer is any interaction that records information: a detector, a photon, an air molecule. In meditation, the observer is the awareness that perceives experience.",
+"Physicists still debate how to interpret measurement. There is the Copenhagen interpretation, Hugh Everett's many worlds, de Broglie-Bohm theory, QBism, and others. None of them is consensus, and only a few minority proposals give a special role to human consciousness. Intellectual honesty means saying: we don't know everything, and that is fascinating.",
+"In the mind, on the other hand, the observer effect is well documented: observing an emotion changes it, naming a thought reduces its force, monitoring a habit changes the habit. Psychologists call this the reactivity of self-monitoring. People who log what they eat tend to eat differently.",
+"The awakened master holds both truths without mixing them: the universe is stranger than we imagine, and your attention is the most powerful tool you have to transform yourself."],
+"p":"Choose one habit to observe and log in the Journal for seven days, without trying to change it. On the eighth day, see whether it changed on its own.",
+"q":"What changes in me when I simply observe?"},
+"es":{"t":"El observador en la física y en la mente","s":"Misma palabra, dos significados","b":[
+"La palabra observador aparece en la física cuántica y en las tradiciones contemplativas, y esa coincidencia genera mucha confusión. En física, observador es cualquier interacción que registra información: un detector, un fotón, una molécula de aire. En la meditación, observador es la conciencia que percibe la experiencia.",
+"Los físicos todavía debaten cómo interpretar la medición. Está la interpretación de Copenhague, la de muchos mundos de Hugh Everett, la teoría de de Broglie-Bohm, el QBism, entre otras. Ninguna es consenso, y solo unas pocas propuestas minoritarias dan un papel especial a la conciencia humana. Honestidad intelectual es decir: no lo sabemos todo, y eso es fascinante.",
+"En la mente, en cambio, el efecto del observador está bien documentado: observar una emoción la modifica, nombrar un pensamiento reduce su fuerza, monitorear un hábito cambia el hábito. Los psicólogos lo llaman reactividad de la autoobservación. Quien registra lo que come tiende a comer distinto.",
+"El maestro despierto sostiene ambas verdades sin mezclarlas: el universo es más extraño de lo que imaginamos, y tu atención es la herramienta más poderosa que tienes para transformarte."],
+"p":"Elige un hábito para observar y registrar en el Diario durante siete días, sin intentar cambiarlo. El octavo día, mira si cambió por sí solo.",
+"q":"¿Qué cambia en mí cuando simplemente observo?"}}
+]
